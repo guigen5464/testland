@@ -4,42 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="481bffba-70c7-45da-b4da-a0cbfe87aa26" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.gitkeep" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/REFERENCE.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/java-land/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/basics/AnnotationTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/basics/LambdaTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/basics/OperatorsTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/basics/PrimitiveTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/basics/mock/BasicPersonInformationPrinter.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/basics/mock/BasicsMockPerson.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/basics/mock/Eat.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/basics/mock/EatTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/basics/mock/Eats.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/basics/mock/PersonInformationPrinter.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-jcl-land/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-jcl-land/src/main/java/work/guigen/knowledge/log/JavaUtilLog.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-jcl-land/src/main/java/work/guigen/knowledge/log/Log.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-jcl-land/src/main/java/work/guigen/knowledge/log/Log4jLog.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-jcl-land/src/main/java/work/guigen/knowledge/log/LoggerFactory.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-jcl-land/src/main/java/work/guigen/knowledge/log/Slf4jLog.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-jcl-land/src/main/java/work/guigen/knowledge/util/SoftClassUtils.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-jcl-land/src/test/java/work/guigen/knowledge/.gitkeep" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-jcl-land/src/test/java/work/guigen/knowledge/log/LoggerFactoryTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-jcl-land/src/test/java/work/guigen/knowledge/util/SoftClassUtilsTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/spring-jcl-land/src/test/java/work/guigen/knowledge/util/mock/ClassUtilsMockClass.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/work/guigen/knowledge/Application.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/work/guigen/knowledge/controller/StartPointController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/work/guigen/knowledge/AppTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/resources/work/guigen/knowledge/requests/StartPointController.http" afterDir="false" />
+    <list default="true" id="481bffba-70c7-45da-b4da-a0cbfe87aa26" name="Changes" comment="添加spring-jcl和java基础-操作符、原始类型、lambda表达式、注解的测试用例">
+      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/basics/FormatTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/basics/MathTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/basics/NumberTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/essential_classes/LoggingExceptionsTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -97,21 +68,8 @@
       <recent name="work.guigen.knowledge" />
     </key>
   </component>
-  <component name="RunManager" selected="JUnit.AnnotationTest.test">
-    <configuration name="PrimitiveTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="work.guigen.knowledge.basics.PrimitiveTest" />
-      <module name="java-land" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="work.guigen.knowledge.basics.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="AnnotationTest.test" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="JUnit.LoggingExceptionsTest.test">
+    <configuration name="FormatTest.test" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="java-land" />
       <extension name="coverage">
         <pattern>
@@ -120,14 +78,14 @@
         </pattern>
       </extension>
       <option name="PACKAGE_NAME" value="work.guigen.knowledge.basics" />
-      <option name="MAIN_CLASS_NAME" value="work.guigen.knowledge.basics.AnnotationTest" />
+      <option name="MAIN_CLASS_NAME" value="work.guigen.knowledge.basics.FormatTest" />
       <option name="METHOD_NAME" value="test" />
       <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="LambdaTest.test" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+    <configuration name="FormatTest.testDecimal" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="java-land" />
       <extension name="coverage">
         <pattern>
@@ -136,14 +94,30 @@
         </pattern>
       </extension>
       <option name="PACKAGE_NAME" value="work.guigen.knowledge.basics" />
-      <option name="MAIN_CLASS_NAME" value="work.guigen.knowledge.basics.LambdaTest" />
+      <option name="MAIN_CLASS_NAME" value="work.guigen.knowledge.basics.FormatTest" />
+      <option name="METHOD_NAME" value="testDecimal" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LoggingExceptionsTest.test" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="java-land" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="work.guigen.knowledge.essential_classes.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="work.guigen.knowledge.essential_classes" />
+      <option name="MAIN_CLASS_NAME" value="work.guigen.knowledge.essential_classes.LoggingExceptionsTest" />
       <option name="METHOD_NAME" value="test" />
       <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="OperatorsTest.test" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+    <configuration name="MathTest.test" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="java-land" />
       <extension name="coverage">
         <pattern>
@@ -152,14 +126,14 @@
         </pattern>
       </extension>
       <option name="PACKAGE_NAME" value="work.guigen.knowledge.basics" />
-      <option name="MAIN_CLASS_NAME" value="work.guigen.knowledge.basics.OperatorsTest" />
+      <option name="MAIN_CLASS_NAME" value="work.guigen.knowledge.basics.MathTest" />
       <option name="METHOD_NAME" value="test" />
       <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="OperatorsTest.test2" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+    <configuration name="NumberTest.test" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="java-land" />
       <extension name="coverage">
         <pattern>
@@ -168,8 +142,8 @@
         </pattern>
       </extension>
       <option name="PACKAGE_NAME" value="work.guigen.knowledge.basics" />
-      <option name="MAIN_CLASS_NAME" value="work.guigen.knowledge.basics.OperatorsTest" />
-      <option name="METHOD_NAME" value="test2" />
+      <option name="MAIN_CLASS_NAME" value="work.guigen.knowledge.basics.NumberTest" />
+      <option name="METHOD_NAME" value="test" />
       <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -177,11 +151,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="JUnit.AnnotationTest.test" />
-        <item itemvalue="JUnit.LambdaTest.test" />
-        <item itemvalue="JUnit.OperatorsTest.test2" />
-        <item itemvalue="JUnit.OperatorsTest.test" />
-        <item itemvalue="Application.PrimitiveTest" />
+        <item itemvalue="JUnit.LoggingExceptionsTest.test" />
+        <item itemvalue="JUnit.MathTest.test" />
+        <item itemvalue="JUnit.FormatTest.testDecimal" />
+        <item itemvalue="JUnit.FormatTest.test" />
+        <item itemvalue="JUnit.NumberTest.test" />
       </list>
     </recent_temporary>
   </component>
@@ -197,11 +171,63 @@
       <workItem from="1700556691950" duration="5053000" />
       <workItem from="1700573124670" duration="1967000" />
       <workItem from="1700575640516" duration="839000" />
-      <workItem from="1700621186315" duration="2207000" />
+      <workItem from="1700621186315" duration="2741000" />
+      <workItem from="1700635181900" duration="302000" />
+      <workItem from="1700642188899" duration="6098000" />
+      <workItem from="1700657243867" duration="105000" />
     </task>
+    <task id="LOCAL-00001" summary="添加spring-jcl和java基础-操作符、原始类型、lambda表达式、注解的测试用例">
+      <option name="closed" value="true" />
+      <created>1700623975715</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1700623975715</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="OPEN_GENERIC_TABS">
+      <map>
+        <entry key="92faf27a-a0fb-482b-bd4b-bb31bab61afb" value="TOOL_WINDOW" />
+      </map>
+    </option>
+    <option name="TAB_STATES">
+      <map>
+        <entry key="92faf27a-a0fb-482b-bd4b-bb31bab61afb">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="HEAD" />
+                      </list>
+                    </value>
+                  </entry>
+                  <entry key="roots">
+                    <value>
+                      <list>
+                        <option value="$PROJECT_DIR$" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+              <option name="SHOW_ONLY_AFFECTED_CHANGES" value="true" />
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="添加spring-jcl和java基础-操作符、原始类型、lambda表达式、注解的测试用例" />
+    <option name="LAST_COMMIT_MESSAGE" value="添加spring-jcl和java基础-操作符、原始类型、lambda表达式、注解的测试用例" />
   </component>
 </project>
