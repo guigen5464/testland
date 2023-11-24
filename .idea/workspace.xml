@@ -4,15 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="481bffba-70c7-45da-b4da-a0cbfe87aa26" name="Changes" comment="添加java基础-format、math的测试用例">
-      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/jvm/GCTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/jvm/GCTest2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/jvm/OOMTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/jvm/PermTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/jvm/StackTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/java-land/src/test/resources/work/guigen/knowledge/jvm/hello.bat" afterDir="false" />
+    <list default="true" id="481bffba-70c7-45da-b4da-a0cbfe87aa26" name="Changes" comment="添加jvm-垃圾回收、堆、栈、内存溢出的测试用例">
+      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/jvm/FinalizeTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/jvm/StopTheWorldTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/jvm/mock/MapThread.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/jvm/mock/PrintThread.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/jvm/mock/ReviveClass.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -43,24 +41,24 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "WebServerToolWindowFactoryState": "false",
-    "git-widget-placeholder": "master",
-    "ignore.virus.scanning.warn.message": "true",
-    "jdk.selected.JAVA_MODULE": "20",
-    "last_opened_file_path": "D:/home/workspaces/jetbrains/IdeaProjects/testland/spring-jcl-land/src/test/java/work/guigen/knowledge",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "settings.editor.selected.configurable": "reference.settings.project.maven.repository.indices",
-    "spring.configuration.checksum": "b7e8d0ec1d6f769e13e57537c64b8595",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;jdk.selected.JAVA_MODULE&quot;: &quot;20&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/home/workspaces/jetbrains/IdeaProjects/testland/spring-jcl-land/src/test/java/work/guigen/knowledge&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.maven.repository.indices&quot;,
+    &quot;spring.configuration.checksum&quot;: &quot;b7e8d0ec1d6f769e13e57537c64b8595&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="D:\home\workspaces\jetbrains\IdeaProjects\testland\spring-jcl-land\src\test\java\work\guigen\knowledge" />
@@ -71,10 +69,11 @@
       <recent name="D:\home\workspaces\jetbrains\IdeaProjects\testland" />
     </key>
     <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="work.guigen.knowledge.jvm" />
       <recent name="work.guigen.knowledge" />
     </key>
   </component>
-  <component name="RunManager" selected="JUnit.StackTest.testStack">
+  <component name="RunManager" selected="Application.StopTheWorldTest">
     <configuration name="GCTest2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="work.guigen.knowledge.jvm.GCTest2" />
       <module name="java-land" />
@@ -107,6 +106,20 @@
       <option name="MAIN_CLASS_NAME" value="work.guigen.knowledge.jvm.OOMTest" />
       <module name="java-land" />
       <option name="VM_PARAMETERS" value="-Xmx20m -Xms5m -XX:OnOutOfMemoryError=$PROJECT_DIR$/java-land/src/test/resources/work/guigen/knowledge/jvm/hello.bat" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="work.guigen.knowledge.jvm.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StopTheWorldTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="work.guigen.knowledge.jvm.StopTheWorldTest" />
+      <module name="java-land" />
+      <option name="VM_PARAMETERS" value="-Xmx512M -Xms512M -XX:+UseSerialGC -Xlog:gc:./gc.log -Xmn1m -XX:PretenureSizeThreshold=50 -XX:MaxTenuringThreshold=1" />
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="work.guigen.knowledge.jvm.*" />
@@ -205,6 +218,7 @@
     <list>
       <item itemvalue="Application.OOMTest" />
       <item itemvalue="Application.Main" />
+      <item itemvalue="Application.StopTheWorldTest" />
       <item itemvalue="Application.GCTest2" />
       <item itemvalue="JUnit.GCTest2.test" />
       <item itemvalue="JUnit.StackTest.testStack" />
@@ -213,6 +227,7 @@
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.StopTheWorldTest" />
         <item itemvalue="JUnit.StackTest.testStack" />
         <item itemvalue="JUnit.PermTest.testCreateBean" />
         <item itemvalue="Application.GCTest2" />
@@ -238,7 +253,10 @@
       <workItem from="1700657243867" duration="197000" />
       <workItem from="1700708947209" duration="14000" />
       <workItem from="1700709362544" duration="6118000" />
-      <workItem from="1700729695312" duration="6483000" />
+      <workItem from="1700729695312" duration="6747000" />
+      <workItem from="1700811380120" duration="143000" />
+      <workItem from="1700811542885" duration="5000" />
+      <workItem from="1700812795601" duration="1591000" />
     </task>
     <task id="LOCAL-00001" summary="添加spring-jcl和java基础-操作符、原始类型、lambda表达式、注解的测试用例">
       <option name="closed" value="true" />
@@ -256,7 +274,15 @@
       <option name="project" value="LOCAL" />
       <updated>1700657423527</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="添加jvm-垃圾回收、堆、栈、内存溢出的测试用例">
+      <option name="closed" value="true" />
+      <created>1700737680267</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1700737680267</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -301,7 +327,8 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="添加spring-jcl和java基础-操作符、原始类型、lambda表达式、注解的测试用例" />
     <MESSAGE value="添加java基础-format、math的测试用例" />
-    <option name="LAST_COMMIT_MESSAGE" value="添加java基础-format、math的测试用例" />
+    <MESSAGE value="添加jvm-垃圾回收、堆、栈、内存溢出的测试用例" />
+    <option name="LAST_COMMIT_MESSAGE" value="添加jvm-垃圾回收、堆、栈、内存溢出的测试用例" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/testland$GCTest_test.ic" NAME="GCTest.test Coverage Results" MODIFIED="1700712196497" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false">
