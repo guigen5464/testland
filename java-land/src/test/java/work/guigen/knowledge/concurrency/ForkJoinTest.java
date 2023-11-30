@@ -1,6 +1,7 @@
-package work.guigen.knowledge.essential_classes.concurrent;
+package work.guigen.knowledge.concurrency;
 
-import work.guigen.knowledge.essential_classes.concurrent.mock.ForkBlur;
+
+import work.guigen.knowledge.concurrency.mock.ForkBlur;
 
 import java.util.concurrent.ForkJoinPool;
 

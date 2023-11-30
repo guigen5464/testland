@@ -1,4 +1,4 @@
-package work.guigen.knowledge.essential_classes.concurrent;
+package work.guigen.knowledge.concurrency;
 
 import org.junit.jupiter.api.Test;
 
