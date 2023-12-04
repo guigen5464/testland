@@ -1,8 +1,15 @@
 package work.guigen.knowledge.java_demo;
 
+import javafx.animation.KeyFrame;
+import javafx.animation.KeyValue;
+import javafx.animation.Timeline;
 import javafx.application.Application;
+import javafx.event.ActionEvent;
+import javafx.event.EventHandler;
 import javafx.scene.Group;
+import javafx.scene.Node;
 import javafx.scene.Scene;
+import javafx.scene.effect.BlendMode;
 import javafx.scene.effect.BoxBlur;
 import javafx.scene.paint.Color;
 import javafx.scene.paint.CycleMethod;
@@ -12,7 +19,10 @@ import javafx.scene.shape.Circle;
 import javafx.scene.shape.Rectangle;
 import javafx.scene.shape.StrokeType;
 import javafx.stage.Stage;
-import javafx.stage.Stage;
+import javafx.util.Duration;
+
+import static java.lang.Math.random;
+
 
 public class S05AnimationTest extends Application {
     @Override
@@ -30,7 +40,6 @@ public class S05AnimationTest extends Application {
             circle.setStrokeWidth(4);
             circles.getChildren().add(circle);
         }
-        root.getChildren().add(circles);
 
         // 2
         circles.setEffect(new BoxBlur(10, 10, 3));
@@ -49,8 +58,30 @@ public class S05AnimationTest extends Application {
                         new Stop(1, Color.web("#f2660f")),}));
         colors.widthProperty().bind(scene.widthProperty());
         colors.heightProperty().bind(scene.heightProperty());
-        root.getChildren().add(colors);
 
+        // 4
+        Group blendModeGroup =
+                new Group(new Group(new Rectangle(scene.getWidth(), scene.getHeight(),
+                        Color.BLACK), circles), colors);
+        colors.setBlendMode(BlendMode.OVERLAY);
+        root.getChildren().add(blendModeGroup);
+
+        // 5
+        Timeline timeline = new Timeline();
+        for (Node circle : circles.getChildren()) {
+            timeline.getKeyFrames().addAll(
+                    new KeyFrame(Duration.ZERO, // set start position at 0
+                            new KeyValue(circle.translateXProperty(), random() * 800),
+                            new KeyValue(circle.translateYProperty(), random() * 600)
+                    ),
+                    new KeyFrame(new Duration(40000), // set end position at 40s
+                            new KeyValue(circle.translateXProperty(), random() * 800),
+                            new KeyValue(circle.translateYProperty(), random() * 600)
+                    )
+            );
+        }
+        // play 40s of animation
+        timeline.play();
 
         primaryStage.show();
     }
