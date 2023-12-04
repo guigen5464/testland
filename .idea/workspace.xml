@@ -4,16 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="481bffba-70c7-45da-b4da-a0cbfe87aa26" name="Changes" comment="添加javafx-HelloWorld示例2">
-      <change afterPath="$PROJECT_DIR$/javafx-land/src/test/java/work/guigen/knowledge/java_demo/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/javafx-land/src/test/java/work/guigen/knowledge/java_demo/S02LoginFormTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/javafx-land/src/test/java/work/guigen/knowledge/java_demo/S03FancyFormTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/javafx-land/src/test/resources/java_demo/Login.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/javafx-land/src/test/resources/java_demo/ac80e311a7dbf955a13f1abacf861c51401742377.jpg" afterDir="false" />
+    <list default="true" id="481bffba-70c7-45da-b4da-a0cbfe87aa26" name="Changes" comment="添加javafx-HelloWorld示例3">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/javafx-land/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/javafx-land/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/javafx-land/src/test/java/module-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/javafx-land/src/test/java/module-info.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/javafx-land/src/test/java/work/guigen/knowledge/HelloWorld.java" beforeDir="false" afterPath="$PROJECT_DIR$/javafx-land/src/test/java/work/guigen/knowledge/java_demo/S01HelloWorld.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/javafx-land/src/test/java/work/guigen/knowledge/java_demo/S03FancyFormTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/javafx-land/src/test/java/work/guigen/knowledge/java_demo/S03FancyFormTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/javafx-land/src/test/resources/java_demo/Login.css" beforeDir="false" afterPath="$PROJECT_DIR$/javafx-land/src/test/resources/java_demo/Login.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -290,7 +284,7 @@
       <workItem from="1701418967155" duration="65000" />
       <workItem from="1701680021897" duration="4413000" />
       <workItem from="1701696491383" duration="1266000" />
-      <workItem from="1701697770287" duration="1836000" />
+      <workItem from="1701697770287" duration="2145000" />
     </task>
     <task id="LOCAL-00001" summary="添加spring-jcl和java基础-操作符、原始类型、lambda表达式、注解的测试用例">
       <option name="closed" value="true" />
@@ -364,7 +358,15 @@
       <option name="project" value="LOCAL" />
       <updated>1701697903322</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="添加javafx-HelloWorld示例3">
+      <option name="closed" value="true" />
+      <created>1701699783733</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1701699783733</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -442,7 +444,8 @@
     <MESSAGE value="移动java class" />
     <MESSAGE value="添加javafx-HelloWorld示例" />
     <MESSAGE value="添加javafx-HelloWorld示例2" />
-    <option name="LAST_COMMIT_MESSAGE" value="添加javafx-HelloWorld示例2" />
+    <MESSAGE value="添加javafx-HelloWorld示例3" />
+    <option name="LAST_COMMIT_MESSAGE" value="添加javafx-HelloWorld示例3" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/testland$GCTest_test.ic" NAME="GCTest.test Coverage Results" MODIFIED="1700712196497" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false">
