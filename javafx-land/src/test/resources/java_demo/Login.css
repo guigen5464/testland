@@ -1,0 +1,10 @@
+.root {
+    -fx-background-image: url("ac80e311a7dbf955a13f1abacf861c51401742377.jpg");
+}
+
+.label {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+    -fx-effect: dropshadow( gaussian , rgba(255,255,255,0.5) , 0,0,0,1 );
+}

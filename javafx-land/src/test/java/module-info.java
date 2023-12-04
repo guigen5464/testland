@@ -1,4 +1,6 @@
 module work.guigen.knowledge {
     requires javafx.controls;
-    exports work.guigen.knowledge;
+    requires javafx.graphics;
+    requires javafx.base;
+    exports work.guigen.knowledge.java_demo;
 }
