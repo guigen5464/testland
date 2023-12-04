@@ -1,4 +1,4 @@
-package work.guigen.knowledge.essential_classes;
+package work.guigen.knowledge.essential_classes.concurrency;
 
 import java.util.concurrent.locks.Lock;
 import java.util.concurrent.locks.ReentrantLock;

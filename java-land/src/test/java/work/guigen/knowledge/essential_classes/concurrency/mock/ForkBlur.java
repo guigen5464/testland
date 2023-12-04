@@ -1,4 +1,4 @@
-package work.guigen.knowledge.concurrency.mock;
+package work.guigen.knowledge.essential_classes.concurrency.mock;
 
 import java.util.concurrent.RecursiveAction;
 

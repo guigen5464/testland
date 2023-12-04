@@ -1,4 +1,4 @@
-package work.guigen.knowledge.essential_classes.mock;
+package work.guigen.knowledge.essential_classes.concurrency.mock;
 
 import lombok.SneakyThrows;
 

@@ -1,8 +1,8 @@
-package work.guigen.knowledge.essential_classes;
+package work.guigen.knowledge.essential_classes.concurrency;
 
 import lombok.SneakyThrows;
 import org.junit.jupiter.api.Test;
-import work.guigen.knowledge.essential_classes.mock.Producer;
+import work.guigen.knowledge.essential_classes.concurrency.mock.Producer;
 
 /**
  * 有些难理解

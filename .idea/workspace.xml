@@ -5,11 +5,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="481bffba-70c7-45da-b4da-a0cbfe87aa26" name="Changes" comment="移动java-通知、安全锁、并发的例子">
-      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/concurrency/javaConcurrentAnimated.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/essential_classes/environment/SystemPropertiesTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/essential_classes/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/essential_classes/regular_expression/package-info.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/essential_classes/concurrent/ForkJoinTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/concurrency/ForkJoinTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/essential_classes/concurrent/ThreadLocalRandomTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/concurrency/ThreadLocalRandomTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/essential_classes/concurrent/mock/ForkBlur.java" beforeDir="false" afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/concurrency/mock/ForkBlur.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/concurrency/ForkJoinTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/essential_classes/concurrency/ForkJoinTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/concurrency/ThreadLocalRandomTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/essential_classes/concurrency/ThreadLocalRandomTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/concurrency/javaConcurrentAnimated.jar" beforeDir="false" afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/essential_classes/concurrency/javaConcurrentAnimated.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/concurrency/mock/ForkBlur.java" beforeDir="false" afterPath="$PROJECT_DIR$/java-land/src/test/java/work/guigen/knowledge/essential_classes/concurrency/mock/ForkBlur.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -22,6 +26,7 @@
         <option value="Interface" />
         <option value="AnnotationType" />
         <option value="Class" />
+        <option value="package-info" />
       </list>
     </option>
   </component>
@@ -40,30 +45,32 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "WebServerToolWindowFactoryState": "false",
-    "git-widget-placeholder": "master",
-    "ignore.virus.scanning.warn.message": "true",
-    "jdk.selected.JAVA_MODULE": "20",
-    "last_opened_file_path": "D:/home/workspaces/jetbrains/IdeaProjects/testland/java-land/src/test/java/work/guigen/knowledge/essential_classes/concurrent",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "settings.editor.selected.configurable": "reference.settings.project.maven.repository.indices",
-    "spring.configuration.checksum": "b7e8d0ec1d6f769e13e57537c64b8595",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;jdk.selected.JAVA_MODULE&quot;: &quot;20&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/home/workspaces/jetbrains/IdeaProjects/testland/java-land/src/test/java/work/guigen/knowledge/essential_classes/concurrent&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.maven.repository.indices&quot;,
+    &quot;spring.configuration.checksum&quot;: &quot;b7e8d0ec1d6f769e13e57537c64b8595&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\home\workspaces\jetbrains\IdeaProjects\testland\java-land\src\test\java\work\guigen\knowledge\essential_classes\concurrent" />
       <recent name="D:\home\workspaces\jetbrains\IdeaProjects\testland\spring-jcl-land\src\test\java\work\guigen\knowledge" />
       <recent name="D:\home\workspaces\jetbrains\IdeaProjects\testland" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\home\workspaces\jetbrains\IdeaProjects\testland\java-land\src\test\java\work\guigen\knowledge\concurrency" />
       <recent name="D:\home\workspaces\jetbrains\IdeaProjects\testland\java-land\src\test\resources\work\guigen\knowledge\jvm" />
       <recent name="D:\home\workspaces\jetbrains\IdeaProjects\testland" />
     </key>
@@ -72,7 +79,7 @@
       <recent name="work.guigen.knowledge" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.work.guigen.knowledge.concurrency.ForkJoinTest">
+  <component name="RunManager" selected="JUnit.SystemPropertiesTest.test">
     <configuration name="ForkJoinTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="work.guigen.knowledge.essential_classes.concurrent.ForkJoinTest" />
       <module name="java-land" />
@@ -127,12 +134,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="work.guigen.knowledge.concurrency.ForkJoinTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="work.guigen.knowledge.concurrency.ForkJoinTest" />
+    <configuration name="work.guigen.knowledge.essential_classes.concurrency.ForkJoinTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="work.guigen.knowledge.essential_classes.concurrency.ForkJoinTest" />
       <module name="java-land" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="work.guigen.knowledge.concurrency.*" />
+          <option name="PATTERN" value="work.guigen.knowledge.essential_classes.concurrency.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -153,22 +160,6 @@
       <option name="METHOD_NAME" value="test" />
       <option name="TEST_OBJECT" value="method" />
       <option name="VM_PARAMETERS" value="-ea -Xmx20m -Xms20m -Xmn1m -XX:+PrintGCDetails" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="NotifyTest.test" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="java-land" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="work.guigen.knowledge.essential_classes.concurrent.mock.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="work.guigen.knowledge.essential_classes" />
-      <option name="MAIN_CLASS_NAME" value="work.guigen.knowledge.essential_classes.NotifyTest" />
-      <option name="METHOD_NAME" value="test" />
-      <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -207,16 +198,32 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="SystemPropertiesTest.test" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="java-land" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="work.guigen.knowledge.environment.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="work.guigen.knowledge.environment" />
+      <option name="MAIN_CLASS_NAME" value="work.guigen.knowledge.environment.SystemPropertiesTest" />
+      <option name="METHOD_NAME" value="test" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="ThreadLocalRandomTest.test" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="java-land" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="work.guigen.knowledge.concurrency.*" />
+          <option name="PATTERN" value="work.guigen.knowledge.essential_classes.concurrency.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
-      <option name="PACKAGE_NAME" value="work.guigen.knowledge.concurrency" />
-      <option name="MAIN_CLASS_NAME" value="work.guigen.knowledge.concurrency.ThreadLocalRandomTest" />
+      <option name="PACKAGE_NAME" value="work.guigen.knowledge.essential_classes.concurrency" />
+      <option name="MAIN_CLASS_NAME" value="work.guigen.knowledge.essential_classes.concurrency.ThreadLocalRandomTest" />
       <option name="METHOD_NAME" value="test" />
       <option name="TEST_OBJECT" value="method" />
       <method v="2">
@@ -226,21 +233,21 @@
     <list>
       <item itemvalue="Application.OOMTest" />
       <item itemvalue="Application.Main" />
+      <item itemvalue="Application.work.guigen.knowledge.essential_classes.concurrency.ForkJoinTest" />
       <item itemvalue="Application.ForkJoinTest" />
-      <item itemvalue="Application.work.guigen.knowledge.concurrency.ForkJoinTest" />
       <item itemvalue="Application.Safelock" />
       <item itemvalue="JUnit.GCTest2.test" />
       <item itemvalue="JUnit.StackTest.testStack" />
+      <item itemvalue="JUnit.SystemPropertiesTest.test" />
       <item itemvalue="JUnit.ThreadLocalRandomTest.test" />
-      <item itemvalue="JUnit.NotifyTest.test" />
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.work.guigen.knowledge.concurrency.ForkJoinTest" />
+        <item itemvalue="JUnit.SystemPropertiesTest.test" />
+        <item itemvalue="Application.work.guigen.knowledge.essential_classes.concurrency.ForkJoinTest" />
         <item itemvalue="JUnit.ThreadLocalRandomTest.test" />
         <item itemvalue="Application.ForkJoinTest" />
         <item itemvalue="Application.Safelock" />
-        <item itemvalue="JUnit.NotifyTest.test" />
       </list>
     </recent_temporary>
   </component>
@@ -269,7 +276,9 @@
       <workItem from="1700826811442" duration="3536000" />
       <workItem from="1700903528087" duration="37000" />
       <workItem from="1700903802668" duration="386000" />
-      <workItem from="1701352697258" duration="1866000" />
+      <workItem from="1701352697258" duration="2505000" />
+      <workItem from="1701418967155" duration="65000" />
+      <workItem from="1701680021897" duration="1006000" />
     </task>
     <task id="LOCAL-00001" summary="添加spring-jcl和java基础-操作符、原始类型、lambda表达式、注解的测试用例">
       <option name="closed" value="true" />
@@ -311,7 +320,15 @@
       <option name="project" value="LOCAL" />
       <updated>1701354777919</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="移动java-通知、安全锁、并发的例子">
+      <option name="closed" value="true" />
+      <created>1701355025427</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1701355025427</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

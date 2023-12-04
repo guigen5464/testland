@@ -1,4 +1,4 @@
-package work.guigen.knowledge.essential_classes;
+package work.guigen.knowledge.essential_classes.expections;
 
 import org.junit.jupiter.api.Test;
 
