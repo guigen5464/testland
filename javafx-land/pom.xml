@@ -41,6 +41,13 @@
             <artifactId>javafx-fxml</artifactId>
             <version>22-ea+16</version>
         </dependency>
+<!--    这个和lombok不兼容，导致接下来测试完不成    -->
+<!--        &lt;!&ndash; https://mvnrepository.com/artifact/org.openjdk.nashorn/nashorn-core &ndash;&gt;-->
+<!--        <dependency>-->
+<!--            <groupId>org.openjdk.nashorn</groupId>-->
+<!--            <artifactId>nashorn-core</artifactId>-->
+<!--            <version>15.4</version>-->
+<!--        </dependency>-->
 
     </dependencies>
 
