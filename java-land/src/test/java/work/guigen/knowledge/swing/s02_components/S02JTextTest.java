@@ -1,61 +1,72 @@
 package work.guigen.knowledge.swing.s02_components;
 
+import work.guigen.knowledge.swing.s02_components.mock.DocumentSizeFilter;
+import work.guigen.knowledge.swing.s02_components.mock.MyDocumentListener;
+
 import javax.swing.*;
-import javax.swing.text.DefaultEditorKit;
-import javax.swing.text.JTextComponent;
-import javax.swing.text.StyledEditorKit;
-import javax.swing.undo.UndoManager;
+import javax.swing.text.*;
 import java.awt.*;
+import java.awt.event.ActionEvent;
+import java.awt.event.InputEvent;
 import java.awt.event.KeyEvent;
-import java.util.HashMap;
 
 public class S02JTextTest {
 
     private void createAndShowGUI() {
         JFrame frame = new JFrame("Example");
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-//        JTextComponent component = new JTextComponent() {
-//            @Override
-//            public Action[] getActions() {
-//                return new Action[]{new DefaultEditorKit.CutAction()};
-//            }
-//        };
-        createActionTable(null);
+
         // menu bar
         JMenuBar jMenuBar = new JMenuBar();
         jMenuBar.add(createEditMenu());
+        jMenuBar.add(createStyleMenu());
         frame.setJMenuBar(jMenuBar);
+        // 快捷键测试
+        // text pane
+        JTextPane textPane = new JTextPane();
+        textPane.setCaretPosition(0);
+        textPane.setMargin(new Insets(5, 5, 5, 5));
+        createKeyTable(textPane);
+        frame.getContentPane().add(textPane, BorderLayout.NORTH);
+
+        // 撤销和复原
+        JMenu menu = new JMenu("Edit2");
+        //Undo and redo are actions of our own creation
+        UndoAction undoAction = new UndoAction("Undo");
+        menu.add(undoAction);
+        RedoAction redoAction = new RedoAction("Redo");
+        menu.add(redoAction);
+        jMenuBar.add(menu);
+
+        // 分割线
+        frame.getContentPane().add(new JButton("分隔button"), BorderLayout.CENTER);
+
+        // document filter
+        textPane2 = new JTextPane();
+        StyledDocument styledDoc = textPane2.getStyledDocument();
+        if (styledDoc instanceof AbstractDocument) {
+            doc = (AbstractDocument) styledDoc;
+            doc.setDocumentFilter(new DocumentSizeFilter(MAX_CHARACTERS));
+        }
+        // document listener
+        doc.addDocumentListener(new MyDocumentListener());
+
+        frame.getContentPane().add(textPane2, BorderLayout.SOUTH);
 
         frame.pack();
         frame.setVisible(true);
     }
 
+    static final int MAX_CHARACTERS = 15;
+
     public static void main(String[] args) {
         SwingUtilities.invokeLater(() -> new S02JTextTest().createAndShowGUI());
     }
 
-    private HashMap<Object, Action> actions = new HashMap<>();
-
-    /**
-     * Associating Text Actions With Menus and Buttons
-     */
-    private HashMap<Object, Action> createActionTable(JTextComponent textComponent) {
-//        Action[] actionsArray = textComponent.getActions();
-//        for (Action a : actionsArray) {
-//            actions.put(a.getValue(Action.NAME), a);
-//        }
-        Action a = new DefaultEditorKit.CutAction();
-        actions.put(a.getValue(Action.NAME), a);
-        return actions;
-    }
-
-    private Action getActionByName(String name) {
-        return actions.get(name);
-    }
-
     protected JMenu createEditMenu() {
         JMenu menu = new JMenu("Edit");
-        menu.add(getActionByName(DefaultEditorKit.cutAction));
+//        menu.add(getActionByName(DefaultEditorKit.cutAction));
+        menu.add(DefaultEditorKit.cutAction);
         return menu;
     }
 
@@ -71,18 +82,38 @@ public class S02JTextTest {
     /**
      * Associating Text Actions With Key Strokes
      */
-    private InputMap createKeyTable(JTextPane textPane) {
+    private void createKeyTable(JTextPane textPane) {
         InputMap inputMap = textPane.getInputMap();
         KeyStroke key = KeyStroke.getKeyStroke(KeyEvent.VK_B,
-                Event.CTRL_MASK);
+                InputEvent.CTRL_DOWN_MASK);
+        // 在这个text面板输完字后，按住Ctrl和B键，光标指针会后退。
         inputMap.put(key, DefaultEditorKit.backwardAction);
-        return inputMap;
     }
 
-    protected UndoManager undo = new UndoManager();
+    static class RedoAction extends TextAction {
+        public RedoAction(String name) {
+            super(name);
+        }
 
-    /**
-     * Implementing Undo and Redo
-     */
+        @Override
+        public void actionPerformed(ActionEvent e) {
+            System.out.println("Hello, Redo this");
+        }
+    }
+
+    static class UndoAction extends TextAction {
+        public UndoAction(String name) {
+            super(name);
+        }
+
+        @Override
+        public void actionPerformed(ActionEvent e) {
+            System.out.println("Hello, Undo this");
+        }
+    }
+
+    //Where member variables are declared:
+    JTextPane textPane2;
+    AbstractDocument doc;
 
 }
