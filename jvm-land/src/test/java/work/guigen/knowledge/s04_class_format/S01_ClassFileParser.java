@@ -4,6 +4,7 @@ import lombok.SneakyThrows;
 import org.junit.jupiter.api.Assertions;
 import org.openjdk.jmc.flightrecorder.internal.util.DataInputToolkit;
 import work.guigen.knowledge.s04_class_format.entity.JavaVersion;
+import work.guigen.knowledge.s04_class_format.entity.JavaVersionShadow;
 import work.guigen.knowledge.s04_class_format.util.JavaVersionSupport;
 
 import java.io.InputStream;
@@ -37,8 +38,9 @@ public class S01_ClassFileParser {
             short major = DataInputToolkit.readShort(majorBytes, 0);
             System.out.println("major\t:" + major);
             // java version
-            JavaVersion javaVersion = JavaVersionSupport.parseJavaVersion(JavaVersion.builder()
-                    .major((int) major).minor((int) minor).build());
+            JavaVersionShadow javaVersionShadow = JavaVersionShadow.builder()
+                    .major((int) major).minor((int) minor).build();
+            JavaVersion javaVersion = JavaVersionSupport.parseJavaVersion(javaVersionShadow);
             System.out.println("Java Version\t:" + javaVersion);
         }
     }

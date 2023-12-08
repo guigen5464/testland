@@ -1,20 +1,20 @@
 package work.guigen.knowledge.s04_class_format.util;
 
-import work.guigen.knowledge.s04_class_format.constant.JavaVersionConstant;
 import work.guigen.knowledge.s04_class_format.entity.JavaVersion;
+import work.guigen.knowledge.s04_class_format.entity.JavaVersionShadow;
 
 import java.util.Objects;
 
 public class JavaVersionSupport {
-    public static JavaVersion parseJavaVersion(JavaVersion javaVersion) {
-        if (javaVersion != null) {
-            for (JavaVersion version : JavaVersionConstant.JAVA_VERSION_LIST) {
-                if (Objects.equals(version.getMajor(), javaVersion.getMajor())) {
+    public static JavaVersion parseJavaVersion(JavaVersionShadow shadow) {
+        if (shadow != null) {
+            for (JavaVersion version : JavaVersion.values()) {
+                if (Objects.equals(version.getMajor(), shadow.getMajor())) {
                     return version;
                 }
             }
         }
-        return JavaVersionConstant.JDK_UNKNOWN;
+        return JavaVersion.JDK_UNKNOWN;
     }
 
 }
