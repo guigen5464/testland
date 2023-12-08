@@ -5,4 +5,4 @@ https://docs.oracle.com/javase/tutorial/uiswing/components/index.html
   + https://docs.oracle.com/javase/tutorial/uiswing/examples/components/index.html#TextComponentDemo
 
 + 书签
-https://docs.oracle.com/javase/tutorial/uiswing/components/generaltext.html
+  https://docs.oracle.com/javase/tutorial/uiswing/components/applet.html

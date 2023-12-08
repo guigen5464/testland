@@ -1,4 +1,4 @@
-package work.guigen.knowledge.jvm;
+package work.guigen.knowledge.unofficial_jvm;
 
 import net.sf.cglib.core.KeyFactory;
 import org.junit.jupiter.api.Test;

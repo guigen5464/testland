@@ -1,4 +1,4 @@
-package work.guigen.knowledge.jvm.mock;
+package work.guigen.knowledge.unofficial_jvm.mock;
 
 public class ReviveClass {
     public static ReviveClass thisObj;

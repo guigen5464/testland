@@ -1,7 +1,7 @@
-package work.guigen.knowledge.jvm;
+package work.guigen.knowledge.unofficial_jvm;
 
 import lombok.SneakyThrows;
-import work.guigen.knowledge.jvm.mock.CustomizedBlockThread;
+import work.guigen.knowledge.unofficial_jvm.mock.CustomizedBlockThread;
 
 public class BlockThreadTest {
     @SneakyThrows

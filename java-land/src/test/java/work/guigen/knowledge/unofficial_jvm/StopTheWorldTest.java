@@ -1,7 +1,7 @@
-package work.guigen.knowledge.jvm;
+package work.guigen.knowledge.unofficial_jvm;
 
-import work.guigen.knowledge.jvm.mock.MapThread;
-import work.guigen.knowledge.jvm.mock.PrintThread;
+import work.guigen.knowledge.unofficial_jvm.mock.MapThread;
+import work.guigen.knowledge.unofficial_jvm.mock.PrintThread;
 
 public class StopTheWorldTest {
 

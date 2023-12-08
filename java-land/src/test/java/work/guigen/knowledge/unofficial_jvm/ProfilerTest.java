@@ -1,10 +1,10 @@
-package work.guigen.knowledge.jvm;
+package work.guigen.knowledge.unofficial_jvm;
 
 import lombok.SneakyThrows;
-import work.guigen.knowledge.jvm.mock.Address;
-import work.guigen.knowledge.jvm.mock.Fruit;
-import work.guigen.knowledge.jvm.mock.FruitColor;
-import work.guigen.knowledge.jvm.mock.People;
+import work.guigen.knowledge.unofficial_jvm.mock.Address;
+import work.guigen.knowledge.unofficial_jvm.mock.Fruit;
+import work.guigen.knowledge.unofficial_jvm.mock.FruitColor;
+import work.guigen.knowledge.unofficial_jvm.mock.People;
 
 public class ProfilerTest {
 

@@ -1,4 +1,4 @@
-package work.guigen.knowledge.jvm.mock;
+package work.guigen.knowledge.unofficial_jvm.mock;
 
 public class PrintThread extends Thread {
     public static long currentTimeMillis = System.currentTimeMillis();

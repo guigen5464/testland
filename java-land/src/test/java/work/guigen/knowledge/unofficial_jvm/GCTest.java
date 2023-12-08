@@ -1,4 +1,4 @@
-package work.guigen.knowledge.jvm;
+package work.guigen.knowledge.unofficial_jvm;
 
 import org.junit.jupiter.api.Test;
 

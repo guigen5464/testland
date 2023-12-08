@@ -1,4 +1,4 @@
-package work.guigen.knowledge.jvm.mock;
+package work.guigen.knowledge.unofficial_jvm.mock;
 
 import java.util.HashMap;
 import java.util.Map;
