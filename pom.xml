@@ -12,6 +12,7 @@
     <module>spring-jcl-land</module>
       <module>java-land</module>
     <module>javafx-land</module>
+      <module>jvm-land</module>
   </modules>
 
   <properties>
