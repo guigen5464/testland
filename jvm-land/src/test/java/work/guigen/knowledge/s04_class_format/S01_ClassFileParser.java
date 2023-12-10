@@ -2,10 +2,13 @@ package work.guigen.knowledge.s04_class_format;
 
 import lombok.SneakyThrows;
 import org.junit.jupiter.api.Assertions;
-import org.openjdk.jmc.flightrecorder.internal.util.DataInputToolkit;
 import work.guigen.knowledge.s04_class_format.entity.JavaVersion;
 import work.guigen.knowledge.s04_class_format.entity.JavaVersionShadow;
+import work.guigen.knowledge.s04_class_format.parser.ClassAccessFlagParser;
+import work.guigen.knowledge.s04_class_format.parser.CpInfoParser;
+import work.guigen.knowledge.s04_class_format.parser.FieldInfoParser;
 import work.guigen.knowledge.s04_class_format.util.JavaVersionSupport;
+import work.guigen.knowledge.s04_class_format.util.ParserSupport;
 
 import java.io.InputStream;
 import java.net.URL;
@@ -14,6 +17,8 @@ import java.net.URL;
  * class文件格式参考
  * <a href="https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-4.html">...</a>
  * 部分解析过程可以参考jmc项目（github，openjdk项目下，可以搜到这个子项目）
+ * <p>
+ * {@link org.openjdk.jmc.flightrecorder.internal.util.DataInputToolkit#readUnsignedShort(byte[], int) }
  */
 public class S01_ClassFileParser {
 
@@ -24,33 +29,75 @@ public class S01_ClassFileParser {
         System.out.println(classUrl.getFile());
         try (InputStream is = classUrl.openStream()) {
             // magic
-            byte[] magicBytes = is.readNBytes(4);
-            int magic = DataInputToolkit.readInt(magicBytes, 0);
-            Assertions.assertEquals(magic, 0xCAFEBABE);
-            System.out.println("magic\t:" + 0xCAFEBABE);
-            System.out.println("actual\t:" + magic);
-            // minor
-            byte[] minorBytes = is.readNBytes(2);
-            short minor = DataInputToolkit.readShort(minorBytes, 0);
-            System.out.println("minor\t:" + minor);
-            // minor
-            byte[] majorBytes = is.readNBytes(2);
-            short major = DataInputToolkit.readShort(majorBytes, 0);
-            System.out.println("major\t:" + major);
-            // java version
-            JavaVersionShadow javaVersionShadow = JavaVersionShadow.builder()
-                    .major((int) major).minor((int) minor).build();
-            JavaVersion javaVersion = JavaVersionSupport.parseJavaVersion(javaVersionShadow);
-            System.out.println("Java Version\t:" + javaVersion);
+            parseMagic(is);
+            // minor and major
+            parseMinorAndMajor(is);
+            // constant pool count
+            int constantPoolCount = ParserSupport.readU2(is);
+            System.out.println("常量池个数\t:" + constantPoolCount);
+            // cp_info[constantPoolCount]
+            CpInfoParser.parseCpInfo(is, constantPoolCount);
+            ClassAccessFlagParser.parseClassAccessFlag(is);
+            parseThisClass(is);
+            parseSuperClass(is);
+            parseInterfacesCount(is);
+            int fieldsCount = parseFieldsCount(is);
+            System.out.println();
+            for (int i = 0; i < fieldsCount; i++) {
+                FieldInfoParser.parseFieldInfo(is);
+            }
         }
     }
 
-//    public static void printByteArray(byte[] bytes) {
-//        Assert.notNull(bytes, "要打印的byte数组不能为null");
-//        Byte[] byteArray = ByteUtil.b2B(bytes);
-//        for (Byte b : byteArray) {
-//            System.out.println(Integer.toHexString(b));
-//        }
-//    }
+    @SneakyThrows
+    public static void parseMagic(InputStream is) {
+        int magic = ParserSupport.readU4(is);
+        Assertions.assertEquals(magic, 0xCAFEBABE);
+        System.out.println("magic:\t" + Integer.toHexString(magic));
+    }
+
+    @SneakyThrows
+    public static void parseMinorAndMajor(InputStream is) {
+        // minor
+        int minor = ParserSupport.readU2(is);
+        System.out.println("minor:\t" + minor);
+        // minor
+        int major = ParserSupport.readU2(is);
+        System.out.println("major:\t" + major);
+        // java version
+        JavaVersionShadow javaVersionShadow = JavaVersionShadow.builder()
+                .major(major).minor(minor).build();
+        JavaVersion javaVersion = JavaVersionSupport.parseJavaVersion(javaVersionShadow);
+        System.out.println("Java Version:\t" + javaVersion);
+    }
+
+    @SneakyThrows
+    public static void parseThisClass(InputStream is) {
+        // this class
+        int thisClass = ParserSupport.readU2(is);
+        System.out.println("this class:\t" + thisClass);
+    }
+
+    @SneakyThrows
+    public static void parseSuperClass(InputStream is) {
+        // super class
+        int superClass = ParserSupport.readU2(is);
+        System.out.println("super class:\t" + superClass);
+    }
+
+    @SneakyThrows
+    public static void parseInterfacesCount(InputStream is) {
+        // interfaces count
+        int interfacesCount = ParserSupport.readU2(is);
+        System.out.println("interfaces count:\t" + interfacesCount);
+    }
+
+    @SneakyThrows
+    public static int parseFieldsCount(InputStream is) {
+        // fields count
+        int fieldsCount = ParserSupport.readU2(is);
+        System.out.println("fields count:\t" + fieldsCount);
+        return fieldsCount;
+    }
 
 }

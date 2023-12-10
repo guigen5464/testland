@@ -1,0 +1,41 @@
+package work.guigen.knowledge.s04_class_format.util;
+
+import lombok.SneakyThrows;
+import work.guigen.util.ByteUtil;
+
+import java.io.InputStream;
+
+public class ParserSupport {
+
+    /**
+     * <a href="https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-4.html#jvms-4.4.7">解析UTF8</a>
+     */
+    @SneakyThrows
+    public static int readU2(InputStream is) {
+        byte[] bytes = is.readNBytes(2);
+        return ByteUtil.bytes2U2(bytes);
+    }
+
+    /**
+     * <a href="https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-4.html#jvms-4.4.7">解析UTF8</a>
+     */
+    @SneakyThrows
+    public static int readU4(InputStream is) {
+        byte[] bytes = is.readNBytes(4);
+        return ByteUtil.bytes2U4(bytes);
+    }
+
+    /**
+     * 读取字符串
+     */
+    @SneakyThrows
+    public static String readUTF8(InputStream is, int length) {
+        return new String(is.readNBytes(length));
+    }
+
+//    @SneakyThrows
+//    public static byte[] readBytes(InputStream is, int length) {
+//        return is.readNBytes(length);
+//    }
+
+}
