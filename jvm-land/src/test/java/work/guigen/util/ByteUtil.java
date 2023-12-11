@@ -21,24 +21,38 @@ public class ByteUtil {
      * byte[]转U2
      */
     public static Integer bytes2U2(byte[] bytes) {
+        return bytes2U2(bytes, 0);
+    }
+
+    /**
+     * byte[]转U2
+     */
+    public static Integer bytes2U2(byte[] bytes, int index) {
         if (bytes != null && bytes.length >= 2) {
-            return (b2s(bytes[0]) << 8)
-                    + b2s(bytes[1]);
+            return (b2s(bytes[index]) << 8)
+                    + b2s(bytes[index + 1]);
         }
-        throw new IllegalArgumentException("byte转u2异常.bytes:" + getDisplayedString(bytes));
+        throw new IllegalArgumentException("byte转u2异常.bytes:" + getDisplayedString(bytes, false));
     }
 
     /**
      * byte[]转U4
      */
     public static Integer bytes2U4(byte[] bytes) {
+        return bytes2U4(bytes, 0);
+    }
+
+    /**
+     * byte[]转U4
+     */
+    public static Integer bytes2U4(byte[] bytes, int index) {
         if (bytes != null && bytes.length >= 4) {
-            return (b2s(bytes[0]) << 24)
-                    + (b2s(bytes[1]) << 16)
-                    + (b2s(bytes[2]) << 8)
-                    + b2s(bytes[3]);
+            return (b2s(bytes[index]) << 24)
+                    + (b2s(bytes[index + 1]) << 16)
+                    + (b2s(bytes[index + 2]) << 8)
+                    + b2s(bytes[index + 3]);
         }
-        throw new IllegalArgumentException("byte转u2异常.bytes:" + getDisplayedString(bytes));
+        throw new IllegalArgumentException("byte转u2异常.bytes:" + getDisplayedString(bytes, false));
     }
 
     public static String byte2Hex(byte b) {
@@ -50,18 +64,39 @@ public class ByteUtil {
         return digits[i >> 4] + "" + digits[i & 0x0f];
     }
 
-    public static String getDisplayedString(byte[] bytes) {
+    /**
+     * 以16进制方式展示bytes
+     */
+    public static String getDisplayedString(byte[] bytes, boolean pretty) {
         if (bytes == null) {
             return null;
         }
-        char[] chars = new char[bytes.length * 2];
+        char[] chars;
+        if (!pretty) {
+            chars = new char[bytes.length * 2];
+        } else {
+            chars = new char[bytes.length * 3];
+        }
         for (int i = 0; i < bytes.length; i++) {
             byte b = bytes[i];
             int bs = b2s(b);
-            chars[i * 2] = digits[bs >> 4];
-            chars[i * 2 + 1] = digits[bs & 0x0f];
+            if (!pretty) {
+                chars[i * 2] = digits[bs >> 4];
+                chars[i * 2 + 1] = digits[bs & 0x0f];
+            } else {
+                chars[i * 3] = digits[bs >> 4];
+                chars[i * 3 + 1] = digits[bs & 0x0f];
+                chars[i * 3 + 2] = ' ';
+            }
         }
         return new String(chars);
+    }
+
+    /**
+     * 以16进制方式展示bytes
+     */
+    public static String getPrettyDisplayedString(byte[] bytes) {
+        return getDisplayedString(bytes, true);
     }
 
     /**
@@ -87,8 +122,8 @@ public class ByteUtil {
     public void testGetDisplayedString() {
         byte[] bytes1 = new byte[]{0x1a, 0x15};
         byte[] bytes2 = new byte[]{-0x7f, 0x7a};
-        System.out.println(getDisplayedString(bytes1));
-        System.out.println(getDisplayedString(bytes2));
+        System.out.println(getDisplayedString(bytes1, false));
+        System.out.println(getDisplayedString(bytes2, false));
     }
 
     @Test

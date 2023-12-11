@@ -7,6 +7,7 @@ import work.guigen.knowledge.s04_class_format.entity.JavaVersionShadow;
 import work.guigen.knowledge.s04_class_format.parser.ClassAccessFlagParser;
 import work.guigen.knowledge.s04_class_format.parser.CpInfoParser;
 import work.guigen.knowledge.s04_class_format.parser.FieldInfoParser;
+import work.guigen.knowledge.s04_class_format.parser.MethodInfoParser;
 import work.guigen.knowledge.s04_class_format.util.JavaVersionSupport;
 import work.guigen.knowledge.s04_class_format.util.ParserSupport;
 
@@ -45,6 +46,11 @@ public class S01_ClassFileParser {
             System.out.println();
             for (int i = 0; i < fieldsCount; i++) {
                 FieldInfoParser.parseFieldInfo(is);
+            }
+            int methodsCount = parseMethodsCount(is);
+            System.out.println();
+            for (int i = 0; i < methodsCount; i++) {
+                MethodInfoParser.parseMethodInfo(is);
             }
         }
     }
@@ -98,6 +104,14 @@ public class S01_ClassFileParser {
         int fieldsCount = ParserSupport.readU2(is);
         System.out.println("fields count:\t" + fieldsCount);
         return fieldsCount;
+    }
+
+    @SneakyThrows
+    public static int parseMethodsCount(InputStream is) {
+        // methods count
+        int methodsCount = ParserSupport.readU2(is);
+        System.out.println("methods count:\t" + methodsCount);
+        return methodsCount;
     }
 
 }

@@ -1,0 +1,600 @@
+C:\develop\Java\jdk-20\bin\java.exe -agentlib:jdwp=transport=dt_socket,address=127.0.0.1:54243,suspend=y,server=n -Dvisualvm.id=441283981693800 -javaagent:C:\Users\18602\AppData\Local\JetBrains\Toolbox\apps\IDEA-U\ch-0\232.9559.62\plugins\java\lib\rt\debugger-agent.jar -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath D:\home\workspaces\jetbrains\IdeaProjects\testland\jvm-land\target\test-classes;D:\home\workspaces\jetbrains\IdeaProjects\testland\jvm-land\target\classes;C:\Users\18602\.m2\repository\org\openjdk\jmc\flightrecorder\8.3.1\flightrecorder-8.3.1.jar;C:\Users\18602\.m2\repository\org\openjdk\jmc\common\8.3.1\common-8.3.1.jar;C:\Users\18602\.m2\repository\org\owasp\encoder\encoder\1.2.3\encoder-1.2.3.jar;C:\Users\18602\.m2\repository\org\lz4\lz4-java\1.8.0\lz4-java-1.8.0.jar;C:\Users\18602\.m2\repository\org\springframework\boot\spring-boot-starter-web\3.2.0\spring-boot-starter-web-3.2.0.jar;C:\Users\18602\.m2\repository\org\springframework\boot\spring-boot-starter\3.2.0\spring-boot-starter-3.2.0.jar;C:\Users\18602\.m2\repository\org\springframework\boot\spring-boot\3.2.0\spring-boot-3.2.0.jar;C:\Users\18602\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\3.2.0\spring-boot-autoconfigure-3.2.0.jar;C:\Users\18602\.m2\repository\org\springframework\boot\spring-boot-starter-logging\3.2.0\spring-boot-starter-logging-3.2.0.jar;C:\Users\18602\.m2\repository\ch\qos\logback\logback-classic\1.4.11\logback-classic-1.4.11.jar;C:\Users\18602\.m2\repository\ch\qos\logback\logback-core\1.4.11\logback-core-1.4.11.jar;C:\Users\18602\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.21.1\log4j-to-slf4j-2.21.1.jar;C:\Users\18602\.m2\repository\org\slf4j\jul-to-slf4j\2.0.9\jul-to-slf4j-2.0.9.jar;C:\Users\18602\.m2\repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar;C:\Users\18602\.m2\repository\org\springframework\spring-core\6.1.1\spring-core-6.1.1.jar;C:\Users\18602\.m2\repository\org\springframework\spring-jcl\6.1.1\spring-jcl-6.1.1.jar;C:\Users\18602\.m2\repository\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar;C:\Users\18602\.m2\repository\org\springframework\boot\spring-boot-starter-json\3.2.0\spring-boot-starter-json-3.2.0.jar;C:\Users\18602\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.3\jackson-databind-2.15.3.jar;C:\Users\18602\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.3\jackson-annotations-2.15.3.jar;C:\Users\18602\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.3\jackson-core-2.15.3.jar;C:\Users\18602\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.15.3\jackson-datatype-jdk8-2.15.3.jar;C:\Users\18602\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.15.3\jackson-datatype-jsr310-2.15.3.jar;C:\Users\18602\.m2\repository\com\fasterxml\jackson\module\jackson-module-parameter-names\2.15.3\jackson-module-parameter-names-2.15.3.jar;C:\Users\18602\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\3.2.0\spring-boot-starter-tomcat-3.2.0.jar;C:\Users\18602\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\10.1.16\tomcat-embed-core-10.1.16.jar;C:\Users\18602\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\10.1.16\tomcat-embed-el-10.1.16.jar;C:\Users\18602\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\10.1.16\tomcat-embed-websocket-10.1.16.jar;C:\Users\18602\.m2\repository\org\springframework\spring-web\6.1.1\spring-web-6.1.1.jar;C:\Users\18602\.m2\repository\org\springframework\spring-beans\6.1.1\spring-beans-6.1.1.jar;C:\Users\18602\.m2\repository\io\micrometer\micrometer-observation\1.12.0\micrometer-observation-1.12.0.jar;C:\Users\18602\.m2\repository\io\micrometer\micrometer-commons\1.12.0\micrometer-commons-1.12.0.jar;C:\Users\18602\.m2\repository\org\springframework\spring-webmvc\6.1.1\spring-webmvc-6.1.1.jar;C:\Users\18602\.m2\repository\org\springframework\spring-aop\6.1.1\spring-aop-6.1.1.jar;C:\Users\18602\.m2\repository\org\springframework\spring-context\6.1.1\spring-context-6.1.1.jar;C:\Users\18602\.m2\repository\org\springframework\spring-expression\6.1.1\spring-expression-6.1.1.jar;C:\Users\18602\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\18602\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.0-M1\junit-jupiter-api-5.10.0-M1.jar;C:\Users\18602\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\18602\.m2\repository\org\junit\platform\junit-platform-commons\1.10.0-M1\junit-platform-commons-1.10.0-M1.jar;C:\Users\18602\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\18602\.m2\repository\org\slf4j\slf4j-api\2.0.9\slf4j-api-2.0.9.jar;C:\Users\18602\.m2\repository\org\slf4j\slf4j-simple\2.0.9\slf4j-simple-2.0.9.jar;C:\Users\18602\.m2\repository\org\apache\logging\log4j\log4j-api\2.21.1\log4j-api-2.21.1.jar;C:\Users\18602\.m2\repository\cglib\cglib\3.3.0\cglib-3.3.0.jar;C:\Users\18602\.m2\repository\org\ow2\asm\asm\7.1\asm-7.1.jar;C:\Users\18602\.m2\repository\cglib\cglib-nodep\3.3.0\cglib-nodep-3.3.0.jar;C:\Users\18602\AppData\Local\JetBrains\Toolbox\apps\IDEA-U\ch-0\232.9559.62\lib\idea_rt.jar work.guigen.knowledge.s04_class_format.S01_ClassFileParser
+Connected to the target VM, address: '127.0.0.1:54243', transport: 'socket'
+/D:/home/workspaces/jetbrains/IdeaProjects/testland/jvm-land/target/test-classes/work/guigen/knowledge/s04_class_format/mock/MockPerson.class
+magic:	cafebabe
+minor:	0
+major:	64
+Java Version:	JDK_20
+常量池个数	:101
+常量池第1个
+tag:	7
+解析: Constant Class
+name index:	2
+
+常量池第2个
+tag:	1
+解析: UTF8
+length:	72
+content:	work/guigen/knowledge/s04_class_format/mock/MockPerson$MockPersonBuilder
+
+常量池第3个
+tag:	10
+解析: Methodref_info
+class index:	1
+name and type index:	4
+
+常量池第4个
+tag:	12
+解析: Name and Type
+name index:	5
+descriptor index:	6
+
+常量池第5个
+tag:	1
+解析: UTF8
+length:	6
+content:	<init>
+
+常量池第6个
+tag:	1
+解析: UTF8
+length:	3
+content:	()V
+
+常量池第7个
+tag:	9
+解析: Fieldref_info
+class index:	8
+name and type index:	9
+
+常量池第8个
+tag:	7
+解析: Constant Class
+name index:	10
+
+常量池第9个
+tag:	12
+解析: Name and Type
+name index:	11
+descriptor index:	12
+
+常量池第10个
+tag:	1
+解析: UTF8
+length:	54
+content:	work/guigen/knowledge/s04_class_format/mock/MockPerson
+
+常量池第11个
+tag:	1
+解析: UTF8
+length:	2
+content:	id
+
+常量池第12个
+tag:	1
+解析: UTF8
+length:	16
+content:	Ljava/lang/Long;
+
+常量池第13个
+tag:	9
+解析: Fieldref_info
+class index:	8
+name and type index:	14
+
+常量池第14个
+tag:	12
+解析: Name and Type
+name index:	15
+descriptor index:	16
+
+常量池第15个
+tag:	1
+解析: UTF8
+length:	4
+content:	name
+
+常量池第16个
+tag:	1
+解析: UTF8
+length:	18
+content:	Ljava/lang/String;
+
+常量池第17个
+tag:	9
+解析: Fieldref_info
+class index:	8
+name and type index:	18
+
+常量池第18个
+tag:	12
+解析: Name and Type
+name index:	19
+descriptor index:	20
+
+常量池第19个
+tag:	1
+解析: UTF8
+length:	3
+content:	age
+
+常量池第20个
+tag:	1
+解析: UTF8
+length:	19
+content:	Ljava/lang/Integer;
+
+常量池第21个
+tag:	10
+解析: Methodref_info
+class index:	8
+name and type index:	22
+
+常量池第22个
+tag:	12
+解析: Name and Type
+name index:	23
+descriptor index:	24
+
+常量池第23个
+tag:	1
+解析: UTF8
+length:	8
+content:	canEqual
+
+常量池第24个
+tag:	1
+解析: UTF8
+length:	21
+content:	(Ljava/lang/Object;)Z
+
+常量池第25个
+tag:	10
+解析: Methodref_info
+class index:	8
+name and type index:	26
+
+常量池第26个
+tag:	12
+解析: Name and Type
+name index:	27
+descriptor index:	28
+
+常量池第27个
+tag:	1
+解析: UTF8
+length:	5
+content:	getId
+
+常量池第28个
+tag:	1
+解析: UTF8
+length:	18
+content:	()Ljava/lang/Long;
+
+常量池第29个
+tag:	10
+解析: Methodref_info
+class index:	30
+name and type index:	31
+
+常量池第30个
+tag:	7
+解析: Constant Class
+name index:	32
+
+常量池第31个
+tag:	12
+解析: Name and Type
+name index:	33
+descriptor index:	24
+
+常量池第32个
+tag:	1
+解析: UTF8
+length:	16
+content:	java/lang/Object
+
+常量池第33个
+tag:	1
+解析: UTF8
+length:	6
+content:	equals
+
+常量池第34个
+tag:	10
+解析: Methodref_info
+class index:	8
+name and type index:	35
+
+常量池第35个
+tag:	12
+解析: Name and Type
+name index:	36
+descriptor index:	37
+
+常量池第36个
+tag:	1
+解析: UTF8
+length:	6
+content:	getAge
+
+常量池第37个
+tag:	1
+解析: UTF8
+length:	21
+content:	()Ljava/lang/Integer;
+
+常量池第38个
+tag:	10
+解析: Methodref_info
+class index:	8
+name and type index:	39
+
+常量池第39个
+tag:	12
+解析: Name and Type
+name index:	40
+descriptor index:	41
+
+常量池第40个
+tag:	1
+解析: UTF8
+length:	7
+content:	getName
+
+常量池第41个
+tag:	1
+解析: UTF8
+length:	20
+content:	()Ljava/lang/String;
+
+常量池第42个
+tag:	10
+解析: Methodref_info
+class index:	30
+name and type index:	43
+
+常量池第43个
+tag:	12
+解析: Name and Type
+name index:	44
+descriptor index:	45
+
+常量池第44个
+tag:	1
+解析: UTF8
+length:	8
+content:	hashCode
+
+常量池第45个
+tag:	1
+解析: UTF8
+length:	3
+content:	()I
+
+常量池第46个
+tag:	18
+解析: Invoke Dynamic
+bootstrap method attr index:	0
+name and type index:	47
+
+常量池第47个
+tag:	12
+解析: Name and Type
+name index:	48
+descriptor index:	49
+
+常量池第48个
+tag:	1
+解析: UTF8
+length:	23
+content:	makeConcatWithConstants
+
+常量池第49个
+tag:	1
+解析: UTF8
+length:	73
+content:	(Ljava/lang/Long;Ljava/lang/String;Ljava/lang/Integer;)Ljava/lang/String;
+
+常量池第50个
+tag:	10
+解析: Methodref_info
+class index:	30
+name and type index:	4
+
+常量池第51个
+tag:	1
+解析: UTF8
+length:	7
+content:	builder
+
+常量池第52个
+tag:	1
+解析: UTF8
+length:	76
+content:	()Lwork/guigen/knowledge/s04_class_format/mock/MockPerson$MockPersonBuilder;
+
+常量池第53个
+tag:	1
+解析: UTF8
+length:	4
+content:	Code
+
+常量池第54个
+tag:	1
+解析: UTF8
+length:	15
+content:	LineNumberTable
+
+常量池第55个
+tag:	1
+解析: UTF8
+length:	18
+content:	LocalVariableTable
+
+常量池第56个
+tag:	1
+解析: UTF8
+length:	4
+content:	this
+
+常量池第57个
+tag:	1
+解析: UTF8
+length:	56
+content:	Lwork/guigen/knowledge/s04_class_format/mock/MockPerson;
+
+常量池第58个
+tag:	1
+解析: UTF8
+length:	5
+content:	setId
+
+常量池第59个
+tag:	1
+解析: UTF8
+length:	19
+content:	(Ljava/lang/Long;)V
+
+常量池第60个
+tag:	1
+解析: UTF8
+length:	7
+content:	setName
+
+常量池第61个
+tag:	1
+解析: UTF8
+length:	21
+content:	(Ljava/lang/String;)V
+
+常量池第62个
+tag:	1
+解析: UTF8
+length:	6
+content:	setAge
+
+常量池第63个
+tag:	1
+解析: UTF8
+length:	22
+content:	(Ljava/lang/Integer;)V
+
+常量池第64个
+tag:	1
+解析: UTF8
+length:	1
+content:	o
+
+常量池第65个
+tag:	1
+解析: UTF8
+length:	18
+content:	Ljava/lang/Object;
+
+常量池第66个
+tag:	1
+解析: UTF8
+length:	5
+content:	other
+
+常量池第67个
+tag:	1
+解析: UTF8
+length:	7
+content:	this$id
+
+常量池第68个
+tag:	1
+解析: UTF8
+length:	8
+content:	other$id
+
+常量池第69个
+tag:	1
+解析: UTF8
+length:	8
+content:	this$age
+
+常量池第70个
+tag:	1
+解析: UTF8
+length:	9
+content:	other$age
+
+常量池第71个
+tag:	1
+解析: UTF8
+length:	9
+content:	this$name
+
+常量池第72个
+tag:	1
+解析: UTF8
+length:	10
+content:	other$name
+
+常量池第73个
+tag:	1
+解析: UTF8
+length:	13
+content:	StackMapTable
+
+常量池第74个
+tag:	1
+解析: UTF8
+length:	5
+content:	PRIME
+
+常量池第75个
+tag:	1
+解析: UTF8
+length:	1
+content:	I
+
+常量池第76个
+tag:	1
+解析: UTF8
+length:	6
+content:	result
+
+常量池第77个
+tag:	1
+解析: UTF8
+length:	3
+content:	$id
+
+常量池第78个
+tag:	1
+解析: UTF8
+length:	4
+content:	$age
+
+常量池第79个
+tag:	1
+解析: UTF8
+length:	5
+content:	$name
+
+常量池第80个
+tag:	1
+解析: UTF8
+length:	8
+content:	toString
+
+常量池第81个
+tag:	1
+解析: UTF8
+length:	56
+content:	(Ljava/lang/Long;Ljava/lang/String;Ljava/lang/Integer;)V
+
+常量池第82个
+tag:	1
+解析: UTF8
+length:	10
+content:	SourceFile
+
+常量池第83个
+tag:	1
+解析: UTF8
+length:	15
+content:	MockPerson.java
+
+常量池第84个
+tag:	1
+解析: UTF8
+length:	11
+content:	NestMembers
+
+常量池第85个
+tag:	1
+解析: UTF8
+length:	16
+content:	BootstrapMethods
+
+常量池第86个
+tag:	15
+解析: method handle
+reference kind:	6
+reference index:	87
+
+常量池第87个
+tag:	10
+解析: Methodref_info
+class index:	88
+name and type index:	89
+
+常量池第88个
+tag:	7
+解析: Constant Class
+name index:	90
+
+常量池第89个
+tag:	12
+解析: Name and Type
+name index:	48
+descriptor index:	91
+
+常量池第90个
+tag:	1
+解析: UTF8
+length:	36
+content:	java/lang/invoke/StringConcatFactory
+
+常量池第91个
+tag:	1
+解析: UTF8
+length:	152
+content:	(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+
+常量池第92个
+tag:	8
+解析: method handle
+string index:	93
+
+常量池第93个
+tag:	1
+解析: UTF8
+length:	31
+content:	MockPerson(id=, name=, age=)
+
+常量池第94个
+tag:	1
+解析: UTF8
+length:	12
+content:	InnerClasses
+
+常量池第95个
+tag:	1
+解析: UTF8
+length:	17
+content:	MockPersonBuilder
+
+常量池第96个
+tag:	7
+解析: Constant Class
+name index:	97
+
+常量池第97个
+tag:	1
+解析: UTF8
+length:	37
+content:	java/lang/invoke/MethodHandles$Lookup
+
+常量池第98个
+tag:	7
+解析: Constant Class
+name index:	99
+
+常量池第99个
+tag:	1
+解析: UTF8
+length:	30
+content:	java/lang/invoke/MethodHandles
+
+常量池第100个
+tag:	1
+解析: UTF8
+length:	6
+content:	Lookup

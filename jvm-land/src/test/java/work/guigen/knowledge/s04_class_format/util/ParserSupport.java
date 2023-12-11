@@ -5,6 +5,8 @@ import work.guigen.util.ByteUtil;
 
 import java.io.InputStream;
 
+import static java.nio.charset.StandardCharsets.UTF_8;
+
 public class ParserSupport {
 
     /**
@@ -30,12 +32,13 @@ public class ParserSupport {
      */
     @SneakyThrows
     public static String readUTF8(InputStream is, int length) {
-        return new String(is.readNBytes(length));
+        byte[] bytes = is.readNBytes(length);
+        return new String(bytes, UTF_8);
     }
 
-//    @SneakyThrows
-//    public static byte[] readBytes(InputStream is, int length) {
-//        return is.readNBytes(length);
-//    }
+    @SneakyThrows
+    public static byte[] readBytes(InputStream is, int length) {
+        return is.readNBytes(length);
+    }
 
 }
