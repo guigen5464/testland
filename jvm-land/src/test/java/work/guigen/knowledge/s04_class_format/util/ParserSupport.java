@@ -13,6 +13,14 @@ public class ParserSupport {
      * <a href="https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-4.html#jvms-4.4.7">解析UTF8</a>
      */
     @SneakyThrows
+    public static int readU1(InputStream is) {
+        return is.read();
+    }
+
+    /**
+     * <a href="https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-4.html#jvms-4.4.7">解析UTF8</a>
+     */
+    @SneakyThrows
     public static int readU2(InputStream is) {
         byte[] bytes = is.readNBytes(2);
         return ByteUtil.bytes2U2(bytes);

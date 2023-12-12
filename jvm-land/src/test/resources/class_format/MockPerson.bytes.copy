@@ -342,8 +342,8 @@ ca fe ba be
 00 13
 00 14
 00 00 attributes_count
-00 0d methods_count
-00 09 method
+00 0d methods_count(13)
+00 09 method(1)
 00 33
 00 34
 00 01 attributes_count
@@ -361,7 +361,7 @@ bb 00 01 59 b7 00 03 b0 code
 00 00 start_pc
 00 09 line_number
 
-00 01 access_flags
+00 01 access_flags method(2)
 00 1b name_index
 00 1c descriptor_index
 00 01 attributes_count
@@ -387,7 +387,7 @@ bb 00 01 59 b7 00 03 b0 code
 00 39 descriptor_index
 00 00 index
 
-00 01 access_flags
+00 01 access_flags method(3)
 00 28 name_index(36)
 00 29 descriptor_index
 00 01 attributes_count
@@ -413,7 +413,7 @@ bb 00 01 59 b7 00 03 b0 code
 00 39
 00 00
 
-00 01 method_info，access_flags
+00 01 method_info，access_flags,method(4)
 00 24
 00 25
 00 01
@@ -432,7 +432,7 @@ bb 00 01 59 b7 00 03 b0 code
 00 00 00 0c
 00 01 00 00 00 05 00 38 00 39 00 00
 
-00 01 method_info，access_flags
+00 01 method_info，access_flags,method(5)
 00 3a
 00 3b
 00 01
@@ -453,7 +453,7 @@ bb 00 01 59 b7 00 03 b0 code
 00 00 00 06 00 38 00 39 00 00
 00 00 00 06 00 0b 00 0c 00 01
 
-00 01 method_info,access_flags
+00 01 method_info,access_flags,method(6)
 00 3c
 00 3d
 00 01
@@ -474,7 +474,7 @@ bb 00 01 59 b7 00 03 b0 code
 00 00 00 06 00 38 00 39 00 00
 00 00 00 06 00 0f 00 10 00 01
 
-00 01 method_info,access_flags
+00 01 method_info,access_flags,method(7)
 00 3e
 00 3f
 00 01
@@ -495,7 +495,7 @@ bb 00 01 59 b7 00 03 b0 code
 00 00 00 06 00 38 00 39 00 00
 00 00 00 06 00 13 00 14 00 01
 
-00 01
+00 01,method(8)
 00 21
 00 18
 00 01
@@ -527,34 +527,262 @@ bb 00 01 59 b7 00 03 b0 code
 00 4d 00 40 00 46 00 41 00 06
 00 6c 00 21 00 47 00 41 00 07
 00 72 00 1b 00 48 00 41 00 08
-00 49
-00 00 00 2b 00 0c 07 08 fc 00 0e 07 00
-08 fd 00 16 07 00 1e 07 00 1e 08 01 fd 00 18 07 00 1e 07 00 1e 09 01 fd 00
-18 07 00 1e 07 00 1e 09 01 00 04 00 17 00 18 00 01 00 35 00 00 00 39 00 01
-00 02 00 00 00 05 2b c1 00 08 ac 00 00 00 02 00 36 00 00 00 06 00 01 00 00
-00 08 00 37 00 00 00 16 00 02 00 00 00 05 00 38 00 39 00 00 00 00 00 05 00
-42 00 41 00 01 00 01 00 2c 00 2d 00 01 00 35 00 00 01 2e 00 02 00 06 00 00
-00 55 10 3b 3c 04 3d 2a b6 00 19 4e 1c 10 3b 68 2d c7 00 08 10 2b a7 00 07
+00 49 StackMapTable
+00 00 00 2b attribute_length
+00 0c number_of_entries
+07 （07）frame_type，same_frame
+08 （08）frame_type，same_frame
+fc （252）append_frame
+00 0e append_frame，offset_delta
+07 verification_type_info，tag ，（Object_variable_info ）
+00 08 cpool_index
+fd （253）append_frame
+00 16 append_frame，offset_delta
+07 verification_type_info，tag ，（Object_variable_info ）
+00 1e cpool_index
+07 verification_type_info，tag ，（Object_variable_info ）
+00 1e cpool_index
+08 （08）frame_type，same_frame
+01 （01）frame_type，same_frame
+fd （253）append_frame
+00 18 append_frame，offset_delta
+07 verification_type_info，tag ，（Object_variable_info ）
+00 1e cpool_index
+07 verification_type_info，tag ，（Object_variable_info ）
+00 1e cpool_index
+09 （09）frame_type，same_frame
+01 （01）frame_type，same_frame
+fd （253）append_frame
+00 18 append_frame，offset_delta
+07 verification_type_info，tag ，（Object_variable_info ）
+00 1e cpool_index
+07 verification_type_info，tag ，（Object_variable_info ）
+00 1e cpool_index
+09 frame_type，same_frame
+01 frame_type，same_frame
+
+00 04 access_flags,method(9)
+00 17
+00 18
+00 01 attributes_count
+00 35 attribute_name_index(53) Code
+00 00 00 39 attribute_length
+00 01
+00 02 max_locals
+00 00 00 05
+2b c1 00 08 ac
+00 00 exception_table_length
+00 02 attributes_count
+00 36
+00 00 00 06
+00 01 00 00 00 08
+00 37
+00 00 00 16
+00 02
+00 00 00 05 00 38 00 39 00 00
+00 00 00 05 00 42 00 41 00 01
+
+00 01,method(10)
+00 2c
+00 2d
+00 01 attributes_count
+00 35 attribute_name_index(53) Code
+00 00 01 2e attribute_length
+00 02
+00 06
+00 00 00 55 code_length
+10 3b 3c 04 3d 2a b6 00 19 4e 1c 10 3b 68 2d c7 00 08 10 2b a7 00 07
 2d b6 00 2a 60 3d 2a b6 00 22 3a 04 1c 10 3b 68 19 04 c7 00 08 10 2b a7 00
 08 19 04 b6 00 2a 60 3d 2a b6 00 26 3a 05 1c 10 3b 68 19 05 c7 00 08 10 2b
-a7 00 08 19 05 b6 00 2a 60 3d 1c ac 00 00 00 03 00 36 00 00 00 06 00 01 00
-00 00 08 00 37 00 00 00 3e 00 06 00 00 00 55 00 38 00 39 00 00 00 03 00 52
-00 4a 00 4b 00 01 00 05 00 50 00 4c 00 4b 00 02 00 0a 00 4b 00 4d 00 41 00
-03 00 23 00 32 00 4e 00 41 00 04 00 3e 00 17 00 4f 00 41 00 05 00 49 00 00
-00 77 00 06 ff 00 17 00 04 07 00 08 01 01 07 00 1e 00 01 01 ff 00 03 00 04
-07 00 08 01 01 07 00 1e 00 02 01 01 ff 00 15 00 05 07 00 08 01 01 07 00 1e
-07 00 1e 00 01 01 ff 00 04 00 05 07 00 08 01 01 07 00 1e 07 00 1e 00 02 01
-01 ff 00 15 00 06 07 00 08 01 01 07 00 1e 07 00 1e 07 00 1e 00 01 01 ff 00
-04 00 06 07 00 08 01 01 07 00 1e 07 00 1e 07 00 1e 00 02 01 01 00 01 00 50
-00 29 00 01 00 35 00 00 00 3c 00 03 00 01 00 00 00 12 2a b6 00 19 2a b6 00
-26 2a b6 00 22 ba 00 2e 00 00 b0 00 00 00 02 00 36 00 00 00 06 00 01 00 00
-00 08 00 37 00 00 00 0c 00 01 00 00 00 12 00 38 00 39 00 00 00 01 00 05 00
-06 00 01 00 35 00 00 00 2f 00 01 00 01 00 00 00 05 2a b7 00 32 b1 00 00 00
-02 00 36 00 00 00 06 00 01 00 00 00 0a 00 37 00 00 00 0c 00 01 00 00 00 05
-00 38 00 39 00 00 00 01 00 05 00 51 00 01 00 35 00 00 00 5c 00 02 00 04 00
-00 00 14 2a b7 00 32 2a 2b b5 00 07 2a 2c b5 00 0d 2a 2d b5 00 11 b1 00 00
-00 02 00 36 00 00 00 06 00 01 00 00 00 0b 00 37 00 00 00 2a 00 04 00 00 00
-14 00 38 00 39 00 00 00 00 00 14 00 0b 00 0c 00 01 00 00 00 14 00 0f 00 10
-00 02 00 00 00 14 00 13 00 14 00 03 00 04 00 52 00 00 00 02 00 53 00 54 00
-00 00 04 00 01 00 01 00 55 00 00 00 08 00 01 00 56 00 01 00 5c 00 5e 00 00
-00 12 00 02 00 01 00 08 00 5f 00 09 00 60 00 62 00 64 00 19
+a7 00 08 19 05 b6 00 2a 60 3d 1c ac
+00 00 exception_table_length
+00 03 attributes_count
+00 36 （LineNumberTable）
+00 00 00 06
+00 01 00 00 00 08
+00 37
+00 00 00 3e
+00 06
+00 00 00 55 00 38 00 39 00 00
+00 03 00 52 00 4a 00 4b 00 01
+00 05 00 50 00 4c 00 4b 00 02
+00 0a 00 4b 00 4d 00 41 00 03
+00 23 00 32 00 4e 00 41 00 04
+00 3e 00 17 00 4f 00 41 00 05
+00 49 StackMapTable
+00 00 00 77
+00 06 number_of_entries
+ff FULL_FRAME
+00 17 offset_delta
+00 04 number_of_locals
+07 ITEM_Object
+00 08 cpool_index
+01 Integer_variable_info
+01 Integer_variable_info
+07 ITEM_Object
+00 1e cpool_index
+00 01 number_of_stack_items
+01 Integer_variable_info
+ff FULL_FRAME
+00 03 offset_delta
+00 04 number_of_locals
+07
+00 08
+01
+01
+07
+00 1e cpool_index
+00 02 number_of_stack_items
+01
+01
+ff FULL_FRAME
+00 15
+00 05
+07
+00 08
+01
+01
+07
+00 1e
+07
+00 1e
+00 01
+01
+ff FULL_FRAME
+00 04
+00 05
+07
+00 08
+01
+01
+07
+00 1e
+07
+00 1e
+00 02
+01
+01
+ff FULL_FRAME
+00 15
+00 06
+07
+00 08
+01
+01
+07
+00 1e
+07
+00 1e
+07
+00 1e
+00 01
+01
+ff FULL_FRAME
+00 04
+00 06
+07
+00 08
+01
+01
+07
+00 1e
+07
+00 1e
+07
+00 1e
+00 02
+01
+01
+
+00 01 access_flags, method(11)
+00 50
+00 29
+00 01 attributes_count
+00 35
+00 00 00 3c
+00 03
+00 01
+00 00 00 12 code_length
+2a b6 00 19 2a b6 00
+26 2a b6 00 22 ba 00 2e 00 00 b0
+00 00
+00 02
+00 36 （LineNumberTable）
+00 00 00 06
+00 01 00 00 00 08
+00 37
+00 00 00 0c
+00 01
+00 00 00 12 00 38 00 39 00 00
+
+00 01 method(12)
+00 05
+00 06
+00 01
+00 35
+00 00 00 2f
+00 01
+00 01
+00 00 00 05
+2a b7 00 32 b1
+00 00
+00 02
+00 36
+00 00 00 06
+00 01 00 00 00 0a
+00 37
+00 00 00 0c
+00 01
+00 00 00 05 00 38 00 39 00 00
+
+00 01 method(13)
+00 05
+00 51
+00 01
+00 35
+00 00 00 5c
+00 02
+00 04
+00 00 00 14
+2a b7 00 32 2a 2b b5 00 07 2a 2c b5 00 0d 2a 2d b5 00 11 b1
+00 00
+00 02
+00 36
+00 00 00 06
+00 01 00 00 00 0b
+00 37
+00 00 00 2a
+00 04
+00 00 00 14 00 38 00 39 00 00
+00 00 00 14 00 0b 00 0c 00 01
+00 00 00 14 00 0f 00 10 00 02
+00 00 00 14 00 13 00 14 00 03
+
+00 04 attributes_count
+00 52 SourceFile
+00 00 00 02 attribute_length
+00 53
+
+00 54 NestMembers
+00 00 00 04
+00 01
+00 01
+
+00 55 BootstrapMethods
+00 00 00 08 attribute_length
+00 01 num_bootstrap_methods
+00 56 bootstrap_method_ref
+00 01 num_bootstrap_arguments
+00 5c bootstrap_arguments
+
+00 5e InnerClasses
+00 00 00 12 attribute_length
+00 02 number_of_classes
+00 01 inner_class_info_index
+00 08 outer_class_info_index
+00 5f inner_name_index
+00 09 inner_class_access_flags
+00 60
+00 62
+00 64
+00 19

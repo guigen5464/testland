@@ -4,10 +4,7 @@ import lombok.SneakyThrows;
 import org.junit.jupiter.api.Assertions;
 import work.guigen.knowledge.s04_class_format.entity.JavaVersion;
 import work.guigen.knowledge.s04_class_format.entity.JavaVersionShadow;
-import work.guigen.knowledge.s04_class_format.parser.ClassAccessFlagParser;
-import work.guigen.knowledge.s04_class_format.parser.CpInfoParser;
-import work.guigen.knowledge.s04_class_format.parser.FieldInfoParser;
-import work.guigen.knowledge.s04_class_format.parser.MethodInfoParser;
+import work.guigen.knowledge.s04_class_format.parser.*;
 import work.guigen.knowledge.s04_class_format.util.JavaVersionSupport;
 import work.guigen.knowledge.s04_class_format.util.ParserSupport;
 
@@ -51,6 +48,12 @@ public class S01_ClassFileParser {
             System.out.println();
             for (int i = 0; i < methodsCount; i++) {
                 MethodInfoParser.parseMethodInfo(is);
+            }
+            // attributes_count
+            int attributesCount = parseAttributesCount(is);
+            System.out.println();
+            for (int i = 0; i < attributesCount; i++) {
+                AttributeInfoParser.parseAttributeInfo(is);
             }
         }
     }
@@ -112,6 +115,14 @@ public class S01_ClassFileParser {
         int methodsCount = ParserSupport.readU2(is);
         System.out.println("methods count:\t" + methodsCount);
         return methodsCount;
+    }
+
+    @SneakyThrows
+    public static int parseAttributesCount(InputStream is) {
+        // attributes_count
+        int attributesCount = ParserSupport.readU2(is);
+        System.out.println("attributes count:\t" + attributesCount);
+        return attributesCount;
     }
 
 }

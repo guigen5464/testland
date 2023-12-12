@@ -29,13 +29,22 @@ public class AttributeInfoParser {
             parseLineNumberTable(is);
         } else if ("LocalVariableTable".equals(attribute)) {
             parseLocalVariableTable(is);
-//        } else if ("StackMapTable".equals(attribute)) {
-//            parseStackMapTable(is);
+        } else if ("StackMapTable".equals(attribute)) {
+            parseStackMapTable(is);
+        } else if ("SourceFile".equals(attribute)) {
+            parseSourceFile(is);
+        } else if ("NestMembers".equals(attribute)) {
+            parseNestMembers(is);
+        } else if ("BootstrapMethods".equals(attribute)) {
+            parseBootstrapMethods(is);
+        } else if ("InnerClasses".equals(attribute)) {
+            parseInnerClasses(is);
         } else {
             // TODO,属性的解析（可能不止包括方法）有问题
             byte[] attributeInfoBytes = ParserSupport.readBytes(is, attributeLength);
             String attributeInfo = new String(attributeInfoBytes);
             System.out.println("attributeInfo:\t" + attributeInfo);
+            throw new RuntimeException("这部分代码没写");
         }
     }
 
@@ -139,21 +148,78 @@ public class AttributeInfoParser {
         int numberOfEntries = ParserSupport.readU2(is);
         System.out.println("number of entries:\t" + numberOfEntries);
         for (int i = 0; i < numberOfEntries; i++) {
-            // start_pc
-            int startPc = ParserSupport.readU2(is);
-            System.out.println("start pc:\t" + startPc);
-            // length
-            int length = ParserSupport.readU2(is);
-            System.out.println("length:\t" + length);
-            // name_index
-            int nameIndex = ParserSupport.readU2(is);
-            System.out.println("name index:\t" + nameIndex);
-            // descriptor_index
-            int descriptorIndex = ParserSupport.readU2(is);
-            System.out.println("descriptor index:\t" + descriptorIndex);
-            // index
-            int index = ParserSupport.readU2(is);
-            System.out.println("index:\t" + index);
+            StackMapFrameTypeParser.parseStackMapFrame(is);
+        }
+    }
+
+    /**
+     * <a href="https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-4.html#jvms-4.7.10">...</a>
+     */
+    public static void parseSourceFile(InputStream is) {
+        // sourcefile_index
+        int sourceFileIndex = ParserSupport.readU2(is);
+        System.out.println("source file index:\t" + sourceFileIndex);
+    }
+
+    /**
+     * <a href="https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-4.html#jvms-4.7.29">...</a>
+     */
+    public static void parseNestMembers(InputStream is) {
+        // number_of_classes
+        int numberOfClasses = ParserSupport.readU2(is);
+        System.out.println("number of classes:\t" + numberOfClasses);
+        for (int i = 0; i < numberOfClasses; i++) {
+            // classIndex
+            int classIndex = ParserSupport.readU2(is);
+            System.out.println("classIndex:\t" + classIndex);
+            System.out.println("class:\t" + CpInfoParser.constantPool[classIndex]);
+        }
+    }
+
+    /**
+     * <a href="https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-4.html#jvms-4.7.23">...</a>
+     */
+    public static void parseBootstrapMethods(InputStream is) {
+        // num_bootstrap_methods
+        int numBootstrapMethods = ParserSupport.readU2(is);
+        System.out.println("num bootstrap methods:\t" + numBootstrapMethods);
+        for (int i = 0; i < numBootstrapMethods; i++) {
+            // bootstrap_method_ref
+            int bootstrapMethodRef = ParserSupport.readU2(is);
+            System.out.println("bootstrap method ref:\t" + bootstrapMethodRef);
+            // num_bootstrap_arguments
+            int numBootstrapArguments = ParserSupport.readU2(is);
+            System.out.println("num bootstrap arguments:\t" + numBootstrapArguments);
+            for (int j = 0; j < numBootstrapArguments; j++) {
+                // bootstrap_arguments
+                int bootstrapArguments = ParserSupport.readU2(is);
+                System.out.println("bootstrap arguments:\t" + bootstrapArguments);
+            }
+        }
+    }
+
+    /**
+     * <a href="https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-4.html#jvms-4.7.6">...</a>
+     */
+    public static void parseInnerClasses(InputStream is) {
+        // number_of_classes
+        int numberOfClasses = ParserSupport.readU2(is);
+        System.out.println("number of classes:\t" + numberOfClasses);
+        for (int i = 0; i < numberOfClasses; i++) {
+            // inner_class_info_index
+            int innerClassInfoIndex = ParserSupport.readU2(is);
+            System.out.println("inner class info index:\t" + innerClassInfoIndex);
+            System.out.println("inner class:\t" + CpInfoParser.constantPool[innerClassInfoIndex]);
+            // outer_class_info_index
+            int outerClassInfoIndex = ParserSupport.readU2(is);
+            System.out.println("outer class info index:\t" + outerClassInfoIndex);
+            System.out.println("outer class:\t" + CpInfoParser.constantPool[outerClassInfoIndex]);
+            // inner_name_index
+            int innerNameIndex = ParserSupport.readU2(is);
+            System.out.println("inner name index:\t" + innerNameIndex);
+            // inner_class_access_flags
+            int innerClassAccessFlags = ParserSupport.readU2(is);
+            System.out.println("inner class access flags:\t" + innerClassAccessFlags);
         }
     }
 
