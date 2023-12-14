@@ -64,6 +64,7 @@ public class AttributeInfoParser {
         // code
         byte[] code = ParserSupport.readBytes(is, codeLength);
         System.out.println("code:\t" + ByteUtil.getPrettyDisplayedString(code));
+        CodeParser.parseCode(code);
         // exception_table_length
         int exceptionTableLength = ParserSupport.readU2(is);
         System.out.println("exception table length:\t" + exceptionTableLength);

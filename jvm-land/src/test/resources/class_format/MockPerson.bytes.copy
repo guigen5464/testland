@@ -352,7 +352,7 @@ ca fe ba be
 00 02 max_stack
 00 00 max_locals
 00 00 00 08 code_length
-bb 00 01 59 b7 00 03 b0 code
+bb 00 01 59 b7 00 03 b0 code (new 00 01 dup invokespecial 00 03 areturn)
 00 00 exception_table_length
 00 01 attributes_count
 00 36 attribute_name_index 常量池第54个值（LineNumberTable）

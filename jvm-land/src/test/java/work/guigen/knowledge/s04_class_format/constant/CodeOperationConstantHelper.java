@@ -1,6 +1,7 @@
 package work.guigen.knowledge.s04_class_format.constant;
 
 import lombok.SneakyThrows;
+import org.apache.commons.collections4.ListUtils;
 import org.junit.jupiter.api.Test;
 import work.guigen.knowledge.s04_class_format.code_generate.Instruction;
 
@@ -9,6 +10,7 @@ import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Optional;
 
 /**
  * 直接从html文档里面截取。一个一个复制太花费时间了。
@@ -17,6 +19,26 @@ public class CodeOperationConstantHelper {
     public static String REGEX = "(.*) =.*\\((.*)\\)";
 
     public static List<String> specialInstructions = List.of("goto", "instanceof", "return", "new");
+    public static List<String> errorInstructions = List.of("lookupswitch", "tableswitch", "wide");
+    /**
+     * TODO：invokedynamic,invokeinterface？这个暂时没看懂是2个字节或4个字节
+     */
+    public static List<String> hasParam4Instructions =
+            List.of("goto_w", "invokedynamic", "invokeinterface", "jsr_w", "", "", "", "");
+    public static List<String> hasParam3Instructions = ListUtils.union(hasParam4Instructions,
+            List.of("multianewarray", "", "", "", "", "", ""));
+    public static List<String> hasParam2Instructions = ListUtils.union(hasParam3Instructions,
+            List.of("anewarray", "checkcast", "getfield", "getstatic", "goto",
+                    "if_acmpeq", "if_acmpne", "if_icmpeq", "if_icmpne", "if_icmplt",
+                    "if_icmpge", "if_icmpgt", "if_icmple", "ifeq", "ifne",
+                    "iflt", "ifge", "ifgt", "ifle", "ifnonnull",
+                    "ifnull", "iinc", "invokespecial", "invokestatic", "invokevirtual",
+                    "jsr", "ldc_w", "ldc2_w", "new", "putstatic",
+                    "sipush", "putfield"));
+    public static List<String> hasParam1Instructions = ListUtils.union(hasParam2Instructions,
+            List.of("aload", "astore", "bipush", "dload", "dstore",
+                    "fload", "fstore", "iload", "instanceof", "istore",
+                    "ldc", "lload", "lstore", "newarray", "ret"));
 
     /**
      * 替换部分字符串
@@ -42,10 +64,20 @@ public class CodeOperationConstantHelper {
                         String mnemonic = l.replaceAll(REGEX, "$1");
                         String opcode = l.replaceAll(REGEX, "$2");
                         boolean special = specialInstructions.contains(mnemonic);
+                        boolean hasParam1 = hasParam1Instructions.contains(mnemonic);
+                        boolean hasParam2 = hasParam2Instructions.contains(mnemonic);
+                        boolean hasParam3 = hasParam3Instructions.contains(mnemonic);
+                        boolean hasParam4 = hasParam4Instructions.contains(mnemonic);
+                        boolean hasError = errorInstructions.contains(mnemonic);
                         Instruction instruction = Instruction.builder()
                                 .mnemonic(mnemonic)
                                 .opcode(opcode)
                                 .special(special)
+                                .hasParam1(hasParam1)
+                                .hasParam2(hasParam2)
+                                .hasParam3(hasParam3)
+                                .hasParam4(hasParam4)
+                                .error(hasError)
                                 .build();
                         instructions.add(instruction);
                     }
@@ -55,6 +87,8 @@ public class CodeOperationConstantHelper {
         System.out.println("\n\n");
         generateConstantCode(instructions);
         generateParseOpcode(instructions);
+        // 单个打印测试
+        generateSingleTestParseOpcode(instructions);
     }
 
     /**
@@ -87,8 +121,41 @@ public class CodeOperationConstantHelper {
         }
     }
 
+
     public static String generateSingleParseOpcode(Instruction instruction) {
-        return "case CodeOperationConstant." + generateMnemonicAlias(instruction) + " -> {}";
+        if (instruction.getError()) {
+            // TODO：特殊的几个指令，还没处理
+            return "case CodeOperationConstant." + generateMnemonicAlias(instruction) + " -> throw new RuntimeException();";
+        } else if (!instruction.getHasParam1()) {
+            return "case CodeOperationConstant." + generateMnemonicAlias(instruction) + " -> System.out.println(\"" + instruction.getMnemonic() + "\");";
+        } else {
+            /*
+                示例：
+                case CodeOperationConstant.anewarray -> {
+                    i++;
+                    int param1 = bytes[i];
+                    i++;
+                    int param2 = bytes[i];
+                    System.out.println("anewarray" + " " + param1 + " " + param2);
+                }
+             */
+            StringBuilder builder = new StringBuilder();
+            builder.append("case CodeOperationConstant.").append(generateMnemonicAlias(instruction)).append(" -> {\n");
+            int paramNums = instruction.getHasParam4() ?
+                    4 : (instruction.getHasParam3() ?
+                    3 : (instruction.getHasParam2() ?
+                    2 : 1));
+            for (int i = 0; i < paramNums; i++) {
+                builder.append("i++;\n");
+                builder.append("int param").append(i + 1).append(" = bytes[i];\n");
+            }
+            builder.append("System.out.println(\"").append(generateMnemonicAlias(instruction)).append("\" ");
+            for (int i = 0; i < paramNums; i++) {
+                builder.append("+ \" \" + param").append(i + 1).append(" ");
+            }
+            builder.append(");\n}");
+            return builder.toString();
+        }
     }
 
     public static String generateMnemonicAlias(Instruction instruction) {
@@ -96,9 +163,26 @@ public class CodeOperationConstantHelper {
     }
 
 
+    /**
+     * 生成单个
+     */
+    public static void generateSingleTestParseOpcode(List<Instruction> instructions) {
+        if (printSingleCodeAnalysis) {
+            // 单个打印测试
+            String mnemonic = "anewarray";
+            Optional<Instruction> testInstruction = instructions.stream()
+                    .filter(instruction -> mnemonic.equals(instruction.getMnemonic()))
+                    .findFirst();
+            testInstruction.ifPresent(instruction ->
+                    System.out.println(generateSingleParseOpcode(instruction)));
+        }
+    }
+
+
     public static boolean printOriginalMatched = false;
     public static boolean printConstantCode = false;
     public static boolean printCodeAnalysis = true;
+    public static boolean printSingleCodeAnalysis = false;
 
 
     @Test
