@@ -1,7 +1,7 @@
 package work.guigen.knowledge.s04_class_format.util;
 
 import lombok.SneakyThrows;
-import work.guigen.util.ByteUtil;
+import work.guigen.util.ByteUtils;
 
 import java.io.InputStream;
 import java.net.URL;
@@ -21,7 +21,7 @@ public class S01_ClassFileParserSupport {
         int count = 0;
         try (InputStream is = classUrl.openStream()) {
             while ((b = is.read()) != -1) {
-                System.out.print(ByteUtil.int2Hex(b) + " ");
+                System.out.print(ByteUtils.byte2Hex((byte) b) + " ");
                 count++;
                 if (count % LINE_BREAK == 0) {
                     System.out.println();

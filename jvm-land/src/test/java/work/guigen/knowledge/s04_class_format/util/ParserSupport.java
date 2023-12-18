@@ -1,7 +1,7 @@
 package work.guigen.knowledge.s04_class_format.util;
 
 import lombok.SneakyThrows;
-import work.guigen.util.JvmByteUtil;
+import work.guigen.util.JvmByteUtils;
 
 import java.io.InputStream;
 
@@ -23,7 +23,7 @@ public class ParserSupport {
     @SneakyThrows
     public static int readU2(InputStream is) {
         byte[] bytes = is.readNBytes(2);
-        return JvmByteUtil.bytes2U2(bytes);
+        return JvmByteUtils.bytes2U2(bytes);
     }
 
     /**
@@ -32,7 +32,7 @@ public class ParserSupport {
     @SneakyThrows
     public static int readU4(InputStream is) {
         byte[] bytes = is.readNBytes(4);
-        return JvmByteUtil.bytes2U4(bytes);
+        return JvmByteUtils.bytes2U4(bytes);
     }
 
     /**

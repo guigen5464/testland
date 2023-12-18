@@ -2,7 +2,7 @@ package work.guigen.knowledge.s04_class_format.parser;
 
 import lombok.SneakyThrows;
 import work.guigen.knowledge.s04_class_format.util.ParserSupport;
-import work.guigen.util.ByteUtil;
+import work.guigen.util.ByteUtils;
 
 import java.io.InputStream;
 
@@ -63,7 +63,7 @@ public class AttributeInfoParser {
         System.out.println("code length:\t" + codeLength);
         // code
         byte[] code = ParserSupport.readBytes(is, codeLength);
-        System.out.println("code:\t" + ByteUtil.getPrettyDisplayedString(code));
+        System.out.println("code:\t" + ByteUtils.getPrettyDisplayedString(code));
         CodeParser.parseCode(code);
         // exception_table_length
         int exceptionTableLength = ParserSupport.readU2(is);
