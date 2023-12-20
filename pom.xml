@@ -19,6 +19,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.compiler.source>20</maven.compiler.source>
     <maven.compiler.target>20</maven.compiler.target>
+    <guigen.projects.version>2.0.8</guigen.projects.version>
   </properties>
 
   <dependencies>
@@ -98,7 +99,12 @@
       <dependency>
           <groupId>work.guigen.projects</groupId>
           <artifactId>common</artifactId>
-          <version>2.0.5</version>
+          <version>${guigen.projects.version}</version>
+      </dependency>
+      <dependency>
+          <groupId>work.guigen.projects</groupId>
+          <artifactId>mock</artifactId>
+          <version>${guigen.projects.version}</version>
       </dependency>
   </dependencies>
 
