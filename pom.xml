@@ -13,6 +13,8 @@
       <module>java-land</module>
     <module>javafx-land</module>
       <module>jvm-land</module>
+    <module>spring-land</module>
+    <module>spring-cloud-land</module>
   </modules>
 
   <properties>
@@ -23,12 +25,7 @@
   </properties>
 
   <dependencies>
-    <!-- https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-starter-web -->
-    <dependency>
-      <groupId>org.springframework.boot</groupId>
-      <artifactId>spring-boot-starter-web</artifactId>
-      <version>3.2.0</version>
-    </dependency>
+
 
     <!-- https://mvnrepository.com/artifact/org.projectlombok/lombok -->
     <dependency>
@@ -114,7 +111,7 @@
       <dependency>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-dependencies</artifactId>
-        <version>3.2.0</version>
+        <version>3.2.1</version>
         <type>pom</type>
         <scope>provided</scope>
       </dependency>
