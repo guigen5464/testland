@@ -7,4 +7,4 @@
 
 ## 书签
 
-+ https://bitbucket.org/snakeyaml/snakeyaml/wiki/Documentation#markdown-header-shortcuts
++ https://bitbucket.org/snakeyaml/snakeyaml/wiki/Documentation#markdown-header-enum
