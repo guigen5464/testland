@@ -1,0 +1,11 @@
+guigen.code-generate:
+  - 'name': 'id'
+    'className': 'Long'
+  - 'name': 'name'
+    'className': 'String'
+  - 'name': 'address'
+    'className': 'String'
+  - 'name': 'firstName'
+    'className': 'String'
+  - 'name': 'lastName'
+    'className': 'String'

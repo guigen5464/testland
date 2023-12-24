@@ -18,6 +18,8 @@
     <module>spring-data</module>
     <module>common</module>
       <module>spring-technology</module>
+      <module>spring-boot-land</module>
+      <module>spring-data-land</module>
   </modules>
 
   <properties>

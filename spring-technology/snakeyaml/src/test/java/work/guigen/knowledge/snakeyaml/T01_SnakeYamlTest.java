@@ -12,6 +12,14 @@ import java.util.Map;
 import static com.fasterxml.jackson.databind.PropertyName.construct;
 import static org.junit.jupiter.api.Assertions.*;
 
+/**
+ * 关于yaml格式的一些其他介绍。比如integer，long之类的类型。
+ * 如2.4 Tags这节
+ * <a href="https://yaml.org/spec/1.2.2/#24-tags    ">...</a>
+ *
+ * 或直接参考
+ * <a href="https://bitbucket.org/snakeyaml/snakeyaml/wiki/Documentation#markdown-header-yaml-tags-and-java-types">...</a>
+ */
 public class T01_SnakeYamlTest {
     @Test
     public void testYaml() {
