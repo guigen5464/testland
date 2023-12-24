@@ -8,7 +8,7 @@ import work.guigen.knowledge.snakeyaml.mock.Wheel;
 import java.util.HashMap;
 import java.util.Map;
 
-public class JavaBeansTest {
+public class T05_JavaBeansTest {
     @Test
     public void testJavaBeans() {
         CarWithWheel car1 = new CarWithWheel();

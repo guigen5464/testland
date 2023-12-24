@@ -23,7 +23,10 @@ import java.util.List;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.fail;
 
-public class SafeConstructorExampleTest {
+/**
+ * 这个文件好像没用过。里面的例子不知道什么意思
+ */
+public class T03_SafeConstructorExampleTest {
 
     @SuppressWarnings("unchecked")
     @Test

@@ -13,7 +13,10 @@ import java.util.Map;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-public class DumpingYamlTest {
+/**
+ *
+ */
+public class T04_DumpingYamlTest {
     @Test
     public void testDump() {
         Map<String, Object> data = new HashMap<String, Object>();

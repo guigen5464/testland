@@ -23,7 +23,7 @@ import java.util.TreeMap;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class TypeSafeCollectionsTest {
+public class T02_TypeSafeCollectionsTest {
     @Test
     public void testTypeSafeCollections() {
         Constructor constructor = new Constructor(Car.class, new LoaderOptions());//Car.class is root

@@ -2,23 +2,17 @@ package work.guigen.knowledge.snakeyaml;
 
 import org.junit.jupiter.api.Test;
 import org.yaml.snakeyaml.LoaderOptions;
-import org.yaml.snakeyaml.TypeDescription;
 import org.yaml.snakeyaml.Yaml;
-import org.yaml.snakeyaml.constructor.Constructor;
-import work.guigen.knowledge.snakeyaml.mock.MyCar;
-import work.guigen.knowledge.snakeyaml.mock.MyWheel;
 import work.guigen.knowledge.snakeyaml.mock.Person;
-import work.guigen.knowledge.snakeyaml.mock.Util;
 
 import java.io.*;
-import java.util.Date;
 import java.util.List;
 import java.util.Map;
 
 import static com.fasterxml.jackson.databind.PropertyName.construct;
 import static org.junit.jupiter.api.Assertions.*;
 
-public class SnakeYamlTest {
+public class T01_SnakeYamlTest {
     @Test
     public void testYaml() {
         LoaderOptions options = new LoaderOptions();
