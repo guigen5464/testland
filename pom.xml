@@ -1,140 +1,139 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
-  <modelVersion>4.0.0</modelVersion>
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
 
-  <groupId>work.guigen.knowledge</groupId>
-  <artifactId>testland</artifactId>
-  <version>1.0-SNAPSHOT</version>
-  <packaging>pom</packaging>
-  <modules>
-    <module>spring-jcl-land</module>
-      <module>java-land</module>
-    <module>javafx-land</module>
-      <module>jvm-land</module>
-    <module>spring-land</module>
-    <module>spring-cloud-land</module>
-    <module>spring-data</module>
-    <module>common</module>
-      <module>spring-technology</module>
-      <module>spring-boot-land</module>
-      <module>spring-data-land</module>
-  </modules>
+    <groupId>work.guigen.knowledge</groupId>
+    <artifactId>testland</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <modules>
+        <module>spring-jcl-land</module>
+        <module>java-land</module>
+        <module>javafx-land</module>
+        <module>jvm-land</module>
+        <module>spring-land</module>
+        <module>spring-cloud-land</module>
+        <module>common</module>
+        <module>spring-technology</module>
+        <module>spring-boot-land</module>
+        <module>spring-data-land</module>
+        <module>spring-boot-technology</module>
+    </modules>
 
-  <properties>
-    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <maven.compiler.source>20</maven.compiler.source>
-    <maven.compiler.target>20</maven.compiler.target>
-    <guigen.projects.version>2.0.8</guigen.projects.version>
-  </properties>
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <maven.compiler.source>20</maven.compiler.source>
+        <maven.compiler.target>20</maven.compiler.target>
+        <guigen.projects.version>2.0.8</guigen.projects.version>
+    </properties>
 
-  <dependencies>
-
-
-    <!-- https://mvnrepository.com/artifact/org.projectlombok/lombok -->
-    <dependency>
-      <groupId>org.projectlombok</groupId>
-      <artifactId>lombok</artifactId>
-      <version>1.18.26</version>
-      <scope>provided</scope>
-    </dependency>
-    <!-- https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter-api -->
-    <dependency>
-      <groupId>org.junit.jupiter</groupId>
-      <artifactId>junit-jupiter-api</artifactId>
-      <version>5.10.0-M1</version>
-      <scope>test</scope>
-    </dependency>
-    <!-- https://mvnrepository.com/artifact/org.slf4j/slf4j-api -->
-    <dependency>
-      <groupId>org.slf4j</groupId>
-      <artifactId>slf4j-api</artifactId>
-      <version>2.0.9</version>
-    </dependency>
-    <!-- https://mvnrepository.com/artifact/org.slf4j/slf4j-simple -->
-    <dependency>
-      <groupId>org.slf4j</groupId>
-      <artifactId>slf4j-simple</artifactId>
-      <version>2.0.9</version>
-    </dependency>
-    <!-- https://mvnrepository.com/artifact/org.apache.logging.log4j/log4j-api -->
-    <dependency>
-      <groupId>org.apache.logging.log4j</groupId>
-      <artifactId>log4j-api</artifactId>
-      <version>2.21.1</version>
-    </dependency>
-
-    <!-- https://mvnrepository.com/artifact/cglib/cglib -->
-    <dependency>
-      <groupId>cglib</groupId>
-      <artifactId>cglib</artifactId>
-      <version>3.3.0</version>
-    </dependency>
-    <!-- https://mvnrepository.com/artifact/cglib/cglib-nodep -->
-    <dependency>
-      <groupId>cglib</groupId>
-      <artifactId>cglib-nodep</artifactId>
-      <version>3.3.0</version>
-    </dependency>
-
-    <!-- https://mvnrepository.com/artifact/org.apache.commons/commons-collections4 -->
-    <dependency>
-      <groupId>org.apache.commons</groupId>
-      <artifactId>commons-collections4</artifactId>
-      <version>4.4</version>
-    </dependency>
-
-
-
-    <!-- custom -->
-<!--    <dependency>-->
-<!--      <groupId>work.guigen.projects</groupId>-->
-<!--      <artifactId>mybatis-base</artifactId>-->
-<!--      <version>1.0.5</version>-->
-<!--    </dependency>-->
-<!--    <dependency>-->
-<!--      <groupId>work.guigen.projects</groupId>-->
-<!--      <artifactId>guigen-util</artifactId>-->
-<!--      <version>1.0.5</version>-->
-<!--    </dependency>-->
-      <dependency>
-          <groupId>work.guigen.projects</groupId>
-          <artifactId>common</artifactId>
-          <version>${guigen.projects.version}</version>
-      </dependency>
-      <dependency>
-          <groupId>work.guigen.projects</groupId>
-          <artifactId>mock</artifactId>
-          <version>${guigen.projects.version}</version>
-      </dependency>
-  </dependencies>
-
-  <dependencyManagement>
     <dependencies>
-      <!-- https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-dependencies -->
-      <dependency>
-        <groupId>org.springframework.boot</groupId>
-        <artifactId>spring-boot-dependencies</artifactId>
-        <version>3.2.1</version>
-        <type>pom</type>
-        <scope>provided</scope>
-      </dependency>
-    </dependencies>
-  </dependencyManagement>
 
-  <repositories>
-    <repository>
-      <id>nexus</id>
-      <name>nexus</name>
-      <url>http://nexus.guigen.work/repository/maven-public/</url>
-    </repository>
-    <!--        https://developer.aliyun.com/mvn/guide-->
-    <repository>
-      <id>aliyunmaven</id>
-      <name>阿里云公共仓库</name>
-      <url>https://maven.aliyun.com/repository/public</url>
-    </repository>
-  </repositories>
+
+        <!-- https://mvnrepository.com/artifact/org.projectlombok/lombok -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>1.18.26</version>
+            <scope>provided</scope>
+        </dependency>
+        <!-- https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter-api -->
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter-api</artifactId>
+            <version>5.10.0-M1</version>
+            <scope>test</scope>
+        </dependency>
+        <!-- https://mvnrepository.com/artifact/org.slf4j/slf4j-api -->
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-api</artifactId>
+            <version>2.0.9</version>
+        </dependency>
+        <!-- https://mvnrepository.com/artifact/org.slf4j/slf4j-simple -->
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-simple</artifactId>
+            <version>2.0.9</version>
+        </dependency>
+        <!-- https://mvnrepository.com/artifact/org.apache.logging.log4j/log4j-api -->
+        <dependency>
+            <groupId>org.apache.logging.log4j</groupId>
+            <artifactId>log4j-api</artifactId>
+            <version>2.21.1</version>
+        </dependency>
+
+        <!-- https://mvnrepository.com/artifact/cglib/cglib -->
+        <dependency>
+            <groupId>cglib</groupId>
+            <artifactId>cglib</artifactId>
+            <version>3.3.0</version>
+        </dependency>
+        <!-- https://mvnrepository.com/artifact/cglib/cglib-nodep -->
+        <dependency>
+            <groupId>cglib</groupId>
+            <artifactId>cglib-nodep</artifactId>
+            <version>3.3.0</version>
+        </dependency>
+
+        <!-- https://mvnrepository.com/artifact/org.apache.commons/commons-collections4 -->
+        <dependency>
+            <groupId>org.apache.commons</groupId>
+            <artifactId>commons-collections4</artifactId>
+            <version>4.4</version>
+        </dependency>
+
+
+        <!-- custom -->
+        <!--    <dependency>-->
+        <!--      <groupId>work.guigen.projects</groupId>-->
+        <!--      <artifactId>mybatis-base</artifactId>-->
+        <!--      <version>1.0.5</version>-->
+        <!--    </dependency>-->
+        <!--    <dependency>-->
+        <!--      <groupId>work.guigen.projects</groupId>-->
+        <!--      <artifactId>guigen-util</artifactId>-->
+        <!--      <version>1.0.5</version>-->
+        <!--    </dependency>-->
+        <dependency>
+            <groupId>work.guigen.projects</groupId>
+            <artifactId>common</artifactId>
+            <version>${guigen.projects.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>work.guigen.projects</groupId>
+            <artifactId>mock</artifactId>
+            <version>${guigen.projects.version}</version>
+        </dependency>
+    </dependencies>
+
+    <dependencyManagement>
+        <dependencies>
+            <!-- https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-dependencies -->
+            <dependency>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-dependencies</artifactId>
+                <version>3.2.1</version>
+                <type>pom</type>
+                <scope>provided</scope>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
+    <repositories>
+        <repository>
+            <id>nexus</id>
+            <name>nexus</name>
+            <url>http://nexus.guigen.work/repository/maven-public/</url>
+        </repository>
+        <!--        https://developer.aliyun.com/mvn/guide-->
+        <repository>
+            <id>aliyunmaven</id>
+            <name>阿里云公共仓库</name>
+            <url>https://maven.aliyun.com/repository/public</url>
+        </repository>
+    </repositories>
 
 </project>

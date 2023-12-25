@@ -9,10 +9,7 @@ import org.yaml.snakeyaml.Yaml;
 import org.yaml.snakeyaml.constructor.Constructor;
 import org.yaml.snakeyaml.nodes.Tag;
 import org.yaml.snakeyaml.representer.Representer;
-import work.guigen.knowledge.snakeyaml.mock.Car;
-import work.guigen.knowledge.snakeyaml.mock.MyCar;
-import work.guigen.knowledge.snakeyaml.mock.MyWheel;
-import work.guigen.knowledge.snakeyaml.mock.Wheel;
+import work.guigen.knowledge.snakeyaml.mock.*;
 
 import java.io.FileInputStream;
 import java.io.InputStream;
@@ -28,7 +25,7 @@ public class T02_TypeSafeCollectionsTest {
     public void testTypeSafeCollections() {
         Constructor constructor = new Constructor(Car.class, new LoaderOptions());//Car.class is root
         TypeDescription carDescription = new TypeDescription(Car.class);
-        carDescription.putListPropertyType("wheels", Wheel.class);
+        carDescription.addPropertyParameters("wheels", Wheel.class);
         constructor.addTypeDescription(carDescription);
         Yaml yaml = new Yaml(constructor);
         String pathname = "src/test/resources/snakeyaml/car.yaml";
@@ -105,6 +102,7 @@ public class T02_TypeSafeCollectionsTest {
         }
     }
 
+    @Test
     public void testWithGlobalTag() {
         Map<MyWheel, Date> wheels = new TreeMap<MyWheel, Date>();
         long time = 1248212168084L;
@@ -121,10 +119,13 @@ public class T02_TypeSafeCollectionsTest {
         representer.addClassTag(MyWheel.class, Tag.MAP);
         Yaml yaml = new Yaml(representer);
         String output = yaml.dump(c);
-//        assertEquals(Util.getLocalResource("javabeans/mycar-with-global-tag1.yaml"), output);
+        System.out.println(output);
+        String expected = Util.getLocalResource("snakeyaml/mycar-with-global-tag1.yaml");
+        System.out.println(expected);
+        assertEquals(expected, output);
         // load
-//        Yaml beanLoader = YamlCreator.allowClassPrefix("org.yaml.snakeyaml");
-        Yaml beanLoader = new Yaml();
+        Yaml beanLoader = YamlCreator.allowClassPrefix("work");
+//        Yaml beanLoader = new Yaml();
         MyCar car = beanLoader.loadAs(output, MyCar.class);
         assertNotNull(car);
         assertEquals("00-FF-Q2", car.getPlate());
