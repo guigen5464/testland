@@ -20,6 +20,7 @@
         <module>spring-boot-land</module>
         <module>spring-data-land</module>
         <module>spring-boot-technology</module>
+        <module>jetbrains-technology</module>
     </modules>
 
     <properties>
