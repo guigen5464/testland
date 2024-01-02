@@ -5,7 +5,7 @@
 
     <!-- Public plugin name should be written in Title Case.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/plugin-overview-page.html#plugin-name -->
-    <name>Idea-plugins</name>
+    <name>Example-Plugins</name>
 
     <!-- A displayed Vendor name or Organization ID displayed on the Plugins Page. -->
     <vendor email="guigen5464@163.com" url="https://www.yourcompany.com">Company</vendor>
@@ -33,5 +33,36 @@
             <synonym text="Another Search Term"/>
             <add-to-group group-id="ToolsMenu" anchor="first"/>
         </action>
+
+        <!--        <action id="EditorAction" text="Editor" description="SDK action example"-->
+        <!--                class="work.guigen.idea_plugins.action.EditorMenuAction">-->
+        <!--            <synonym text="EditorAction"/>-->
+        <!--            <add-to-group group-id="EditorPopupMenu" anchor="first"/>-->
+        <!--        </action>-->
+        <group id="Guigen.CodeGenerate"
+               text="Code Generate"
+               popup="true">
+            <add-to-group group-id="EditorPopupMenu" anchor="first"/>
+
+            <action id="GenerateClassAction" text="Editor" description="Generate test class of all file"
+                    class="work.guigen.idea_plugins.action.GenerateClassAction">
+                <synonym text="Generate Test Class of All File"/>
+                <keyboard-shortcut first-keystroke="alt a" keymap="$default"/>
+            </action>
+            <action id="GenerateMethodAction" text="Editor" description="Generate test class of method"
+                    class="work.guigen.idea_plugins.action.GenerateMethodAction">
+                <synonym text="Generate Test Class of Single Method"/>
+                <keyboard-shortcut first-keystroke="alt d" keymap="$default"/>
+            </action>
+
+        </group>
+
+
     </actions>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow id="Sample Calendar" secondary="true" icon="AllIcons.Toolwindows.WebToolWindow" anchor="right"
+                    factoryClass="work.guigen.idea_plugins.toolWindow.SampleCalendarToolWindow"/>
+    </extensions>
+
 </idea-plugin>
