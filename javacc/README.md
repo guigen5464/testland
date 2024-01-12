@@ -4,7 +4,7 @@
   + home page
     + https://javacc.github.io/javacc/
   + tutorial
-    + 
+    + https://javacc.github.io/javacc/tutorials/
   + documentation
     + https://javacc.github.io/javacc/documentation/
 + java
