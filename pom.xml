@@ -21,13 +21,14 @@
         <module>spring-data-land</module>
         <module>spring-boot-technology</module>
         <module>jetbrains-technology</module>
+        <module>javacc</module>
     </modules>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.source>20</maven.compiler.source>
         <maven.compiler.target>20</maven.compiler.target>
-        <guigen.projects.version>2.0.8</guigen.projects.version>
+        <guigen.projects.version>2.1.1</guigen.projects.version>
     </properties>
 
     <dependencies>
@@ -100,7 +101,12 @@
         <!--    </dependency>-->
         <dependency>
             <groupId>work.guigen.projects</groupId>
-            <artifactId>common</artifactId>
+            <artifactId>commons-io</artifactId>
+            <version>${guigen.projects.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>work.guigen.projects</groupId>
+            <artifactId>commons-lang</artifactId>
             <version>${guigen.projects.version}</version>
         </dependency>
         <dependency>

@@ -8,7 +8,15 @@ group = "work.guigen"
 version = "1.0-SNAPSHOT"
 
 repositories {
+  mavenLocal()
   mavenCentral()
+}
+
+dependencies {
+// https://mvnrepository.com/artifact/org.projectlombok/lombok
+  compileOnly("org.projectlombok:lombok:1.18.26")
+  implementation("work.guigen.projects:commons-io:2.1.1")
+
 }
 
 // Configure Gradle IntelliJ Plugin
