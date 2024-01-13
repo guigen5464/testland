@@ -1,0 +1,27 @@
+PARSER_BEGIN(Example)
+
+/** Simple brace matcher. */
+public class Example {
+
+  /** Main entry point. */
+  public static void main(String args[]) throws ParseException {
+    Example parser = new Example(System.in);
+    // parser.Input();
+  }
+
+}
+
+PARSER_END(Example)
+<DEFAULT> MORE : { "a" : S1 }
+
+<S1> MORE :
+{
+  "b"
+    { int l = image.length()-1; image.setCharAt(l, Character.toUpperCase(image.charAt(l))); }
+    : S2
+}
+
+<S2> TOKEN :
+{
+  "cd" { String x = image.toString(); } : DEFAULT
+}

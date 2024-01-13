@@ -1,0 +1,31 @@
+PARSER_BEGIN(Example)
+
+import java.io.ByteArrayInputStream;
+import java.io.InputStream;
+
+/** Simple brace matcher. */
+public class Example {
+
+  /** Main entry point. */
+  public static void main(String args[]) throws ParseException {
+    String content = "abcc";
+    InputStream inputStream = new ByteArrayInputStream(content.getBytes());
+    Example parser = new Example(inputStream);
+    parser.Input();
+  }
+
+}
+
+PARSER_END(Example)
+
+void Input() :
+{}
+{
+  "a" BC() "c"
+}
+
+void BC() :
+{}
+{
+  "b" [ "c" ]
+}

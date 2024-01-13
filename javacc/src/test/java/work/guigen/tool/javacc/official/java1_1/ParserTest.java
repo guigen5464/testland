@@ -4,7 +4,6 @@ import org.junit.jupiter.api.Test;
 
 import java.io.File;
 import java.io.FileInputStream;
-import java.nio.charset.StandardCharsets;
 
 public class ParserTest {
     @Test
@@ -13,7 +12,7 @@ public class ParserTest {
 
         File file = new File(fileName);
         FileInputStream fileInputStream = new FileInputStream(file);
-        JavaParser parser = new JavaParser(fileInputStream, StandardCharsets.UTF_8.name());
+        JavaParser parser = new JavaParser(fileInputStream);
         Token token = parser.CompilationUnit(fileName);
         System.out.println(parser);
     }
