@@ -1,0 +1,2 @@
+.\runJavacc.cmd && .\runTypePackage.cmd
+

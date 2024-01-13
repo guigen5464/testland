@@ -370,12 +370,16 @@ PARSER_END(SimpleJava21Parser)
 /**
 * Program structure
 */
-void CompilationUnit() :
+CompilationUnit CompilationUnit() :
 {}
 {
- [ PackageDeclaration() ]
- ( ImportDeclaration() )*
- ( TypeDeclaration() )*
+    [ PackageDeclaration() ]
+    ( ImportDeclaration() )*
+    ( TypeDeclaration() )*
+    <EOF>
+    {
+        return jjtThis;
+    }
 }
 void PackageDeclaration() :
 {}

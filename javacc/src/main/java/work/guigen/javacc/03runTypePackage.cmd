@@ -1,4 +1,4 @@
-set output_dir=../java/work/guigen/parser/
+set output_dir=../parser/
 set package_name=work.guigen.parser
 
 for /R %output_dir% %%f in (*.java) do (
