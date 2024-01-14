@@ -12,7 +12,7 @@ public class Example3 implements Example3Constants {
 
   /** Main entry point. */
   public static void main(String args[]) throws ParseException {
-    String content = "abcc";
+    String content = "{{{}}}";
     InputStream inputStream = new ByteArrayInputStream(content.getBytes());
     Example3 parser = new Example3(inputStream);
 
