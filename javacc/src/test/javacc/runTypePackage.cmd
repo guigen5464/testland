@@ -1,5 +1,5 @@
-set output_dir=../java/work/guigen/tool/javacc/id_list/
-set package_name=work.guigen.tool.javacc.id_list
+set output_dir=../java/work/guigen/tool/javacc/e1/
+set package_name=work.guigen.tool.javacc.e1
 
 for /R %output_dir% %%f in (*.java) do (
 copy %%f example.txt

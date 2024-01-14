@@ -1,3 +1,2 @@
-set output_dir=..\java\work\guigen\tool\javacc\id_list\
-del %output_dir% /q
-javacc -OUTPUT_DIRECTORY:%output_dir% IdList.jj
+set output_dir=..\java\work\guigen\tool\javacc\e1\
+javacc -OUTPUT_DIRECTORY:%output_dir% E1.jj
