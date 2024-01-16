@@ -135,19 +135,11 @@ TOKEN:
 |
 	< #IDENTIFIER_START:
 		<UNICODE_LETTER>
-	|
-		<DOLLAR_SIGN>
-	|
-		<UNDER_SCORE>
 	>
 |
 	< #IDENTIFIER_PART:
 		<IDENTIFIER_START>
 	>
-|
-	< #DOLLAR_SIGN: "$" >
-|
-	< #UNDER_SCORE: "_" >
 |
 	< #UNICODE_LETTER:
 		["A"-"Z"]
@@ -200,13 +192,7 @@ TOKEN:
 	void FunctionDeclaration() #FunctionDeclaration :
 	{}
 	{
-		"function" Identifier() ( "(" ( FormalParameterList() )? ")" ) #FormalParameterList FunctionBody()
-	}
-
-	void FunctionExpression() #FunctionDeclaration :
-	{}
-	{
-		"function" ( Identifier() )? ( "(" ( FormalParameterList() )? ")" ) #FormalParameterList FunctionBody()
+		"function" Identifier() ( "(" ( FormalParameterList() )? ")" ) #FormalParameterList
 	}
 
 	void FormalParameterList() #void :
@@ -214,13 +200,6 @@ TOKEN:
 	{
 		Identifier() ( "," Identifier() )*
 	}
-
-	void FunctionBody() #Block :
-	{}
-	{
-		"{" (SourceElements())? "}"
-	}
-
 
 	/* Section 14: Program */
 

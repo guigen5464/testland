@@ -35,13 +35,9 @@ public interface EcmaScriptConstants {
   /** RegularExpression Id. */
   int IDENTIFIER_PART = 12;
   /** RegularExpression Id. */
-  int DOLLAR_SIGN = 13;
+  int UNICODE_LETTER = 13;
   /** RegularExpression Id. */
-  int UNDER_SCORE = 14;
-  /** RegularExpression Id. */
-  int UNICODE_LETTER = 15;
-  /** RegularExpression Id. */
-  int HEX_DIGIT = 16;
+  int HEX_DIGIT = 14;
 
   /** Lexical state. */
   int DEFAULT = 0;
@@ -63,16 +59,12 @@ public interface EcmaScriptConstants {
     "<IDENTIFIER_NAME>",
     "<IDENTIFIER_START>",
     "<IDENTIFIER_PART>",
-    "\"$\"",
-    "\"_\"",
     "<UNICODE_LETTER>",
     "<HEX_DIGIT>",
     "\"function\"",
     "\"(\"",
     "\")\"",
     "\",\"",
-    "\"{\"",
-    "\"}\"",
   };
 
 }

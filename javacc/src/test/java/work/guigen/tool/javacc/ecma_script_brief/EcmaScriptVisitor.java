@@ -8,7 +8,6 @@ public interface EcmaScriptVisitor
   public Object visit(ASTIdentifier node, Object data);
   public Object visit(ASTFunctionDeclaration node, Object data);
   public Object visit(ASTFormalParameterList node, Object data);
-  public Object visit(ASTBlock node, Object data);
   public Object visit(ASTProgram node, Object data);
 }
-/* JavaCC - OriginalChecksum=123210e16a380888188a13cb036a9201 (do not edit this line) */
+/* JavaCC - OriginalChecksum=740b5c359b082c866f3c5df3c4739365 (do not edit this line) */

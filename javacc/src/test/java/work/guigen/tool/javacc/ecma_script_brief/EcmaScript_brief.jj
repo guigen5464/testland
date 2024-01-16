@@ -139,19 +139,11 @@ TOKEN:
 |
 	< #IDENTIFIER_START:
 		<UNICODE_LETTER>
-	|
-		<DOLLAR_SIGN>
-	|
-		<UNDER_SCORE>
 	>
 |
 	< #IDENTIFIER_PART:
 		<IDENTIFIER_START>
 	>
-|
-	< #DOLLAR_SIGN: "$" >
-|
-	< #UNDER_SCORE: "_" >
 |
 	< #UNICODE_LETTER:
 		["A"-"Z"]
@@ -164,12 +156,6 @@ TOKEN:
 	< HEX_DIGIT: ["0"-"9"] | ["a"-"f"] | ["A"-"F"] >
 }
 
-
-/*****************************************
- * ECMA SYNTACTIC GRAMMARS  STARTS HERE  *
- *****************************************/
-
-	/* Section 11.1: Primary Expressions */
 
 	void PrimaryExpression()       :
 	{}
@@ -296,74 +282,7 @@ TOKEN:
                                             }
                                           }
                                         }
-/*@egen*/                      FunctionBody()/*@bgen(jjtree)*/
-                } catch (Throwable jjte000) {
-                  if (jjtc000) {
-                    jjtree.clearNodeScope(jjtn000);
-                    jjtc000 = false;
-                  } else {
-                    jjtree.popNode();
-                  }
-                  if (jjte000 instanceof RuntimeException) {
-                    throw (RuntimeException)jjte000;
-                  }
-                  if (jjte000 instanceof ParseException) {
-                    throw (ParseException)jjte000;
-                  }
-                  throw (Error)jjte000;
-                } finally {
-                  if (jjtc000) {
-                    jjtree.closeNodeScope(jjtn000, true);
-                    if (jjtree.nodeCreated()) {
-                     jjtreeCloseNodeScope(jjtn000);
-                    }
-                  }
-                }
-/*@egen*/
-	}
-
-	void FunctionExpression()                      :
-	{/*@bgen(jjtree) FunctionDeclaration */
-  ASTFunctionDeclaration jjtn000 = new ASTFunctionDeclaration(JJTFUNCTIONDECLARATION);
-  boolean jjtc000 = true;
-  jjtree.openNodeScope(jjtn000);
-  jjtreeOpenNodeScope(jjtn000);
-/*@egen*/}
-	{/*@bgen(jjtree) FunctionDeclaration */
-                try {
-/*@egen*/
-		"function" ( Identifier() )?/*@bgen(jjtree) FormalParameterList */
-                                             {
-                                               ASTFormalParameterList jjtn001 = new ASTFormalParameterList(JJTFORMALPARAMETERLIST);
-                                               boolean jjtc001 = true;
-                                               jjtree.openNodeScope(jjtn001);
-                                               jjtreeOpenNodeScope(jjtn001);
-                                             }
-                                             try {
-/*@egen*/ ( "(" ( FormalParameterList() )? ")" )/*@bgen(jjtree)*/
-                                             } catch (Throwable jjte001) {
-                                               if (jjtc001) {
-                                                 jjtree.clearNodeScope(jjtn001);
-                                                 jjtc001 = false;
-                                               } else {
-                                                 jjtree.popNode();
-                                               }
-                                               if (jjte001 instanceof RuntimeException) {
-                                                 throw (RuntimeException)jjte001;
-                                               }
-                                               if (jjte001 instanceof ParseException) {
-                                                 throw (ParseException)jjte001;
-                                               }
-                                               throw (Error)jjte001;
-                                             } finally {
-                                               if (jjtc001) {
-                                                 jjtree.closeNodeScope(jjtn001, true);
-                                                 if (jjtree.nodeCreated()) {
-                                                  jjtreeCloseNodeScope(jjtn001);
-                                                 }
-                                               }
-                                             }
-/*@egen*/                      FunctionBody()/*@bgen(jjtree)*/
+/*@egen*/                     /*@bgen(jjtree)*/
                 } catch (Throwable jjte000) {
                   if (jjtc000) {
                     jjtree.clearNodeScope(jjtn000);
@@ -394,43 +313,6 @@ TOKEN:
 	{
 		Identifier() ( "," Identifier() )*
 	}
-
-	void FunctionBody()        :
-	{/*@bgen(jjtree) Block */
-  ASTBlock jjtn000 = new ASTBlock(JJTBLOCK);
-  boolean jjtc000 = true;
-  jjtree.openNodeScope(jjtn000);
-  jjtreeOpenNodeScope(jjtn000);
-/*@egen*/}
-	{/*@bgen(jjtree) Block */
-                try {
-/*@egen*/
-		"{" (SourceElements())? "}"/*@bgen(jjtree)*/
-                } catch (Throwable jjte000) {
-                  if (jjtc000) {
-                    jjtree.clearNodeScope(jjtn000);
-                    jjtc000 = false;
-                  } else {
-                    jjtree.popNode();
-                  }
-                  if (jjte000 instanceof RuntimeException) {
-                    throw (RuntimeException)jjte000;
-                  }
-                  if (jjte000 instanceof ParseException) {
-                    throw (ParseException)jjte000;
-                  }
-                  throw (Error)jjte000;
-                } finally {
-                  if (jjtc000) {
-                    jjtree.closeNodeScope(jjtn000, true);
-                    if (jjtree.nodeCreated()) {
-                     jjtreeCloseNodeScope(jjtn000);
-                    }
-                  }
-                }
-/*@egen*/
-	}
-
 
 	/* Section 14: Program */
 

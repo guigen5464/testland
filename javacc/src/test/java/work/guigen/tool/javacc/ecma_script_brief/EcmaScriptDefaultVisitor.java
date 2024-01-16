@@ -21,11 +21,8 @@ public class EcmaScriptDefaultVisitor implements EcmaScriptVisitor{
   public Object visit(ASTFormalParameterList node, Object data){
     return defaultVisit(node, data);
   }
-  public Object visit(ASTBlock node, Object data){
-    return defaultVisit(node, data);
-  }
   public Object visit(ASTProgram node, Object data){
     return defaultVisit(node, data);
   }
 }
-/* JavaCC - OriginalChecksum=7801956adb60b1072982d19f8f17c994 (do not edit this line) */
+/* JavaCC - OriginalChecksum=a5c9323620319e8b0127532f936db76b (do not edit this line) */

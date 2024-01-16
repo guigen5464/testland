@@ -8,8 +8,7 @@ public interface EcmaScriptTreeConstants
   public int JJTIDENTIFIER = 2;
   public int JJTFUNCTIONDECLARATION = 3;
   public int JJTFORMALPARAMETERLIST = 4;
-  public int JJTBLOCK = 5;
-  public int JJTPROGRAM = 6;
+  public int JJTPROGRAM = 5;
 
 
   public String[] jjtNodeName = {
@@ -18,8 +17,7 @@ public interface EcmaScriptTreeConstants
     "Identifier",
     "FunctionDeclaration",
     "FormalParameterList",
-    "Block",
     "Program",
   };
 }
-/* JavaCC - OriginalChecksum=41d865a0860184b8306d3bf99368114d (do not edit this line) */
+/* JavaCC - OriginalChecksum=d3da605310f59ac2cf1bb602bb0656db (do not edit this line) */
