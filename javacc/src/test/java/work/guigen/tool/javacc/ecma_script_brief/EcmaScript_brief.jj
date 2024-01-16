@@ -15,67 +15,17 @@
 
 options {
 
-	/*
-	 * Default value is true. If true, all methods and class variables 
-	 * are specified as static in the generated parser and token manager. This allows only 
-	 * one parser object to be present, but it improves the performance of the parser.
-	 */
 	STATIC = false;
-
-	/*
-	 * Options for obtaining debugging information
-	 */
 	DEBUG_PARSER = false;
-
 	DEBUG_TOKEN_MANAGER = false;
-
-	/*
-	 * Default value is false. When set to true, the generated parser 
-	 * uses an input stream object that processes Java Unicode escapes before 
-	 * sending characters to the token manager. 
-	 */
 	JAVA_UNICODE_ESCAPE = true;
-
-	/*
-	 * Default value is false. When set to true, the generated parser 
-	 * uses uses an input stream object that reads Unicode files. By default, ASCII files 
-	 * are assumed. 
-	 */
 	UNICODE_INPUT = true;
-
-	  
-	                                                             
-	                                                                      
-	   
 	           
 
-	  
-	                                                                
-	                                                       
-	   
 	                       
-
-	  
-	                                                  
-	   
-  	                                                     
-
-	  
-	                                                              
-	                                                                               
-	                                 
-	   
 	             
 
-	  
-	                                                               
-	                                                                             
-	   
 	                     
-
-	/*
-	 * JDK Version
-	 */
 	JDK_VERSION = "1.5";
 }
 
@@ -160,17 +110,7 @@ SPECIAL_TOKEN :
 | 
 	< #USP: /* Other Unicode space separator */
 		["\u2000"] 
-		| ["\u2001"] 
-		| ["\u2002"] 
-		| ["\u2003"] 
-		| ["\u2004"] 
-		| ["\u2005"] 
-		| ["\u2006"] 
-		| ["\u2007"]
-		| ["\u2008"] 
-		| ["\u2009"] 
-		| ["\u200a"] 
-		| ["\u200b"]
+		| ["\u2001"]
 		| ["\u3000"]
 	>
 }
@@ -515,36 +455,32 @@ TOKEN:
 |
 	< #IDENTIFIER_START:
 		<UNICODE_LETTER>
-	| 
+	|
 		<DOLLAR_SIGN>
-	| 
+	|
 		<UNDER_SCORE>
-	| 
+	|
 		<UNICODE_ESCAPE_SEQUENCE>
 	>
 |
-	< #IDENTIFIER_PART: 
+	< #IDENTIFIER_PART:
 		<IDENTIFIER_START>
-	| 
+	|
 		<UNICODE_COMBINING_MARK>
-	| 
-		<UNICODE_DIGIT>
-	| 
-		<UNICODE_CONNECTOR_PUNCTUATION>
-	| 
+	|
 		<UNICODE_ESCAPE_SEQUENCE>
 	>
 |
 	< #DOLLAR_SIGN: "$" >
-|  
+|
 	< #UNDER_SCORE: "_" >
 |
-	< #UNICODE_LETTER: 
+	< #UNICODE_LETTER:
 		["A"-"Z"]
 		| ["a"-"z"]
-		| ["A"-"Z"] 
-		| ["a"-"z"] 
-		| ["\u00aa"] 
+		| ["A"-"Z"]
+		| ["a"-"z"]
+		| ["\u00aa"]
 		| ["\u00b5"]
 		| ["\uffda"-"\uffdc"]
 	>
@@ -561,37 +497,17 @@ MORE:
 
 TOKEN:
 {
-	< MC: 
+	< MC:
 		["\u0903"]
 		| ["\u1d17"]
-		| ["\u1d17"] 
+		| ["\u1d17"]
 	>
 |
-	< MN: 
-		["\u0300"-"\u034e"] 
+	< MN:
+		["\u0300"-"\u034e"]
 
 		| ["\ufb1e"]
 		| ["\ufe20"-"\ufe23"]
-	>
-}
-
-TOKEN:
-{
-	< UNICODE_DIGIT: 
-		["0"-"9"] 
-		| ["\u1369"-"\u1371"]
-		| ["\u17e0"-"\u17e9"] 
-		| ["\u1810"-"\u1819"] 
-		| ["\uff10"-"\uff19"] 
-  >
-}
-
-TOKEN:
-{
-	< UNICODE_CONNECTOR_PUNCTUATION: 
-		["_"] 
-	| 
-		["\uff65"]
 	>
 }
 
@@ -736,58 +652,6 @@ TOKEN :
 /*@egen*/
 		{
 			jjtn000.setHexValue(t.image);
-		}
-	|
-		t = <STRING_LITERAL>/*@bgen(jjtree)*/
-                {
-                  jjtree.closeNodeScope(jjtn000, true);
-                  jjtc000 = false;
-                  if (jjtree.nodeCreated()) {
-                   jjtreeCloseNodeScope(jjtn000);
-                  }
-                }
-/*@egen*/
-		{
-			jjtn000.setStringValue(t.image);
-		}
-	|
-		t = <BOOLEAN_LITERAL>/*@bgen(jjtree)*/
-                {
-                  jjtree.closeNodeScope(jjtn000, true);
-                  jjtc000 = false;
-                  if (jjtree.nodeCreated()) {
-                   jjtreeCloseNodeScope(jjtn000);
-                  }
-                }
-/*@egen*/
-		{
-			jjtn000.setBooleanValue(t.image);
-		}
-	|
-		t = <NULL_LITERAL>/*@bgen(jjtree)*/
-                {
-                  jjtree.closeNodeScope(jjtn000, true);
-                  jjtc000 = false;
-                  if (jjtree.nodeCreated()) {
-                   jjtreeCloseNodeScope(jjtn000);
-                  }
-                }
-/*@egen*/
-		{
-			jjtn000.setNullValue();
-		}
-	| 
-		t = <REGULAR_EXPRESSION_LITERAL>/*@bgen(jjtree)*/
-                {
-                  jjtree.closeNodeScope(jjtn000, true);
-                  jjtc000 = false;
-                  if (jjtree.nodeCreated()) {
-                   jjtreeCloseNodeScope(jjtn000);
-                  }
-                }
-/*@egen*/
-		{
-			jjtn000.setRegexValue(t.image);
 		}/*@bgen(jjtree)*/
                 } finally {
                   if (jjtc000) {
@@ -972,9 +836,9 @@ TOKEN :
                 }
                 try {
 /*@egen*/ 
-		( ( 
+		( (
 				LOOKAHEAD("function") FunctionExpression()
-				| PrimaryExpression()  
+				| PrimaryExpression()
 		) (LOOKAHEAD(2) MemberExpressionPart())*	 )/*@bgen(jjtree)*/
                 } catch (Throwable jjte001) {
                   if (jjtc001) {
@@ -2186,7 +2050,7 @@ TOKEN :
                     }
                   }
                 }
-/*@egen*/  
+/*@egen*/
 	}
 
 	void FunctionExpression()                      :

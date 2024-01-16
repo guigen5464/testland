@@ -253,21 +253,17 @@ public interface EcmaScriptConstants {
   /** RegularExpression Id. */
   int MN = 124;
   /** RegularExpression Id. */
-  int UNICODE_DIGIT = 125;
+  int UNICODE_ESCAPE_SEQUENCE = 125;
   /** RegularExpression Id. */
-  int UNICODE_CONNECTOR_PUNCTUATION = 126;
+  int HEX_DIGIT = 126;
   /** RegularExpression Id. */
-  int UNICODE_ESCAPE_SEQUENCE = 127;
+  int SLASHASSIGN = 127;
   /** RegularExpression Id. */
-  int HEX_DIGIT = 128;
+  int SLASH = 128;
   /** RegularExpression Id. */
-  int SLASHASSIGN = 129;
+  int REGULAR_EXPRESSION_LITERAL = 129;
   /** RegularExpression Id. */
-  int SLASH = 130;
-  /** RegularExpression Id. */
-  int REGULAR_EXPRESSION_LITERAL = 131;
-  /** RegularExpression Id. */
-  int BACKSLASH_SEQUENCE = 132;
+  int BACKSLASH_SEQUENCE = 130;
 
   /** Lexical state. */
   int DEFAULT = 0;
@@ -407,8 +403,6 @@ public interface EcmaScriptConstants {
     "<UNICODE_COMBINING_MARK>",
     "<MC>",
     "<MN>",
-    "<UNICODE_DIGIT>",
-    "<UNICODE_CONNECTOR_PUNCTUATION>",
     "<UNICODE_ESCAPE_SEQUENCE>",
     "<HEX_DIGIT>",
     "\"/=\"",

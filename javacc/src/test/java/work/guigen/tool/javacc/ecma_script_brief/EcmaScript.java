@@ -146,46 +146,6 @@ jjtree.closeNodeScope(jjtn000, true);
 jjtn000.setHexValue(t.image);
         break;
         }
-      case STRING_LITERAL:{
-        t = jj_consume_token(STRING_LITERAL);
-jjtree.closeNodeScope(jjtn000, true);
-                  jjtc000 = false;
-                  if (jjtree.nodeCreated()) {
-                   jjtreeCloseNodeScope(jjtn000);
-                  }
-jjtn000.setStringValue(t.image);
-        break;
-        }
-      case BOOLEAN_LITERAL:{
-        t = jj_consume_token(BOOLEAN_LITERAL);
-jjtree.closeNodeScope(jjtn000, true);
-                  jjtc000 = false;
-                  if (jjtree.nodeCreated()) {
-                   jjtreeCloseNodeScope(jjtn000);
-                  }
-jjtn000.setBooleanValue(t.image);
-        break;
-        }
-      case NULL_LITERAL:{
-        t = jj_consume_token(NULL_LITERAL);
-jjtree.closeNodeScope(jjtn000, true);
-                  jjtc000 = false;
-                  if (jjtree.nodeCreated()) {
-                   jjtreeCloseNodeScope(jjtn000);
-                  }
-jjtn000.setNullValue();
-        break;
-        }
-      case REGULAR_EXPRESSION_LITERAL:{
-        t = jj_consume_token(REGULAR_EXPRESSION_LITERAL);
-jjtree.closeNodeScope(jjtn000, true);
-                  jjtc000 = false;
-                  if (jjtree.nodeCreated()) {
-                   jjtreeCloseNodeScope(jjtn000);
-                  }
-jjtn000.setRegexValue(t.image);
-        break;
-        }
       default:
         jj_la1[0] = jj_gen;
         jj_consume_token(-1);
@@ -385,11 +345,7 @@ if (jjtc002) {
     case LPAREN:
     case DECIMAL_LITERAL:
     case HEX_INTEGER_LITERAL:
-    case NULL_LITERAL:
-    case BOOLEAN_LITERAL:
-    case STRING_LITERAL:
-    case IDENTIFIER_NAME:
-    case REGULAR_EXPRESSION_LITERAL:{
+    case IDENTIFIER_NAME:{
 ASTCompositeReference jjtn001 = new ASTCompositeReference(JJTCOMPOSITEREFERENCE);
                   boolean jjtc001 = true;
                   jjtree.openNodeScope(jjtn001);
@@ -404,11 +360,7 @@ ASTCompositeReference jjtn001 = new ASTCompositeReference(JJTCOMPOSITEREFERENCE)
           case LPAREN:
           case DECIMAL_LITERAL:
           case HEX_INTEGER_LITERAL:
-          case NULL_LITERAL:
-          case BOOLEAN_LITERAL:
-          case STRING_LITERAL:
-          case IDENTIFIER_NAME:
-          case REGULAR_EXPRESSION_LITERAL:{
+          case IDENTIFIER_NAME:{
             PrimaryExpression();
             break;
             }
@@ -756,11 +708,7 @@ if (jjtc002) {
       case TILDE:
       case DECIMAL_LITERAL:
       case HEX_INTEGER_LITERAL:
-      case NULL_LITERAL:
-      case BOOLEAN_LITERAL:
-      case STRING_LITERAL:
-      case IDENTIFIER_NAME:
-      case REGULAR_EXPRESSION_LITERAL:{
+      case IDENTIFIER_NAME:{
         ArgumentList();
         break;
         }
@@ -809,11 +757,7 @@ if (jjtc000) {
       case LPAREN:
       case DECIMAL_LITERAL:
       case HEX_INTEGER_LITERAL:
-      case NULL_LITERAL:
-      case BOOLEAN_LITERAL:
-      case STRING_LITERAL:
-      case IDENTIFIER_NAME:
-      case REGULAR_EXPRESSION_LITERAL:{
+      case IDENTIFIER_NAME:{
         MemberExpression();
         break;
         }
@@ -874,11 +818,7 @@ if (jjtc000) {
       case LPAREN:
       case DECIMAL_LITERAL:
       case HEX_INTEGER_LITERAL:
-      case NULL_LITERAL:
-      case BOOLEAN_LITERAL:
-      case STRING_LITERAL:
-      case IDENTIFIER_NAME:
-      case REGULAR_EXPRESSION_LITERAL:{
+      case IDENTIFIER_NAME:{
         PostfixExpression();
         break;
         }
@@ -1599,11 +1539,7 @@ if (jjtc000) {
         case TILDE:
         case DECIMAL_LITERAL:
         case HEX_INTEGER_LITERAL:
-        case NULL_LITERAL:
-        case BOOLEAN_LITERAL:
-        case STRING_LITERAL:
-        case IDENTIFIER_NAME:
-        case REGULAR_EXPRESSION_LITERAL:{
+        case IDENTIFIER_NAME:{
           ConditionalExpression();
           break;
           }
@@ -2268,501 +2204,54 @@ if (jjtc000) {
     finally { jj_save(14, xla); }
   }
 
-  private boolean jj_3_6()
+  private boolean jj_3R_RelationalExpression_741_17_97()
  {
-    if (jj_scan_token(COMMA)) return true;
-    if (jj_3R_PropertyNameAndValue_716_17_19()) return true;
-    return false;
-  }
-
-  private boolean jj_3R_MemberExpression_737_26_42()
- {
-    if (jj_3R_AllocationExpression_743_17_55()) return true;
-    return false;
-  }
-
-  private boolean jj_3R_AssignmentExpression_934_19_50()
- {
-    if (jj_3R_ConditionalExpression_924_17_59()) return true;
-    return false;
-  }
-
-  private boolean jj_3R_LogicalORExpression_910_41_75()
- {
-    if (jj_3R_LogicalOROperator_916_17_80()) return true;
-    if (jj_3R_LogicalANDExpression_898_17_74()) return true;
-    return false;
-  }
-
-  private boolean jj_3R_AllocationExpression_743_17_55()
- {
-    if (jj_scan_token(NEW)) return true;
-    if (jj_3R_MemberExpression_733_17_23()) return true;
-    Token xsp;
-    while (true) {
-      xsp = jj_scanpos;
-      if (jj_3R_AllocationExpression_743_47_62()) { jj_scanpos = xsp; break; }
-    }
-    return false;
-  }
-
-  private boolean jj_3R_AssignmentExpression_933_17_34()
- {
-    Token xsp;
-    xsp = jj_scanpos;
-    if (jj_3R_AssignmentExpression_933_17_49()) {
-    jj_scanpos = xsp;
-    if (jj_3R_AssignmentExpression_934_19_50()) return true;
-    }
-    return false;
-  }
-
-  private boolean jj_3R_AssignmentExpression_933_17_49()
- {
-    if (jj_3R_LeftHandSideExpression_782_17_24()) return true;
-    if (jj_3R_AssignmentOperator_940_17_25()) return true;
-    if (jj_3R_AssignmentExpression_933_17_34()) return true;
-    return false;
-  }
-
-  private boolean jj_3_8()
- {
-    if (jj_3R_MemberExpressionPart_749_17_20()) return true;
-    return false;
-  }
-
-  private boolean jj_3R_PropertyNameAndValueList_710_42_99()
- {
-    if (jj_scan_token(COMMA)) return true;
-    if (jj_3R_PropertyNameAndValue_716_17_19()) return true;
-    return false;
-  }
-
-  private boolean jj_3R_PropertyNameAndValueList_710_42_93()
- {
-    Token xsp;
-    xsp = jj_scanpos;
-    if (jj_3R_PropertyNameAndValueList_710_42_99()) {
-    jj_scanpos = xsp;
-    if (jj_scan_token(58)) return true;
-    }
-    return false;
-  }
-
-  private boolean jj_3R_MemberExpression_733_17_23()
- {
-    Token xsp;
-    xsp = jj_scanpos;
-    if (jj_3R_MemberExpression_733_17_41()) {
-    jj_scanpos = xsp;
-    if (jj_3R_MemberExpression_737_26_42()) return true;
-    }
-    return false;
-  }
-
-  private boolean jj_3R_MemberExpression_733_17_41()
- {
-    Token xsp;
-    xsp = jj_scanpos;
-    if (jj_3R_MemberExpression_734_33_53()) {
-    jj_scanpos = xsp;
-    if (jj_3R_MemberExpression_735_35_54()) return true;
-    }
-    while (true) {
-      xsp = jj_scanpos;
-      if (jj_3_8()) { jj_scanpos = xsp; break; }
-    }
-    return false;
-  }
-
-  private boolean jj_3R_ConditionalExpression_924_17_59()
- {
-    if (jj_3R_LogicalORExpression_910_17_65()) return true;
-    Token xsp;
-    xsp = jj_scanpos;
-    if (jj_3R_ConditionalExpression_924_41_66()) jj_scanpos = xsp;
-    return false;
-  }
-
-  private boolean jj_3R_LogicalANDExpression_898_40_79()
- {
-    if (jj_3R_LogicalANDOperator_904_17_87()) return true;
-    if (jj_3R_BitwiseORExpression_885_17_78()) return true;
-    return false;
-  }
-
-  private boolean jj_3R_LogicalOROperator_916_17_80()
- {
-    if (jj_scan_token(SC_OR)) return true;
-    return false;
-  }
-
-  private boolean jj_3R_PropertyName_724_17_48()
- {
-    if (jj_scan_token(DECIMAL_LITERAL)) return true;
-    return false;
-  }
-
-  private boolean jj_3R_PropertyName_722_17_33()
- {
-    Token xsp;
-    xsp = jj_scanpos;
-    if (jj_3R_PropertyName_722_17_47()) {
-    jj_scanpos = xsp;
-    if (jj_3R_PropertyName_724_17_48()) return true;
-    }
-    return false;
-  }
-
-  private boolean jj_3R_PropertyName_722_17_47()
- {
-    if (jj_scan_token(STRING_LITERAL)) return true;
-    return false;
-  }
-
-  private boolean jj_3R_LogicalORExpression_910_17_65()
- {
-    if (jj_3R_LogicalANDExpression_898_17_74()) return true;
-    Token xsp;
-    while (true) {
-      xsp = jj_scanpos;
-      if (jj_3R_LogicalORExpression_910_41_75()) { jj_scanpos = xsp; break; }
-    }
-    return false;
-  }
-
-  private boolean jj_3R_BitwiseORExpression_885_41_86()
- {
-    if (jj_3R_BitwiseOROperator_891_17_92()) return true;
-    if (jj_3R_BitwiseXORExpression_873_17_85()) return true;
-    return false;
-  }
-
-  private boolean jj_3R_PropertyNameAndValue_716_17_19()
- {
-    if (jj_3R_PropertyName_722_17_33()) return true;
-    if (jj_scan_token(COLON)) return true;
-    if (jj_3R_AssignmentExpression_933_17_34()) return true;
-    return false;
-  }
-
-  private boolean jj_3R_LogicalANDOperator_904_17_87()
- {
-    if (jj_scan_token(SC_AND)) return true;
-    return false;
-  }
-
-  private boolean jj_3R_PropertyNameAndValueList_710_17_88()
- {
-    if (jj_3R_PropertyNameAndValue_716_17_19()) return true;
-    Token xsp;
-    while (true) {
-      xsp = jj_scanpos;
-      if (jj_3R_PropertyNameAndValueList_710_42_93()) { jj_scanpos = xsp; break; }
-    }
-    return false;
-  }
-
-  private boolean jj_3R_ObjectLiteral_704_23_81()
- {
-    if (jj_3R_PropertyNameAndValueList_710_17_88()) return true;
-    return false;
-  }
-
-  private boolean jj_3R_LogicalANDExpression_898_17_74()
- {
-    if (jj_3R_BitwiseORExpression_885_17_78()) return true;
-    Token xsp;
-    while (true) {
-      xsp = jj_scanpos;
-      if (jj_3R_LogicalANDExpression_898_40_79()) { jj_scanpos = xsp; break; }
-    }
-    return false;
-  }
-
-  private boolean jj_3R_BitwiseXORExpression_873_41_91()
- {
-    if (jj_3R_BitwiseXOROperator_879_17_98()) return true;
-    if (jj_3R_BitwiseANDExpression_861_17_90()) return true;
-    return false;
-  }
-
-  private boolean jj_3R_ObjectLiteral_704_17_76()
- {
-    if (jj_scan_token(LBRACE)) return true;
-    Token xsp;
-    xsp = jj_scanpos;
-    if (jj_3R_ObjectLiteral_704_23_81()) jj_scanpos = xsp;
-    if (jj_scan_token(RBRACE)) return true;
-    return false;
-  }
-
-  private boolean jj_3R_BitwiseOROperator_891_17_92()
- {
-    if (jj_scan_token(BIT_OR)) return true;
-    return false;
-  }
-
-  private boolean jj_3R_SourceElement_1021_74_84()
- {
-    if (jj_3R_Statement_957_17_89()) return true;
-    return false;
-  }
-
-  private boolean jj_3R_BitwiseORExpression_885_17_78()
- {
-    if (jj_3R_BitwiseXORExpression_873_17_85()) return true;
-    Token xsp;
-    while (true) {
-      xsp = jj_scanpos;
-      if (jj_3R_BitwiseORExpression_885_41_86()) { jj_scanpos = xsp; break; }
-    }
-    return false;
-  }
-
-  private boolean jj_3R_BitwiseANDExpression_861_40_97()
- {
-    if (jj_3R_BitwiseANDOperator_867_17_102()) return true;
-    if (jj_3R_EqualityExpression_853_17_96()) return true;
-    return false;
-  }
-
-  private boolean jj_3R_BitwiseXOROperator_879_17_98()
- {
-    if (jj_scan_token(XOR)) return true;
-    return false;
-  }
-
-  private boolean jj_3R_Identifier_693_11_17()
- {
-    if (jj_scan_token(IDENTIFIER_NAME)) return true;
-    return false;
-  }
-
-  private boolean jj_3R_BitwiseXORExpression_873_17_85()
- {
-    if (jj_3R_BitwiseANDExpression_861_17_90()) return true;
-    Token xsp;
-    while (true) {
-      xsp = jj_scanpos;
-      if (jj_3R_BitwiseXORExpression_873_41_91()) { jj_scanpos = xsp; break; }
-    }
-    return false;
-  }
-
-  private boolean jj_3R_Literal_681_17_32()
- {
-    if (jj_scan_token(REGULAR_EXPRESSION_LITERAL)) return true;
-    return false;
-  }
-
-  private boolean jj_3R_BitwiseANDOperator_867_17_102()
- {
-    if (jj_scan_token(BIT_AND)) return true;
-    return false;
-  }
-
-  private boolean jj_3R_Literal_676_17_31()
- {
-    if (jj_scan_token(NULL_LITERAL)) return true;
-    return false;
-  }
-
-  private boolean jj_3R_Literal_671_17_30()
- {
-    if (jj_scan_token(BOOLEAN_LITERAL)) return true;
-    return false;
-  }
-
-  private boolean jj_3R_BitwiseANDExpression_861_17_90()
- {
-    if (jj_3R_EqualityExpression_853_17_96()) return true;
-    Token xsp;
-    while (true) {
-      xsp = jj_scanpos;
-      if (jj_3R_BitwiseANDExpression_861_40_97()) { jj_scanpos = xsp; break; }
-    }
-    return false;
-  }
-
-  private boolean jj_3R_Literal_666_17_29()
- {
-    if (jj_scan_token(STRING_LITERAL)) return true;
-    return false;
-  }
-
-  private boolean jj_3R_EqualityExpression_853_17_96()
- {
-    if (jj_3R_RelationalExpression_845_17_101()) return true;
-    return false;
-  }
-
-  private boolean jj_3R_Literal_661_17_28()
- {
-    if (jj_scan_token(HEX_INTEGER_LITERAL)) return true;
-    return false;
-  }
-
-  private boolean jj_3R_AdditiveExpression_822_46_108()
- {
-    if (jj_3R_AdditiveOperator_828_17_110()) return true;
-    if (jj_3R_MultiplicativeExpression_813_17_107()) return true;
-    return false;
-  }
-
-  private boolean jj_3R_Literal_656_17_27()
- {
-    if (jj_scan_token(DECIMAL_LITERAL)) return true;
-    return false;
-  }
-
-  private boolean jj_3R_Literal_656_17_18()
- {
-    Token xsp;
-    xsp = jj_scanpos;
-    if (jj_3R_Literal_656_17_27()) {
-    jj_scanpos = xsp;
-    if (jj_3R_Literal_661_17_28()) {
-    jj_scanpos = xsp;
-    if (jj_3R_Literal_666_17_29()) {
-    jj_scanpos = xsp;
-    if (jj_3R_Literal_671_17_30()) {
-    jj_scanpos = xsp;
-    if (jj_3R_Literal_676_17_31()) {
-    jj_scanpos = xsp;
-    if (jj_3R_Literal_681_17_32()) return true;
-    }
-    }
-    }
-    }
-    }
-    return false;
-  }
-
-  private boolean jj_3_4()
- {
-    if (jj_3R_Identifier_693_11_17()) return true;
-    return false;
-  }
-
-  private boolean jj_3R_RelationalExpression_845_17_101()
- {
-    if (jj_3R_ShiftExpression_837_17_104()) return true;
-    return false;
-  }
-
-  private boolean jj_3_3()
- {
-    if (jj_scan_token(LPAREN)) return true;
-    return false;
-  }
-
-  private boolean jj_3_2()
- {
-    if (jj_scan_token(LBRACE)) return true;
-    return false;
-  }
-
-  private boolean jj_3_1()
- {
-    if (jj_scan_token(THIS)) return true;
+    if (jj_3R_ShiftExpression_733_17_100()) return true;
     return false;
   }
 
   private boolean jj_3_15()
  {
-    if (jj_3R_FunctionDeclaration_980_17_26()) return true;
+    if (jj_3R_FunctionDeclaration_876_17_26()) return true;
     return false;
   }
 
-  private boolean jj_3R_ShiftExpression_837_17_104()
+  private boolean jj_3R_ShiftExpression_733_17_100()
  {
-    if (jj_3R_AdditiveExpression_822_17_106()) return true;
+    if (jj_3R_AdditiveExpression_718_17_102()) return true;
     return false;
   }
 
-  private boolean jj_3_5()
+  private boolean jj_3R_LeftHandSideExpression_678_70_40()
  {
-    if (jj_3R_Literal_656_17_18()) return true;
+    if (jj_3R_MemberExpression_629_17_23()) return true;
     return false;
   }
 
-  private boolean jj_3R_PrimaryExpression_643_19_72()
+  private boolean jj_3R_FunctionExpression_882_54_64()
  {
-    if (jj_3R_Identifier_693_11_17()) return true;
+    if (jj_3R_FormalParameterList_888_17_53()) return true;
     return false;
   }
 
-  private boolean jj_3R_PrimaryExpression_642_19_71()
+  private boolean jj_3R_SourceElement_917_17_79()
  {
-    if (jj_scan_token(LPAREN)) return true;
-    if (jj_3R_Expression_949_17_51()) return true;
-    if (jj_scan_token(RPAREN)) return true;
+    if (jj_3R_FunctionDeclaration_876_17_26()) return true;
     return false;
   }
 
-  private boolean jj_3R_LeftHandSideExpression_782_70_44()
- {
-    if (jj_3R_MemberExpression_733_17_23()) return true;
-    return false;
-  }
-
-  private boolean jj_3R_PrimaryExpression_641_19_70()
- {
-    if (jj_3R_ObjectLiteral_704_17_76()) return true;
-    return false;
-  }
-
-  private boolean jj_3R_FunctionExpression_986_54_68()
- {
-    if (jj_3R_FormalParameterList_992_17_57()) return true;
-    return false;
-  }
-
-  private boolean jj_3R_PrimaryExpression_640_17_61()
+  private boolean jj_3R_SourceElement_917_17_73()
  {
     Token xsp;
     xsp = jj_scanpos;
-    if (jj_3R_PrimaryExpression_640_17_69()) {
+    if (jj_3R_SourceElement_917_17_79()) {
     jj_scanpos = xsp;
-    if (jj_3R_PrimaryExpression_641_19_70()) {
-    jj_scanpos = xsp;
-    if (jj_3R_PrimaryExpression_642_19_71()) {
-    jj_scanpos = xsp;
-    if (jj_3R_PrimaryExpression_643_19_72()) {
-    jj_scanpos = xsp;
-    if (jj_3_5()) return true;
-    }
-    }
-    }
+    if (jj_3R_SourceElement_917_74_80()) return true;
     }
     return false;
   }
 
-  private boolean jj_3R_PrimaryExpression_640_17_69()
- {
-    if (jj_scan_token(THIS)) return true;
-    return false;
-  }
-
-  private boolean jj_3R_SourceElement_1021_17_83()
- {
-    if (jj_3R_FunctionDeclaration_980_17_26()) return true;
-    return false;
-  }
-
-  private boolean jj_3R_SourceElement_1021_17_77()
- {
-    Token xsp;
-    xsp = jj_scanpos;
-    if (jj_3R_SourceElement_1021_17_83()) {
-    jj_scanpos = xsp;
-    if (jj_3R_SourceElement_1021_74_84()) return true;
-    }
-    return false;
-  }
-
-  private boolean jj_3R_AdditiveOperator_828_17_110()
+  private boolean jj_3R_AdditiveOperator_724_17_106()
  {
     Token xsp;
     xsp = jj_scanpos;
@@ -2773,107 +2262,107 @@ if (jjtc000) {
     return false;
   }
 
-  private boolean jj_3R_CallExpressionPart_763_82_40()
+  private boolean jj_3R_CallExpressionPart_659_82_36()
  {
     if (jj_scan_token(DOT)) return true;
-    if (jj_3R_Identifier_693_11_17()) return true;
+    if (jj_3R_Identifier_589_11_17()) return true;
     return false;
   }
 
-  private boolean jj_3R_SourceElements_1015_18_73()
+  private boolean jj_3R_SourceElements_911_18_69()
  {
-    if (jj_3R_SourceElement_1021_17_77()) return true;
+    if (jj_3R_SourceElement_917_17_73()) return true;
     return false;
   }
 
-  private boolean jj_3R_UnaryExpression_800_41_114()
+  private boolean jj_3R_UnaryExpression_696_41_110()
  {
-    if (jj_3R_UnaryOperator_806_17_115()) return true;
-    if (jj_3R_UnaryExpression_800_17_109()) return true;
+    if (jj_3R_UnaryOperator_702_17_111()) return true;
+    if (jj_3R_UnaryExpression_696_17_105()) return true;
     return false;
   }
 
-  private boolean jj_3R_SourceElements_1015_17_64()
+  private boolean jj_3R_SourceElements_911_17_60()
  {
     Token xsp;
-    if (jj_3R_SourceElements_1015_18_73()) return true;
+    if (jj_3R_SourceElements_911_18_69()) return true;
     while (true) {
       xsp = jj_scanpos;
-      if (jj_3R_SourceElements_1015_18_73()) { jj_scanpos = xsp; break; }
+      if (jj_3R_SourceElements_911_18_69()) { jj_scanpos = xsp; break; }
     }
     return false;
   }
 
-  private boolean jj_3R_UnaryExpression_800_39_112()
+  private boolean jj_3R_UnaryExpression_696_39_108()
  {
     Token xsp;
-    if (jj_3R_UnaryExpression_800_41_114()) return true;
+    if (jj_3R_UnaryExpression_696_41_110()) return true;
     while (true) {
       xsp = jj_scanpos;
-      if (jj_3R_UnaryExpression_800_41_114()) { jj_scanpos = xsp; break; }
+      if (jj_3R_UnaryExpression_696_41_110()) { jj_scanpos = xsp; break; }
     }
     return false;
   }
 
-  private boolean jj_3R_AdditiveExpression_822_17_106()
+  private boolean jj_3R_AdditiveExpression_718_17_102()
  {
-    if (jj_3R_MultiplicativeExpression_813_17_107()) return true;
+    if (jj_3R_MultiplicativeExpression_709_17_103()) return true;
     Token xsp;
     while (true) {
       xsp = jj_scanpos;
-      if (jj_3R_AdditiveExpression_822_46_108()) { jj_scanpos = xsp; break; }
+      if (jj_3R_AdditiveExpression_718_46_104()) { jj_scanpos = xsp; break; }
     }
     return false;
   }
 
-  private boolean jj_3R_FunctionDeclaration_980_49_45()
+  private boolean jj_3R_FunctionDeclaration_876_49_41()
  {
-    if (jj_3R_FormalParameterList_992_17_57()) return true;
+    if (jj_3R_FormalParameterList_888_17_53()) return true;
     return false;
   }
 
-  private boolean jj_3R_FormalParameterList_992_32_63()
+  private boolean jj_3R_FormalParameterList_888_32_59()
  {
     if (jj_scan_token(COMMA)) return true;
-    if (jj_3R_Identifier_693_11_17()) return true;
+    if (jj_3R_Identifier_589_11_17()) return true;
     return false;
   }
 
-  private boolean jj_3R_MultiplicativeExpression_813_17_107()
+  private boolean jj_3R_MultiplicativeExpression_709_17_103()
  {
-    if (jj_3R_UnaryExpression_800_17_109()) return true;
+    if (jj_3R_UnaryExpression_696_17_105()) return true;
     return false;
   }
 
-  private boolean jj_3R_FunctionBody_998_22_58()
+  private boolean jj_3R_FunctionBody_894_22_54()
  {
-    if (jj_3R_SourceElements_1015_17_64()) return true;
+    if (jj_3R_SourceElements_911_17_60()) return true;
     return false;
   }
 
   private boolean jj_3_10()
  {
-    if (jj_3R_MemberExpressionPart_749_17_20()) return true;
+    if (jj_3R_MemberExpressionPart_645_17_20()) return true;
     return false;
   }
 
-  private boolean jj_3R_FunctionExpression_986_30_67()
+  private boolean jj_3R_FunctionExpression_882_30_63()
  {
-    if (jj_3R_Identifier_693_11_17()) return true;
+    if (jj_3R_Identifier_589_11_17()) return true;
     return false;
   }
 
-  private boolean jj_3R_FunctionBody_998_17_46()
+  private boolean jj_3R_FunctionBody_894_17_42()
  {
     if (jj_scan_token(LBRACE)) return true;
     Token xsp;
     xsp = jj_scanpos;
-    if (jj_3R_FunctionBody_998_22_58()) jj_scanpos = xsp;
+    if (jj_3R_FunctionBody_894_22_54()) jj_scanpos = xsp;
     if (jj_scan_token(RBRACE)) return true;
     return false;
   }
 
-  private boolean jj_3R_UnaryOperator_806_17_115()
+  private boolean jj_3R_UnaryOperator_702_17_111()
  {
     Token xsp;
     xsp = jj_scanpos;
@@ -2905,178 +2394,178 @@ if (jjtc000) {
     return false;
   }
 
-  private boolean jj_3R_MemberExpressionPart_750_68_36()
+  private boolean jj_3R_MemberExpressionPart_646_68_32()
  {
     if (jj_scan_token(DOT)) return true;
-    if (jj_3R_Identifier_693_11_17()) return true;
+    if (jj_3R_Identifier_589_11_17()) return true;
     return false;
   }
 
-  private boolean jj_3R_FormalParameterList_992_17_57()
+  private boolean jj_3R_FormalParameterList_888_17_53()
  {
-    if (jj_3R_Identifier_693_11_17()) return true;
+    if (jj_3R_Identifier_589_11_17()) return true;
     Token xsp;
     while (true) {
       xsp = jj_scanpos;
-      if (jj_3R_FormalParameterList_992_32_63()) { jj_scanpos = xsp; break; }
+      if (jj_3R_FormalParameterList_888_32_59()) { jj_scanpos = xsp; break; }
     }
     return false;
   }
 
-  private boolean jj_3R_UnaryExpression_800_17_111()
+  private boolean jj_3R_UnaryExpression_696_17_107()
  {
-    if (jj_3R_PostfixExpression_791_17_113()) return true;
+    if (jj_3R_PostfixExpression_687_17_109()) return true;
     return false;
   }
 
-  private boolean jj_3R_UnaryExpression_800_17_109()
+  private boolean jj_3R_UnaryExpression_696_17_105()
  {
     Token xsp;
     xsp = jj_scanpos;
-    if (jj_3R_UnaryExpression_800_17_111()) {
+    if (jj_3R_UnaryExpression_696_17_107()) {
     jj_scanpos = xsp;
-    if (jj_3R_UnaryExpression_800_39_112()) return true;
+    if (jj_3R_UnaryExpression_696_39_108()) return true;
     }
     return false;
   }
 
-  private boolean jj_3R_FunctionExpression_986_17_60()
+  private boolean jj_3R_FunctionExpression_882_17_56()
  {
     if (jj_scan_token(FUNCTION)) return true;
     Token xsp;
     xsp = jj_scanpos;
-    if (jj_3R_FunctionExpression_986_30_67()) jj_scanpos = xsp;
+    if (jj_3R_FunctionExpression_882_30_63()) jj_scanpos = xsp;
     if (jj_scan_token(LPAREN)) return true;
     xsp = jj_scanpos;
-    if (jj_3R_FunctionExpression_986_54_68()) jj_scanpos = xsp;
+    if (jj_3R_FunctionExpression_882_54_64()) jj_scanpos = xsp;
     if (jj_scan_token(RPAREN)) return true;
-    if (jj_3R_FunctionBody_998_17_46()) return true;
+    if (jj_3R_FunctionBody_894_17_42()) return true;
     return false;
   }
 
   private boolean jj_3_12()
  {
-    if (jj_3R_MemberExpression_733_17_23()) return true;
+    if (jj_3R_MemberExpression_629_17_23()) return true;
     if (jj_scan_token(LPAREN)) return true;
     return false;
   }
 
-  private boolean jj_3R_PostfixExpression_791_17_113()
+  private boolean jj_3R_PostfixExpression_687_17_109()
  {
-    if (jj_3R_LeftHandSideExpression_782_17_24()) return true;
+    if (jj_3R_LeftHandSideExpression_678_17_24()) return true;
     return false;
   }
 
   private boolean jj_3_11()
  {
-    if (jj_3R_CallExpressionPart_762_17_22()) return true;
+    if (jj_3R_CallExpressionPart_658_17_22()) return true;
     return false;
   }
 
-  private boolean jj_3R_FunctionDeclaration_980_17_26()
+  private boolean jj_3R_FunctionDeclaration_876_17_26()
  {
     if (jj_scan_token(FUNCTION)) return true;
-    if (jj_3R_Identifier_693_11_17()) return true;
+    if (jj_3R_Identifier_589_11_17()) return true;
     if (jj_scan_token(LPAREN)) return true;
     Token xsp;
     xsp = jj_scanpos;
-    if (jj_3R_FunctionDeclaration_980_49_45()) jj_scanpos = xsp;
+    if (jj_3R_FunctionDeclaration_876_49_41()) jj_scanpos = xsp;
     if (jj_scan_token(RPAREN)) return true;
-    if (jj_3R_FunctionBody_998_17_46()) return true;
+    if (jj_3R_FunctionBody_894_17_42()) return true;
     return false;
   }
 
-  private boolean jj_3R_StatementList_972_19_105()
+  private boolean jj_3R_StatementList_868_19_101()
  {
-    if (jj_3R_Statement_957_17_89()) return true;
+    if (jj_3R_Statement_853_17_85()) return true;
     return false;
   }
 
-  private boolean jj_3R_Expression_949_42_82()
+  private boolean jj_3R_Expression_845_42_78()
  {
     if (jj_scan_token(COMMA)) return true;
-    if (jj_3R_AssignmentExpression_933_17_34()) return true;
+    if (jj_3R_AssignmentExpression_829_17_30()) return true;
     return false;
   }
 
   private boolean jj_3_9()
  {
-    if (jj_3R_Arguments_768_17_21()) return true;
+    if (jj_3R_Arguments_664_17_21()) return true;
     return false;
   }
 
-  private boolean jj_3R_LeftHandSideExpression_782_17_24()
+  private boolean jj_3R_LeftHandSideExpression_678_17_24()
  {
     Token xsp;
     xsp = jj_scanpos;
-    if (jj_3R_LeftHandSideExpression_782_17_43()) {
+    if (jj_3R_LeftHandSideExpression_678_17_39()) {
     jj_scanpos = xsp;
-    if (jj_3R_LeftHandSideExpression_782_70_44()) return true;
+    if (jj_3R_LeftHandSideExpression_678_70_40()) return true;
     }
     return false;
   }
 
-  private boolean jj_3R_LeftHandSideExpression_782_17_43()
+  private boolean jj_3R_LeftHandSideExpression_678_17_39()
  {
-    if (jj_3R_CallExpression_756_17_56()) return true;
+    if (jj_3R_CallExpression_652_17_52()) return true;
     return false;
   }
 
-  private boolean jj_3R_StatementList_972_17_103()
+  private boolean jj_3R_StatementList_868_17_99()
  {
     Token xsp;
-    if (jj_3R_StatementList_972_19_105()) return true;
+    if (jj_3R_StatementList_868_19_101()) return true;
     while (true) {
       xsp = jj_scanpos;
-      if (jj_3R_StatementList_972_19_105()) { jj_scanpos = xsp; break; }
+      if (jj_3R_StatementList_868_19_101()) { jj_scanpos = xsp; break; }
     }
     return false;
   }
 
-  private boolean jj_3R_Block_966_23_100()
+  private boolean jj_3R_Block_862_23_96()
  {
-    if (jj_3R_StatementList_972_17_103()) return true;
+    if (jj_3R_StatementList_868_17_99()) return true;
     return false;
   }
 
-  private boolean jj_3R_CallExpressionPart_763_31_39()
+  private boolean jj_3R_CallExpressionPart_659_31_35()
  {
     if (jj_scan_token(LBRACKET)) return true;
-    if (jj_3R_Expression_949_17_51()) return true;
+    if (jj_3R_Expression_845_17_47()) return true;
     if (jj_scan_token(RBRACKET)) return true;
     return false;
   }
 
-  private boolean jj_3R_Statement_957_27_94()
+  private boolean jj_3R_Statement_853_27_90()
  {
     return false;
   }
 
-  private boolean jj_3R_Block_966_17_95()
+  private boolean jj_3R_Block_862_17_91()
  {
     if (jj_scan_token(LBRACE)) return true;
     Token xsp;
     xsp = jj_scanpos;
-    if (jj_3R_Block_966_23_100()) jj_scanpos = xsp;
+    if (jj_3R_Block_862_23_96()) jj_scanpos = xsp;
     if (jj_scan_token(RBRACE)) return true;
     return false;
   }
 
-  private boolean jj_3R_ArgumentList_775_17_52()
+  private boolean jj_3R_ArgumentList_671_17_48()
  {
-    if (jj_3R_AssignmentExpression_933_17_34()) return true;
+    if (jj_3R_AssignmentExpression_829_17_30()) return true;
     return false;
   }
 
-  private boolean jj_3R_Arguments_768_22_37()
+  private boolean jj_3R_Arguments_664_22_33()
  {
-    if (jj_3R_ArgumentList_775_17_52()) return true;
+    if (jj_3R_ArgumentList_671_17_48()) return true;
     return false;
   }
 
-  private boolean jj_3R_AllocationExpression_743_47_62()
+  private boolean jj_3R_AllocationExpression_639_47_58()
  {
-    if (jj_3R_Arguments_768_17_21()) return true;
+    if (jj_3R_Arguments_664_17_21()) return true;
     Token xsp;
     while (true) {
       xsp = jj_scanpos;
@@ -3085,40 +2574,40 @@ if (jjtc000) {
     return false;
   }
 
-  private boolean jj_3R_Arguments_768_17_21()
+  private boolean jj_3R_Arguments_664_17_21()
  {
     if (jj_scan_token(LPAREN)) return true;
     Token xsp;
     xsp = jj_scanpos;
-    if (jj_3R_Arguments_768_22_37()) jj_scanpos = xsp;
+    if (jj_3R_Arguments_664_22_33()) jj_scanpos = xsp;
     if (jj_scan_token(RPAREN)) return true;
     return false;
   }
 
-  private boolean jj_3R_Statement_957_17_89()
+  private boolean jj_3R_Statement_853_17_85()
  {
-    if (jj_3R_Statement_957_27_94()) return true;
-    if (jj_3R_Block_966_17_95()) return true;
+    if (jj_3R_Statement_853_27_90()) return true;
+    if (jj_3R_Block_862_17_91()) return true;
     return false;
   }
 
-  private boolean jj_3R_CallExpressionPart_762_17_22()
+  private boolean jj_3R_CallExpressionPart_658_17_34()
+ {
+    if (jj_3R_Arguments_664_17_21()) return true;
+    return false;
+  }
+
+  private boolean jj_3R_CallExpressionPart_658_17_22()
  {
     Token xsp;
     xsp = jj_scanpos;
-    if (jj_3R_CallExpressionPart_762_17_38()) {
+    if (jj_3R_CallExpressionPart_658_17_34()) {
     jj_scanpos = xsp;
-    if (jj_3R_CallExpressionPart_763_31_39()) {
+    if (jj_3R_CallExpressionPart_659_31_35()) {
     jj_scanpos = xsp;
-    if (jj_3R_CallExpressionPart_763_82_40()) return true;
+    if (jj_3R_CallExpressionPart_659_82_36()) return true;
     }
     }
-    return false;
-  }
-
-  private boolean jj_3R_CallExpressionPart_762_17_38()
- {
-    if (jj_3R_Arguments_768_17_21()) return true;
     return false;
   }
 
@@ -3128,30 +2617,30 @@ if (jjtc000) {
     return false;
   }
 
-  private boolean jj_3R_Expression_949_17_51()
+  private boolean jj_3R_Expression_845_17_47()
  {
-    if (jj_3R_AssignmentExpression_933_17_34()) return true;
+    if (jj_3R_AssignmentExpression_829_17_30()) return true;
     Token xsp;
     while (true) {
       xsp = jj_scanpos;
-      if (jj_3R_Expression_949_42_82()) { jj_scanpos = xsp; break; }
+      if (jj_3R_Expression_845_42_78()) { jj_scanpos = xsp; break; }
     }
     return false;
   }
 
-  private boolean jj_3R_ConditionalExpression_924_41_66()
+  private boolean jj_3R_ConditionalExpression_820_41_62()
  {
     if (jj_scan_token(HOOK)) return true;
-    if (jj_3R_AssignmentExpression_933_17_34()) return true;
+    if (jj_3R_AssignmentExpression_829_17_30()) return true;
     if (jj_scan_token(COLON)) return true;
-    if (jj_3R_AssignmentExpression_933_17_34()) return true;
+    if (jj_3R_AssignmentExpression_829_17_30()) return true;
     return false;
   }
 
-  private boolean jj_3R_CallExpression_756_17_56()
+  private boolean jj_3R_CallExpression_652_17_52()
  {
-    if (jj_3R_MemberExpression_733_17_23()) return true;
-    if (jj_3R_Arguments_768_17_21()) return true;
+    if (jj_3R_MemberExpression_629_17_23()) return true;
+    if (jj_3R_Arguments_664_17_21()) return true;
     Token xsp;
     while (true) {
       xsp = jj_scanpos;
@@ -3160,45 +2649,45 @@ if (jjtc000) {
     return false;
   }
 
-  private boolean jj_3R_MemberExpression_735_35_54()
+  private boolean jj_3R_MemberExpression_631_35_50()
  {
-    if (jj_3R_PrimaryExpression_640_17_61()) return true;
+    if (jj_3R_PrimaryExpression_556_17_57()) return true;
     return false;
   }
 
   private boolean jj_3_13()
  {
-    if (jj_3R_LeftHandSideExpression_782_17_24()) return true;
-    if (jj_3R_AssignmentOperator_940_17_25()) return true;
+    if (jj_3R_LeftHandSideExpression_678_17_24()) return true;
+    if (jj_3R_AssignmentOperator_836_17_25()) return true;
     return false;
   }
 
-  private boolean jj_3R_MemberExpression_734_33_53()
+  private boolean jj_3R_MemberExpression_630_33_49()
  {
-    if (jj_3R_FunctionExpression_986_17_60()) return true;
+    if (jj_3R_FunctionExpression_882_17_56()) return true;
     return false;
   }
 
-  private boolean jj_3R_MemberExpressionPart_749_17_35()
+  private boolean jj_3R_MemberExpressionPart_645_17_31()
  {
     if (jj_scan_token(LBRACKET)) return true;
-    if (jj_3R_Expression_949_17_51()) return true;
+    if (jj_3R_Expression_845_17_47()) return true;
     if (jj_scan_token(RBRACKET)) return true;
     return false;
   }
 
-  private boolean jj_3R_MemberExpressionPart_749_17_20()
+  private boolean jj_3R_MemberExpressionPart_645_17_20()
  {
     Token xsp;
     xsp = jj_scanpos;
-    if (jj_3R_MemberExpressionPart_749_17_35()) {
+    if (jj_3R_MemberExpressionPart_645_17_31()) {
     jj_scanpos = xsp;
-    if (jj_3R_MemberExpressionPart_750_68_36()) return true;
+    if (jj_3R_MemberExpressionPart_646_68_32()) return true;
     }
     return false;
   }
 
-  private boolean jj_3R_AssignmentOperator_940_17_25()
+  private boolean jj_3R_AssignmentOperator_836_17_25()
  {
     Token xsp;
     xsp = jj_scanpos;
@@ -3206,7 +2695,7 @@ if (jjtc000) {
     jj_scanpos = xsp;
     if (jj_scan_token(88)) {
     jj_scanpos = xsp;
-    if (jj_scan_token(129)) {
+    if (jj_scan_token(127)) {
     jj_scanpos = xsp;
     if (jj_scan_token(89)) {
     jj_scanpos = xsp;
@@ -3239,9 +2728,420 @@ if (jjtc000) {
     return false;
   }
 
+  private boolean jj_3_6()
+ {
+    if (jj_scan_token(COMMA)) return true;
+    if (jj_3R_PropertyNameAndValue_612_17_19()) return true;
+    return false;
+  }
+
+  private boolean jj_3R_MemberExpression_633_26_38()
+ {
+    if (jj_3R_AllocationExpression_639_17_51()) return true;
+    return false;
+  }
+
+  private boolean jj_3R_AssignmentExpression_830_19_46()
+ {
+    if (jj_3R_ConditionalExpression_820_17_55()) return true;
+    return false;
+  }
+
+  private boolean jj_3R_AllocationExpression_639_17_51()
+ {
+    if (jj_scan_token(NEW)) return true;
+    if (jj_3R_MemberExpression_629_17_23()) return true;
+    Token xsp;
+    while (true) {
+      xsp = jj_scanpos;
+      if (jj_3R_AllocationExpression_639_47_58()) { jj_scanpos = xsp; break; }
+    }
+    return false;
+  }
+
+  private boolean jj_3R_LogicalORExpression_806_41_71()
+ {
+    if (jj_3R_LogicalOROperator_812_17_76()) return true;
+    if (jj_3R_LogicalANDExpression_794_17_70()) return true;
+    return false;
+  }
+
+  private boolean jj_3R_AssignmentExpression_829_17_30()
+ {
+    Token xsp;
+    xsp = jj_scanpos;
+    if (jj_3R_AssignmentExpression_829_17_45()) {
+    jj_scanpos = xsp;
+    if (jj_3R_AssignmentExpression_830_19_46()) return true;
+    }
+    return false;
+  }
+
+  private boolean jj_3R_AssignmentExpression_829_17_45()
+ {
+    if (jj_3R_LeftHandSideExpression_678_17_24()) return true;
+    if (jj_3R_AssignmentOperator_836_17_25()) return true;
+    if (jj_3R_AssignmentExpression_829_17_30()) return true;
+    return false;
+  }
+
+  private boolean jj_3_8()
+ {
+    if (jj_3R_MemberExpressionPart_645_17_20()) return true;
+    return false;
+  }
+
+  private boolean jj_3R_PropertyNameAndValueList_606_42_95()
+ {
+    if (jj_scan_token(COMMA)) return true;
+    if (jj_3R_PropertyNameAndValue_612_17_19()) return true;
+    return false;
+  }
+
+  private boolean jj_3R_PropertyNameAndValueList_606_42_89()
+ {
+    Token xsp;
+    xsp = jj_scanpos;
+    if (jj_3R_PropertyNameAndValueList_606_42_95()) {
+    jj_scanpos = xsp;
+    if (jj_scan_token(58)) return true;
+    }
+    return false;
+  }
+
+  private boolean jj_3R_MemberExpression_629_17_23()
+ {
+    Token xsp;
+    xsp = jj_scanpos;
+    if (jj_3R_MemberExpression_629_17_37()) {
+    jj_scanpos = xsp;
+    if (jj_3R_MemberExpression_633_26_38()) return true;
+    }
+    return false;
+  }
+
+  private boolean jj_3R_MemberExpression_629_17_37()
+ {
+    Token xsp;
+    xsp = jj_scanpos;
+    if (jj_3R_MemberExpression_630_33_49()) {
+    jj_scanpos = xsp;
+    if (jj_3R_MemberExpression_631_35_50()) return true;
+    }
+    while (true) {
+      xsp = jj_scanpos;
+      if (jj_3_8()) { jj_scanpos = xsp; break; }
+    }
+    return false;
+  }
+
+  private boolean jj_3R_ConditionalExpression_820_17_55()
+ {
+    if (jj_3R_LogicalORExpression_806_17_61()) return true;
+    Token xsp;
+    xsp = jj_scanpos;
+    if (jj_3R_ConditionalExpression_820_41_62()) jj_scanpos = xsp;
+    return false;
+  }
+
+  private boolean jj_3R_LogicalANDExpression_794_40_75()
+ {
+    if (jj_3R_LogicalANDOperator_800_17_83()) return true;
+    if (jj_3R_BitwiseORExpression_781_17_74()) return true;
+    return false;
+  }
+
+  private boolean jj_3R_LogicalOROperator_812_17_76()
+ {
+    if (jj_scan_token(SC_OR)) return true;
+    return false;
+  }
+
+  private boolean jj_3R_PropertyName_620_17_44()
+ {
+    if (jj_scan_token(DECIMAL_LITERAL)) return true;
+    return false;
+  }
+
+  private boolean jj_3R_PropertyName_618_17_29()
+ {
+    Token xsp;
+    xsp = jj_scanpos;
+    if (jj_3R_PropertyName_618_17_43()) {
+    jj_scanpos = xsp;
+    if (jj_3R_PropertyName_620_17_44()) return true;
+    }
+    return false;
+  }
+
+  private boolean jj_3R_PropertyName_618_17_43()
+ {
+    if (jj_scan_token(STRING_LITERAL)) return true;
+    return false;
+  }
+
+  private boolean jj_3R_LogicalORExpression_806_17_61()
+ {
+    if (jj_3R_LogicalANDExpression_794_17_70()) return true;
+    Token xsp;
+    while (true) {
+      xsp = jj_scanpos;
+      if (jj_3R_LogicalORExpression_806_41_71()) { jj_scanpos = xsp; break; }
+    }
+    return false;
+  }
+
+  private boolean jj_3R_BitwiseORExpression_781_41_82()
+ {
+    if (jj_3R_BitwiseOROperator_787_17_88()) return true;
+    if (jj_3R_BitwiseXORExpression_769_17_81()) return true;
+    return false;
+  }
+
+  private boolean jj_3R_PropertyNameAndValue_612_17_19()
+ {
+    if (jj_3R_PropertyName_618_17_29()) return true;
+    if (jj_scan_token(COLON)) return true;
+    if (jj_3R_AssignmentExpression_829_17_30()) return true;
+    return false;
+  }
+
+  private boolean jj_3R_LogicalANDOperator_800_17_83()
+ {
+    if (jj_scan_token(SC_AND)) return true;
+    return false;
+  }
+
+  private boolean jj_3R_PropertyNameAndValueList_606_17_84()
+ {
+    if (jj_3R_PropertyNameAndValue_612_17_19()) return true;
+    Token xsp;
+    while (true) {
+      xsp = jj_scanpos;
+      if (jj_3R_PropertyNameAndValueList_606_42_89()) { jj_scanpos = xsp; break; }
+    }
+    return false;
+  }
+
+  private boolean jj_3R_ObjectLiteral_600_23_77()
+ {
+    if (jj_3R_PropertyNameAndValueList_606_17_84()) return true;
+    return false;
+  }
+
+  private boolean jj_3R_LogicalANDExpression_794_17_70()
+ {
+    if (jj_3R_BitwiseORExpression_781_17_74()) return true;
+    Token xsp;
+    while (true) {
+      xsp = jj_scanpos;
+      if (jj_3R_LogicalANDExpression_794_40_75()) { jj_scanpos = xsp; break; }
+    }
+    return false;
+  }
+
+  private boolean jj_3R_BitwiseXORExpression_769_41_87()
+ {
+    if (jj_3R_BitwiseXOROperator_775_17_94()) return true;
+    if (jj_3R_BitwiseANDExpression_757_17_86()) return true;
+    return false;
+  }
+
+  private boolean jj_3R_ObjectLiteral_600_17_72()
+ {
+    if (jj_scan_token(LBRACE)) return true;
+    Token xsp;
+    xsp = jj_scanpos;
+    if (jj_3R_ObjectLiteral_600_23_77()) jj_scanpos = xsp;
+    if (jj_scan_token(RBRACE)) return true;
+    return false;
+  }
+
+  private boolean jj_3R_BitwiseOROperator_787_17_88()
+ {
+    if (jj_scan_token(BIT_OR)) return true;
+    return false;
+  }
+
+  private boolean jj_3R_SourceElement_917_74_80()
+ {
+    if (jj_3R_Statement_853_17_85()) return true;
+    return false;
+  }
+
+  private boolean jj_3R_BitwiseORExpression_781_17_74()
+ {
+    if (jj_3R_BitwiseXORExpression_769_17_81()) return true;
+    Token xsp;
+    while (true) {
+      xsp = jj_scanpos;
+      if (jj_3R_BitwiseORExpression_781_41_82()) { jj_scanpos = xsp; break; }
+    }
+    return false;
+  }
+
+  private boolean jj_3R_BitwiseANDExpression_757_40_93()
+ {
+    if (jj_3R_BitwiseANDOperator_763_17_98()) return true;
+    if (jj_3R_EqualityExpression_749_17_92()) return true;
+    return false;
+  }
+
+  private boolean jj_3R_BitwiseXOROperator_775_17_94()
+ {
+    if (jj_scan_token(XOR)) return true;
+    return false;
+  }
+
+  private boolean jj_3R_Identifier_589_11_17()
+ {
+    if (jj_scan_token(IDENTIFIER_NAME)) return true;
+    return false;
+  }
+
+  private boolean jj_3R_BitwiseXORExpression_769_17_81()
+ {
+    if (jj_3R_BitwiseANDExpression_757_17_86()) return true;
+    Token xsp;
+    while (true) {
+      xsp = jj_scanpos;
+      if (jj_3R_BitwiseXORExpression_769_41_87()) { jj_scanpos = xsp; break; }
+    }
+    return false;
+  }
+
+  private boolean jj_3R_Literal_577_17_28()
+ {
+    if (jj_scan_token(HEX_INTEGER_LITERAL)) return true;
+    return false;
+  }
+
+  private boolean jj_3R_BitwiseANDOperator_763_17_98()
+ {
+    if (jj_scan_token(BIT_AND)) return true;
+    return false;
+  }
+
+  private boolean jj_3R_Literal_572_17_27()
+ {
+    if (jj_scan_token(DECIMAL_LITERAL)) return true;
+    return false;
+  }
+
+  private boolean jj_3R_Literal_572_17_18()
+ {
+    Token xsp;
+    xsp = jj_scanpos;
+    if (jj_3R_Literal_572_17_27()) {
+    jj_scanpos = xsp;
+    if (jj_3R_Literal_577_17_28()) return true;
+    }
+    return false;
+  }
+
+  private boolean jj_3_4()
+ {
+    if (jj_3R_Identifier_589_11_17()) return true;
+    return false;
+  }
+
+  private boolean jj_3_3()
+ {
+    if (jj_scan_token(LPAREN)) return true;
+    return false;
+  }
+
+  private boolean jj_3_2()
+ {
+    if (jj_scan_token(LBRACE)) return true;
+    return false;
+  }
+
+  private boolean jj_3R_BitwiseANDExpression_757_17_86()
+ {
+    if (jj_3R_EqualityExpression_749_17_92()) return true;
+    Token xsp;
+    while (true) {
+      xsp = jj_scanpos;
+      if (jj_3R_BitwiseANDExpression_757_40_93()) { jj_scanpos = xsp; break; }
+    }
+    return false;
+  }
+
+  private boolean jj_3_1()
+ {
+    if (jj_scan_token(THIS)) return true;
+    return false;
+  }
+
+  private boolean jj_3_5()
+ {
+    if (jj_3R_Literal_572_17_18()) return true;
+    return false;
+  }
+
+  private boolean jj_3R_PrimaryExpression_559_19_68()
+ {
+    if (jj_3R_Identifier_589_11_17()) return true;
+    return false;
+  }
+
+  private boolean jj_3R_PrimaryExpression_558_19_67()
+ {
+    if (jj_scan_token(LPAREN)) return true;
+    if (jj_3R_Expression_845_17_47()) return true;
+    if (jj_scan_token(RPAREN)) return true;
+    return false;
+  }
+
+  private boolean jj_3R_PrimaryExpression_557_19_66()
+ {
+    if (jj_3R_ObjectLiteral_600_17_72()) return true;
+    return false;
+  }
+
+  private boolean jj_3R_EqualityExpression_749_17_92()
+ {
+    if (jj_3R_RelationalExpression_741_17_97()) return true;
+    return false;
+  }
+
+  private boolean jj_3R_AdditiveExpression_718_46_104()
+ {
+    if (jj_3R_AdditiveOperator_724_17_106()) return true;
+    if (jj_3R_MultiplicativeExpression_709_17_103()) return true;
+    return false;
+  }
+
   private boolean jj_3_14()
  {
     if (jj_scan_token(0)) return true;
+    return false;
+  }
+
+  private boolean jj_3R_PrimaryExpression_556_17_57()
+ {
+    Token xsp;
+    xsp = jj_scanpos;
+    if (jj_3R_PrimaryExpression_556_17_65()) {
+    jj_scanpos = xsp;
+    if (jj_3R_PrimaryExpression_557_19_66()) {
+    jj_scanpos = xsp;
+    if (jj_3R_PrimaryExpression_558_19_67()) {
+    jj_scanpos = xsp;
+    if (jj_3R_PrimaryExpression_559_19_68()) {
+    jj_scanpos = xsp;
+    if (jj_3_5()) return true;
+    }
+    }
+    }
+    }
+    return false;
+  }
+
+  private boolean jj_3R_PrimaryExpression_556_17_65()
+ {
+    if (jj_scan_token(THIS)) return true;
     return false;
   }
 
@@ -3279,10 +3179,10 @@ if (jjtc000) {
 	   jj_la1_2 = new int[] {0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x18198,0x0,0x18198,0x18198,0x18198,0x18,0x18,0x1000,0x4000,0x2000,0x20000,0x40000,0x80000,0x18198,0xffe00000,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,};
 	}
 	private static void jj_la1_init_3() {
-	   jj_la1_3 = new int[] {0x722,0x402,0x0,0x0,0x402,0x100722,0x100722,0x0,0x0,0x100722,0x100722,0x0,0x100722,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x100722,0x0,0x0,0x0,0x0,0x100000,0x100000,0x100000,0x0,0x0,0x0,0x0,0x0,};
+	   jj_la1_3 = new int[] {0x22,0x402,0x0,0x0,0x402,0x100022,0x100022,0x0,0x0,0x100022,0x100022,0x0,0x100022,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x100022,0x80000000,0x0,0x0,0x0,0x100000,0x100000,0x100000,0x0,0x0,0x0,0x0,0x0,};
 	}
 	private static void jj_la1_init_4() {
-	   jj_la1_4 = new int[] {0x8,0x0,0x0,0x0,0x0,0x8,0x8,0x0,0x0,0x8,0x8,0x0,0x8,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x8,0x2,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,};
+	   jj_la1_4 = new int[] {0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,};
 	}
   final private JJCalls[] jj_2_rtns = new JJCalls[15];
   private boolean jj_rescan = false;
@@ -3498,7 +3398,7 @@ if (jjtc000) {
   /** Generate ParseException. */
   public ParseException generateParseException() {
 	 jj_expentries.clear();
-	 boolean[] la1tokens = new boolean[133];
+	 boolean[] la1tokens = new boolean[131];
 	 if (jj_kind >= 0) {
 	   la1tokens[jj_kind] = true;
 	   jj_kind = -1;
@@ -3524,7 +3424,7 @@ if (jjtc000) {
 		 }
 	   }
 	 }
-	 for (int i = 0; i < 133; i++) {
+	 for (int i = 0; i < 131; i++) {
 	   if (la1tokens[i]) {
 		 jj_expentry = new int[1];
 		 jj_expentry[0] = i;

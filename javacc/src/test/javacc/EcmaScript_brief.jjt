@@ -14,67 +14,17 @@
 
 options {
 
-	/*
-	 * Default value is true. If true, all methods and class variables 
-	 * are specified as static in the generated parser and token manager. This allows only 
-	 * one parser object to be present, but it improves the performance of the parser.
-	 */
 	STATIC = false;
-
-	/*
-	 * Options for obtaining debugging information
-	 */
 	DEBUG_PARSER = false;
-
 	DEBUG_TOKEN_MANAGER = false;
-
-	/*
-	 * Default value is false. When set to true, the generated parser 
-	 * uses an input stream object that processes Java Unicode escapes before 
-	 * sending characters to the token manager. 
-	 */
 	JAVA_UNICODE_ESCAPE = true;
-
-	/*
-	 * Default value is false. When set to true, the generated parser 
-	 * uses uses an input stream object that reads Unicode files. By default, ASCII files 
-	 * are assumed. 
-	 */
 	UNICODE_INPUT = true;
-
-	/*
-	 * Default value is false. Generate a multi mode parse tree. 
-	 * The default for this is false, generating a simple mode parse tree.
-	 */
 	MULTI=true;
 
-	/*
-	 * Default value is false. Instead of making each non-decorated 
-	 * production an indefinite node, make it void instead.
-	 */
 	NODE_DEFAULT_VOID=true;
-
-	/*
-	 * The package to generate the node classes into. 
-	 */
-//	NODE_PACKAGE = "work.guigen.tool.javacc.ecma_script";
-
-	/*
-	 * Default value is false. Insert a jjtAccept() method in the 
-	 * node classes, and generate a visitor implementation with an entry for every 
-	 * node type used in the grammar.
-	 */
 	VISITOR=true;
 
-	/*
-	 * Default value is false. Insert calls to user-defined parser 
-	 * methods on entry and exit of every node scope. See Node Scope Hooks above.
-	 */
 	NODE_SCOPE_HOOK=true;
-
-	/*
-	 * JDK Version
-	 */
 	JDK_VERSION = "1.5";
 }
 
@@ -156,17 +106,7 @@ SPECIAL_TOKEN :
 | 
 	< #USP: /* Other Unicode space separator */
 		["\u2000"] 
-		| ["\u2001"] 
-		| ["\u2002"] 
-		| ["\u2003"] 
-		| ["\u2004"] 
-		| ["\u2005"] 
-		| ["\u2006"] 
-		| ["\u2007"]
-		| ["\u2008"] 
-		| ["\u2009"] 
-		| ["\u200A"] 
-		| ["\u200B"]
+		| ["\u2001"]
 		| ["\u3000"]
 	>
 }
@@ -511,36 +451,32 @@ TOKEN:
 |
 	< #IDENTIFIER_START:
 		<UNICODE_LETTER>
-	| 
+	|
 		<DOLLAR_SIGN>
-	| 
+	|
 		<UNDER_SCORE>
-	| 
+	|
 		<UNICODE_ESCAPE_SEQUENCE>
 	>
 |
-	< #IDENTIFIER_PART: 
+	< #IDENTIFIER_PART:
 		<IDENTIFIER_START>
-	| 
+	|
 		<UNICODE_COMBINING_MARK>
-	| 
-		<UNICODE_DIGIT>
-	| 
-		<UNICODE_CONNECTOR_PUNCTUATION>
-	| 
+	|
 		<UNICODE_ESCAPE_SEQUENCE>
 	>
 |
 	< #DOLLAR_SIGN: "$" >
-|  
+|
 	< #UNDER_SCORE: "_" >
 |
-	< #UNICODE_LETTER: 
+	< #UNICODE_LETTER:
 		["A"-"Z"]
 		| ["a"-"z"]
-		| ["\u0041"-"\u005A"] 
-		| ["\u0061"-"\u007A"] 
-		| ["\u00AA"] 
+		| ["\u0041"-"\u005A"]
+		| ["\u0061"-"\u007A"]
+		| ["\u00AA"]
 		| ["\u00B5"]
 		| ["\uFFDA"-"\uFFDC"]
 	>
@@ -557,37 +493,17 @@ MORE:
 
 TOKEN:
 {
-	< MC: 
+	< MC:
 		["\u0903"]
 		| ["\u1D17"]
-		| ["\u1D17"] 
+		| ["\u1D17"]
 	>
 |
-	< MN: 
-		["\u0300"-"\u034E"] 
+	< MN:
+		["\u0300"-"\u034E"]
 
 		| ["\uFB1E"]
 		| ["\uFE20"-"\uFE23"]
-	>
-}
-
-TOKEN:
-{
-	< UNICODE_DIGIT: 
-		["\u0030"-"\u0039"] 
-		| ["\u1369"-"\u1371"]
-		| ["\u17E0"-"\u17E9"] 
-		| ["\u1810"-"\u1819"] 
-		| ["\uFF10"-"\uFF19"] 
-  >
-}
-
-TOKEN:
-{
-	< UNICODE_CONNECTOR_PUNCTUATION: 
-		["\u005F"] 
-	| 
-		["\uFF65"]
 	>
 }
 
@@ -662,26 +578,6 @@ TOKEN :
 		{
 			jjtThis.setHexValue(t.image);
 		}
-	|
-		t = <STRING_LITERAL>
-		{
-			jjtThis.setStringValue(t.image);
-		}
-	|
-		t = <BOOLEAN_LITERAL>
-		{
-			jjtThis.setBooleanValue(t.image);
-		}
-	|
-		t = <NULL_LITERAL>
-		{
-			jjtThis.setNullValue();
-		}
-	| 
-		t = <REGULAR_EXPRESSION_LITERAL>
-		{
-			jjtThis.setRegexValue(t.image);
-		}
 	}
 
 
@@ -730,9 +626,9 @@ TOKEN :
 	void MemberExpression() #void :
 	{}
 	{ 
-		( ( 
+		( (
 				LOOKAHEAD("function") FunctionExpression()
-				| PrimaryExpression()  
+				| PrimaryExpression()
 		) (LOOKAHEAD(2) MemberExpressionPart())*	 ) #CompositeReference(>1)
 		|	 AllocationExpression()
 	}
@@ -977,7 +873,7 @@ TOKEN :
 	void FunctionDeclaration() #FunctionDeclaration :
 	{}
 	{
-		"function" Identifier() ( "(" ( FormalParameterList() )? ")" ) #FormalParameterList FunctionBody()  
+		"function" Identifier() ( "(" ( FormalParameterList() )? ")" ) #FormalParameterList FunctionBody()
 	}
 
 	void FunctionExpression() #FunctionDeclaration :
