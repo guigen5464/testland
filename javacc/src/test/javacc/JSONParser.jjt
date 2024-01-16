@@ -51,7 +51,7 @@ PARSER_BEGIN(JSONParser)
  * USE OR PERFORMANCE OF THIS SOFTWARE.
  *
  ******************************************************************************/
-package org.mwnorman.json;
+package work.guigen.tool.javacc.json_parser;
 
 //javase imports
 import java.math.BigDecimal;

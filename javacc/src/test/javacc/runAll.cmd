@@ -1,2 +1,2 @@
-.\runJavatree.cmd && .\runJavacc.cmd && .\runTypePackage.cmd
+.\runJavatree.cmd && .\runJavacc.cmd
 
