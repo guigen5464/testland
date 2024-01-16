@@ -4,30 +4,11 @@ package work.guigen.tool.javacc.ecma_script_brief;
 public interface EcmaScriptVisitor
 {
   public Object visit(SimpleNode node, Object data);
-  public Object visit(ASTThisReference node, Object data);
-  public Object visit(ASTParenExpression node, Object data);
   public Object visit(ASTLiteral node, Object data);
   public Object visit(ASTIdentifier node, Object data);
-  public Object visit(ASTObjectLiteral node, Object data);
-  public Object visit(ASTLiteralField node, Object data);
-  public Object visit(ASTCompositeReference node, Object data);
-  public Object visit(ASTAllocationExpression node, Object data);
-  public Object visit(ASTPropertyValueReference node, Object data);
-  public Object visit(ASTPropertyIdentifierReference node, Object data);
-  public Object visit(ASTFunctionCallParameters node, Object data);
-  public Object visit(ASTPostfixExpression node, Object data);
-  public Object visit(ASTUnaryExpression node, Object data);
-  public Object visit(ASTOperator node, Object data);
-  public Object visit(ASTBinaryExpressionSequence node, Object data);
-  public Object visit(ASTAndExpressionSequence node, Object data);
-  public Object visit(ASTOrExpressionSequence node, Object data);
-  public Object visit(ASTConditionalExpression node, Object data);
-  public Object visit(ASTAssignmentExpression node, Object data);
-  public Object visit(ASTExpressionList node, Object data);
-  public Object visit(ASTBlock node, Object data);
-  public Object visit(ASTStatementList node, Object data);
   public Object visit(ASTFunctionDeclaration node, Object data);
   public Object visit(ASTFormalParameterList node, Object data);
+  public Object visit(ASTBlock node, Object data);
   public Object visit(ASTProgram node, Object data);
 }
-/* JavaCC - OriginalChecksum=c5fe1780ebac54712b592774371c0025 (do not edit this line) */
+/* JavaCC - OriginalChecksum=123210e16a380888188a13cb036a9201 (do not edit this line) */

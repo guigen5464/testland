@@ -4,60 +4,22 @@ package work.guigen.tool.javacc.ecma_script_brief;
 public interface EcmaScriptTreeConstants
 {
   public int JJTVOID = 0;
-  public int JJTTHISREFERENCE = 1;
-  public int JJTPARENEXPRESSION = 2;
-  public int JJTLITERAL = 3;
-  public int JJTIDENTIFIER = 4;
-  public int JJTOBJECTLITERAL = 5;
-  public int JJTLITERALFIELD = 6;
-  public int JJTCOMPOSITEREFERENCE = 7;
-  public int JJTALLOCATIONEXPRESSION = 8;
-  public int JJTPROPERTYVALUEREFERENCE = 9;
-  public int JJTPROPERTYIDENTIFIERREFERENCE = 10;
-  public int JJTFUNCTIONCALLPARAMETERS = 11;
-  public int JJTPOSTFIXEXPRESSION = 12;
-  public int JJTUNARYEXPRESSION = 13;
-  public int JJTOPERATOR = 14;
-  public int JJTBINARYEXPRESSIONSEQUENCE = 15;
-  public int JJTANDEXPRESSIONSEQUENCE = 16;
-  public int JJTOREXPRESSIONSEQUENCE = 17;
-  public int JJTCONDITIONALEXPRESSION = 18;
-  public int JJTASSIGNMENTEXPRESSION = 19;
-  public int JJTEXPRESSIONLIST = 20;
-  public int JJTBLOCK = 21;
-  public int JJTSTATEMENTLIST = 22;
-  public int JJTFUNCTIONDECLARATION = 23;
-  public int JJTFORMALPARAMETERLIST = 24;
-  public int JJTPROGRAM = 25;
+  public int JJTLITERAL = 1;
+  public int JJTIDENTIFIER = 2;
+  public int JJTFUNCTIONDECLARATION = 3;
+  public int JJTFORMALPARAMETERLIST = 4;
+  public int JJTBLOCK = 5;
+  public int JJTPROGRAM = 6;
 
 
   public String[] jjtNodeName = {
     "void",
-    "ThisReference",
-    "ParenExpression",
     "Literal",
     "Identifier",
-    "ObjectLiteral",
-    "LiteralField",
-    "CompositeReference",
-    "AllocationExpression",
-    "PropertyValueReference",
-    "PropertyIdentifierReference",
-    "FunctionCallParameters",
-    "PostfixExpression",
-    "UnaryExpression",
-    "Operator",
-    "BinaryExpressionSequence",
-    "AndExpressionSequence",
-    "OrExpressionSequence",
-    "ConditionalExpression",
-    "AssignmentExpression",
-    "ExpressionList",
-    "Block",
-    "StatementList",
     "FunctionDeclaration",
     "FormalParameterList",
+    "Block",
     "Program",
   };
 }
-/* JavaCC - OriginalChecksum=0f2417114bb8684c5972fea21129f8cd (do not edit this line) */
+/* JavaCC - OriginalChecksum=41d865a0860184b8306d3bf99368114d (do not edit this line) */

@@ -9,70 +9,10 @@ public class EcmaScriptDefaultVisitor implements EcmaScriptVisitor{
   public Object visit(SimpleNode node, Object data){
     return defaultVisit(node, data);
   }
-  public Object visit(ASTThisReference node, Object data){
-    return defaultVisit(node, data);
-  }
-  public Object visit(ASTParenExpression node, Object data){
-    return defaultVisit(node, data);
-  }
   public Object visit(ASTLiteral node, Object data){
     return defaultVisit(node, data);
   }
   public Object visit(ASTIdentifier node, Object data){
-    return defaultVisit(node, data);
-  }
-  public Object visit(ASTObjectLiteral node, Object data){
-    return defaultVisit(node, data);
-  }
-  public Object visit(ASTLiteralField node, Object data){
-    return defaultVisit(node, data);
-  }
-  public Object visit(ASTCompositeReference node, Object data){
-    return defaultVisit(node, data);
-  }
-  public Object visit(ASTAllocationExpression node, Object data){
-    return defaultVisit(node, data);
-  }
-  public Object visit(ASTPropertyValueReference node, Object data){
-    return defaultVisit(node, data);
-  }
-  public Object visit(ASTPropertyIdentifierReference node, Object data){
-    return defaultVisit(node, data);
-  }
-  public Object visit(ASTFunctionCallParameters node, Object data){
-    return defaultVisit(node, data);
-  }
-  public Object visit(ASTPostfixExpression node, Object data){
-    return defaultVisit(node, data);
-  }
-  public Object visit(ASTUnaryExpression node, Object data){
-    return defaultVisit(node, data);
-  }
-  public Object visit(ASTOperator node, Object data){
-    return defaultVisit(node, data);
-  }
-  public Object visit(ASTBinaryExpressionSequence node, Object data){
-    return defaultVisit(node, data);
-  }
-  public Object visit(ASTAndExpressionSequence node, Object data){
-    return defaultVisit(node, data);
-  }
-  public Object visit(ASTOrExpressionSequence node, Object data){
-    return defaultVisit(node, data);
-  }
-  public Object visit(ASTConditionalExpression node, Object data){
-    return defaultVisit(node, data);
-  }
-  public Object visit(ASTAssignmentExpression node, Object data){
-    return defaultVisit(node, data);
-  }
-  public Object visit(ASTExpressionList node, Object data){
-    return defaultVisit(node, data);
-  }
-  public Object visit(ASTBlock node, Object data){
-    return defaultVisit(node, data);
-  }
-  public Object visit(ASTStatementList node, Object data){
     return defaultVisit(node, data);
   }
   public Object visit(ASTFunctionDeclaration node, Object data){
@@ -81,8 +21,11 @@ public class EcmaScriptDefaultVisitor implements EcmaScriptVisitor{
   public Object visit(ASTFormalParameterList node, Object data){
     return defaultVisit(node, data);
   }
+  public Object visit(ASTBlock node, Object data){
+    return defaultVisit(node, data);
+  }
   public Object visit(ASTProgram node, Object data){
     return defaultVisit(node, data);
   }
 }
-/* JavaCC - OriginalChecksum=0671e8842acc6a50791e1bc37f59849b (do not edit this line) */
+/* JavaCC - OriginalChecksum=7801956adb60b1072982d19f8f17c994 (do not edit this line) */
