@@ -22,6 +22,7 @@
         <module>spring-boot-technology</module>
         <module>jetbrains-technology</module>
         <module>javacc</module>
+        <module>spoon</module>
     </modules>
 
     <properties>
@@ -32,7 +33,11 @@
     </properties>
 
     <dependencies>
-
+        <dependency>
+            <groupId>work.guigen.projects</groupId>
+            <artifactId>code-generator-io</artifactId>
+            <version>1.0.4</version>
+        </dependency>
 
         <!-- https://mvnrepository.com/artifact/org.projectlombok/lombok -->
         <dependency>
