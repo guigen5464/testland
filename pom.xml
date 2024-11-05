@@ -23,6 +23,7 @@
         <module>jetbrains-technology</module>
         <module>javacc</module>
         <module>spoon</module>
+        <module>algorithm</module>
     </modules>
 
     <properties>
