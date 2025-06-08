@@ -24,20 +24,23 @@
         <module>javacc</module>
         <module>spoon</module>
         <module>algorithm</module>
+        <module>mybatis-technology</module>
+        <module>xml-technology</module>
+        <module>xml-technology/xstream</module>
     </modules>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.source>20</maven.compiler.source>
         <maven.compiler.target>20</maven.compiler.target>
-        <guigen.projects.version>2.1.1</guigen.projects.version>
+        <guigen.projects.version>2.1.8</guigen.projects.version>
     </properties>
 
     <dependencies>
         <dependency>
             <groupId>work.guigen.projects</groupId>
             <artifactId>code-generator-io</artifactId>
-            <version>1.0.4</version>
+            <version>1.0.5</version>
         </dependency>
 
         <!-- https://mvnrepository.com/artifact/org.projectlombok/lombok -->
