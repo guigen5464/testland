@@ -27,6 +27,10 @@
         <module>mybatis-technology</module>
         <module>xml-technology</module>
         <module>xml-technology/xstream</module>
+        <module>apache</module>
+        <module>apache/commons</module>
+        <module>apache/commons/commons-lang</module>
+        <module>apache/commons/commons-text</module>
     </modules>
 
     <properties>
