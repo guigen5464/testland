@@ -1,7 +1,7 @@
 package work.guigen.knowledge.basics.essential_classes.iostreams;
 
 import org.junit.jupiter.api.Test;
-import work.guigen.knowledge.essential_classes.iostreams.mock.Person;
+import work.guigen.knowledge.basics.essential_classes.iostreams.mock.Person;
 import work.guigen.mock.DefaultMockers;
 import work.guigen.util.ByteUtils;
 import work.guigen.util.LongUtils;
@@ -63,7 +63,7 @@ public class ObjectStreamTest {
      */
     @Test
     public void testBytes() {
-        String className = "work.guigen.knowledge.essential_classes.iostreams.mock.Person";
+        String className = "work.guigen.knowledge.basics.essential_classes.iostreams.mock.Person";
         System.out.println(ByteUtils.getPrettyDisplayedString(className.getBytes(StandardCharsets.UTF_8)));
         String address = "address";
         System.out.println(ByteUtils.getPrettyDisplayedString(address.getBytes(StandardCharsets.UTF_8)));

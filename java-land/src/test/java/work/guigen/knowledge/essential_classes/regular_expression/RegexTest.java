@@ -1,4 +1,4 @@
-package work.guigen.knowledge.essential_classes.regular_expression;
+package work.guigen.knowledge.basics.essential_classes.regular_expression;
 
 import org.junit.jupiter.api.Test;
 

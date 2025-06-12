@@ -3,7 +3,7 @@ ac ed STREAM_MAGIC
 73 TC_OBJECT
 72 TC_CLASSDESC
 00 3d  （61）
-"work.guigen.knowledge.essential_classes.iostreams.mock.Person"
+"work.guigen.knowledge.basics.essential_classes.iostreams.mock.Person"
 77 6f 72 6b 2e 67 75 69 67 65
 6e 2e 6b 6e 6f 77 6c 65 64 67
 65 2e 65 73 73 65 6e 74 69 61

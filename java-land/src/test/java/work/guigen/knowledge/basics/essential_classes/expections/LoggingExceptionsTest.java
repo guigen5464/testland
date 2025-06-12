@@ -16,7 +16,7 @@ public class LoggingExceptionsTest {
             Logger.getLogger("").addHandler(handler);
             System.out.println(1 / 0);
         } catch (IOException | RuntimeException e) {
-            Logger logger = Logger.getLogger("work.guigen.knowledge.essential_classes");
+            Logger logger = Logger.getLogger("work.guigen.knowledge.basics.essential_classes");
             for (StackTraceElement stackTraceElement : e.getStackTrace()) {
                 logger.log(Level.WARNING, stackTraceElement.getMethodName());
             }
