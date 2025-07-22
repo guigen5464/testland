@@ -32,6 +32,9 @@
         <module>apache/commons/commons-lang</module>
         <module>apache/commons/commons-text</module>
         <module>mysql</module>
+        <module>xml-technology/dom4j</module>
+        <module>xml-technology/jackson-dataformat-xml</module>
+        <module>mybatis</module>
     </modules>
 
     <properties>
