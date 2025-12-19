@@ -15,7 +15,7 @@ repositories {
 dependencies {
 // https://mvnrepository.com/artifact/org.projectlombok/lombok
   compileOnly("org.projectlombok:lombok:1.18.26")
-  implementation("work.guigen.projects:commons-io:2.1.1")
+  implementation("work.guigen.projects:commons-io:2.1.9")
 
 }
 
