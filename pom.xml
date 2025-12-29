@@ -35,6 +35,7 @@
         <module>xml-technology/dom4j</module>
         <module>xml-technology/jackson-dataformat-xml</module>
         <module>mybatis</module>
+        <module>spring-land/spring-core</module>
     </modules>
 
     <properties>
