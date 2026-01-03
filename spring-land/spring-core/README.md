@@ -15,4 +15,4 @@ spring-core里代码很多不能直接运行， 内容比较多，
 
 ## 书签
 
-https://docs.spring.io/spring-framework/reference/core/beans/classpath-scanning.html#beans-scanning-filters
+https://docs.spring.io/spring-framework/reference/core/beans/standard-annotations.html
