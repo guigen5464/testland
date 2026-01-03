@@ -36,6 +36,7 @@
         <module>xml-technology/jackson-dataformat-xml</module>
         <module>mybatis</module>
         <module>spring-land/spring-core</module>
+        <module>spring-boot-land/spring-boot</module>
     </modules>
 
     <properties>

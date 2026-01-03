@@ -1,4 +1,4 @@
-package work.guigen.example;
+package work.guigen.knowledge;
 
 public class Main {
     public static void main(String[] args) {

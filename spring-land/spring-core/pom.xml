@@ -10,7 +10,6 @@
         <relativePath>../../pom.xml</relativePath>
     </parent>
 
-    <groupId>work.guigen.example</groupId>
     <artifactId>spring-core</artifactId>
 
     <properties>
