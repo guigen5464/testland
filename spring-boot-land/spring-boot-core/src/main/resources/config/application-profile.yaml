@@ -1,0 +1,17 @@
+# 只是记录使用方式，不参与程序运行
+spring:
+  profiles:
+    active: "dev,hsqldb"
+# If no profile is active, a default profile is enabled
+    default: "none"
+    include:
+      - "common"
+      - "local"
+# 激活group使用类似  --spring.profiles.active=production
+    group:
+      production:
+        - "proddb"
+        - "prodmq"
+  config:
+    activate:
+      on-profile: "prod"
