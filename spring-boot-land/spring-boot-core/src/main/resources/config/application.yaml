@@ -2,3 +2,27 @@
 #spring:
 #  main:
 #    lazy-initialization: true
+
+name: "app"
+
+# Property Placeholders
+app:
+  name: "MyApp"
+  description: "${app.name} is a Spring Boot application written by ${username:Unknown}"
+
+
+# Multi-Document Files
+spring:
+  application:
+    name: "MyApp"
+  profiles:
+    active: externalized-configuration
+---
+spring:
+  application:
+    name: "MyCloudApp"
+  config:
+    activate:
+      # Activation Properties
+      on-cloud-platform: "kubernetes"
+

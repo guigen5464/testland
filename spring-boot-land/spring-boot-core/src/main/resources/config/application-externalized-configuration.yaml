@@ -1,0 +1,40 @@
+
+# Configuring Random Values
+my:
+  secret: "${random.value}"
+  number: "${random.int}"
+  bignumber: "${random.long}"
+  uuid: "${random.uuid}"
+  number-less-than-ten: "${random.int(10)}"
+  number-in-range: "${random.int[1024,65536]}"
+
+  service:
+    remote-address: 192.168.1.1
+    security:
+      username: "admin"
+      roles:
+        - "USER"
+        - "ADMIN"
+  service2:
+    remote-address: 192.168.1.1
+
+# 绑定map
+  map:
+    "[/key1]": "value1"
+    "[/key2]": "value2"
+    "/key3": "value3"
+
+  list:
+    - name: "my name"
+      description: "my description"
+# Converting Base64 Data
+  property: base64:SGVsbG8gV29ybGQ=
+---
+spring:
+  config:
+    activate:
+      on-profile: "dev"
+my:
+  list:
+    - name: "my another name"
+
