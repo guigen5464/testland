@@ -37,6 +37,7 @@
         <module>mybatis</module>
         <module>spring-land/spring-core</module>
         <module>spring-boot-land/spring-boot</module>
+        <module>spring-boot-land/spring-boot-core</module>
     </modules>
 
     <properties>

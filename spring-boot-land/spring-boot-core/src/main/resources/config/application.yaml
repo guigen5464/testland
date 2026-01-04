@@ -1,0 +1,4 @@
+# Lazy Initialization
+#spring:
+#  main:
+#    lazy-initialization: true
