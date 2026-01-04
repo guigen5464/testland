@@ -1,0 +1,21 @@
+logging:
+  logback:
+    rollingpolicy:
+      max-file-size: 1KB
+      file-name-pattern: ${LOG_FILE}.%d{yyyy-MM-hh}.%i.txt
+      clean-history-on-start: false
+      max-history: 7
+      total-size-cap: 0B
+  #      file-name-pattern: ${LOG_FILE}.%d{yyyy-MM-hh}.%i.gz
+  level:
+    root: "warn"
+    org.springframework.web: "debug"
+    org.hibernate: "error"
+    tomcat: "info"
+    work.guigen.knowledge.logging: "info"
+  # Log Groups
+  group:
+    tomcat: "org.apache.catalina,org.apache.coyote,org.apache.tomcat"
+
+#  file:
+#    name: 111.log
