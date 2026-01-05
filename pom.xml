@@ -38,6 +38,9 @@
         <module>spring-land/spring-core</module>
         <module>spring-boot-land/spring-boot</module>
         <module>spring-boot-land/spring-boot-core</module>
+        <module>mcp</module>
+        <module>mcp/mcp-client</module>
+        <module>mcp/mcp-server</module>
     </modules>
 
     <properties>
