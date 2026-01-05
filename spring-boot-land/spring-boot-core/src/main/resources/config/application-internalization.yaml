@@ -1,0 +1,6 @@
+spring:
+  messages:
+#    basename: "messages, config.i18n.messages"
+    basename: "messages, i18n/my-common-messages"
+#    common-messages: "classpath:i18n/my-common-messages.properties"
+    fallback-to-system-locale: false

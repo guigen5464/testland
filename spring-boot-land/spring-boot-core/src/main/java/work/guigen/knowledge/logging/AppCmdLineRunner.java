@@ -12,7 +12,7 @@ public class AppCmdLineRunner implements CommandLineRunner {
     public void run(String... args) throws Exception {
         int i = 0;
         while (i <= 1000) {
-            log.info("12345678abcdefghaaaaaaaaaaaa   \t\t" + i);
+//            log.info("12345678abcdefghaaaaaaaaaaaa   \t\t" + i);
             i++;
         }
     }

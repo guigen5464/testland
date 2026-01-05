@@ -15,7 +15,7 @@ spring:
   application:
     name: "MyApp"
   profiles:
-    active: externalized-configuration,logging
+    active: externalized-configuration,logging,internalization
 ---
 spring:
   application:
