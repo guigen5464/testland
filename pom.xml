@@ -41,6 +41,7 @@
         <module>mcp</module>
         <module>mcp/mcp-client</module>
         <module>mcp/mcp-server</module>
+        <module>redis</module>
     </modules>
 
     <properties>
