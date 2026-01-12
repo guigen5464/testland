@@ -42,6 +42,7 @@
         <module>mcp/mcp-client</module>
         <module>mcp/mcp-server</module>
         <module>redis</module>
+        <module>rabbitmq</module>
     </modules>
 
     <properties>
