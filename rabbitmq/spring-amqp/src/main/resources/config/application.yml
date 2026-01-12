@@ -1,0 +1,16 @@
+spring:
+  profiles:
+    active: usage_message
+  rabbitmq:
+    username: 'admin'
+    password: '12345678'
+    host: '192.168.137.135'
+    virtual-host: '/'
+
+logging:
+  level:
+    org: ERROR
+
+tutorial:
+  client:
+    duration: 10000

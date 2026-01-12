@@ -43,6 +43,7 @@
         <module>mcp/mcp-server</module>
         <module>redis</module>
         <module>rabbitmq</module>
+        <module>rabbitmq/spring-amqp</module>
     </modules>
 
     <properties>
