@@ -44,6 +44,7 @@
         <module>redis</module>
         <module>rabbitmq</module>
         <module>rabbitmq/spring-amqp</module>
+        <module>rabbitmq/java-stream</module>
     </modules>
 
     <properties>
