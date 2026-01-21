@@ -50,6 +50,7 @@
         <module>maven-plugins</module>
         <module>maven-plugins/maven-deploy-plugin</module>
         <module>maven-plugins/maven-plugin</module>
+        <module>maven-plugins/maven-source-plugin</module>
     </modules>
 
     <properties>
