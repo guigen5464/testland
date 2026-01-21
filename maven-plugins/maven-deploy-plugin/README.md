@@ -25,3 +25,12 @@
 保证server id和pom文件中的id一致
 
 本项目的账号信息在configs/maven项目中
+
+### 其他
+
+release仓库默认是不能覆盖的。如果为了测试的话，可以暂时修改配置
+
+Settings -> Repository -> Repositories -> maven releases
+Deployment policy 暂时改为 Allow Redeploy
+
+点击保存，保存后会生效。
