@@ -47,6 +47,9 @@
         <module>rabbitmq/java-stream</module>
         <module>redis/lettuce</module>
         <module>redis/jedis</module>
+        <module>maven-plugins</module>
+        <module>maven-plugins/maven-deploy-plugin</module>
+        <module>maven-plugins/maven-plugin</module>
     </modules>
 
     <properties>
