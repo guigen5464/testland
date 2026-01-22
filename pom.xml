@@ -52,6 +52,7 @@
         <module>maven-plugins/maven-plugin</module>
         <module>maven-plugins/maven-source-plugin</module>
         <module>maven-plugins/maven-javadoc-plugin</module>
+        <module>maven-plugins/maven-gpg-plugin</module>
     </modules>
 
     <properties>
