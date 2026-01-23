@@ -8,6 +8,34 @@
     <artifactId>maven-deploy-plugin</artifactId>
     <version>1.0</version>
 
+    <!--    <name>Maven deploy example application</name>-->
+    <name>${project.groupId}:${project.artifactId}</name>
+    <description>上传maven中央仓库的测试项目</description>
+    <url>https://www.guigen.work/</url>
+
+    <licenses>
+        <license>
+            <name>The Apache License, Version 2.0</name>
+            <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
+        </license>
+    </licenses>
+
+    <developers>
+        <developer>
+            <name>guigen5464</name>
+            <email>guigen5464@outlook.com</email>
+            <organization>Guigen</organization>
+            <organizationUrl>https://www.guigen.work</organizationUrl>
+        </developer>
+    </developers>
+
+    <scm>
+        <connection>scm:git:https://gitee.com/guigen-projects/testland.git</connection>
+        <developerConnection>scm:git:https://gitee.com/guigen-projects/testland.git</developerConnection>
+        <url>https://gitee.com/guigen-projects/testland</url>
+        <tag>master</tag>
+    </scm>
+
     <properties>
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
@@ -52,6 +80,35 @@
                         </goals>
                     </execution>
                 </executions>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-gpg-plugin</artifactId>
+                <version>3.2.8</version>
+                <executions>
+                    <execution>
+                        <id>sign-artifacts</id>
+                        <phase>verify</phase>
+                        <goals>
+                            <goal>sign</goal>
+                        </goals>
+                        <configuration>
+                            <!--                            <keyname>秘钥ID（可选）</keyname>-->
+                            <passphraseServerId>gpg-server</passphraseServerId>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            <!--            https://central.sonatype.org/publish/publish-portal-maven/#automatic-publishing-->
+            <plugin>
+                <groupId>org.sonatype.central</groupId>
+                <artifactId>central-publishing-maven-plugin</artifactId>
+                <version>0.9.0</version>
+                <extensions>true</extensions>
+                <configuration>
+                    <publishingServerId>maven-central-repo</publishingServerId>
+                    <autoPublish>false</autoPublish>
+                </configuration>
             </plugin>
         </plugins>
         <!-- To define the plugin version in your parent POM -->
