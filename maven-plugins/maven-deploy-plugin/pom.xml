@@ -108,6 +108,8 @@
                 <configuration>
                     <publishingServerId>maven-central-repo</publishingServerId>
                     <autoPublish>false</autoPublish>
+                    <!-- 发布到maven-central后会自动发布，要不然需要手动到中央仓库点发布                   -->
+                    <!--                    <autoPublish>true</autoPublish>-->
                 </configuration>
             </plugin>
         </plugins>
