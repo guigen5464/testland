@@ -6,7 +6,7 @@
 
     <groupId>work.guigen.knowledge</groupId>
     <artifactId>maven-deploy-plugin</artifactId>
-    <version>1.0</version>
+    <version>1.0.1</version>
 
     <!--    <name>Maven deploy example application</name>-->
     <name>${project.groupId}:${project.artifactId}</name>
@@ -99,19 +99,7 @@
                     </execution>
                 </executions>
             </plugin>
-            <!--            https://central.sonatype.org/publish/publish-portal-maven/#automatic-publishing-->
-            <plugin>
-                <groupId>org.sonatype.central</groupId>
-                <artifactId>central-publishing-maven-plugin</artifactId>
-                <version>0.9.0</version>
-                <extensions>true</extensions>
-                <configuration>
-                    <publishingServerId>maven-central-repo</publishingServerId>
-                    <autoPublish>false</autoPublish>
-                    <!-- 发布到maven-central后会自动发布，要不然需要手动到中央仓库点发布                   -->
-                    <!--                    <autoPublish>true</autoPublish>-->
-                </configuration>
-            </plugin>
+
         </plugins>
         <!-- To define the plugin version in your parent POM -->
         <!--        <pluginManagement>-->
@@ -125,6 +113,29 @@
         <!--        </pluginManagement>-->
 
     </build>
+
+    <profiles>
+        <profile>
+            <id>deploy-central</id>
+            <build>
+                <plugins>
+                    <!--            https://central.sonatype.org/publish/publish-portal-maven/#automatic-publishing-->
+                    <plugin>
+                        <groupId>org.sonatype.central</groupId>
+                        <artifactId>central-publishing-maven-plugin</artifactId>
+                        <version>0.9.0</version>
+                        <extensions>true</extensions>
+                        <configuration>
+                            <publishingServerId>maven-central-repo</publishingServerId>
+                            <!-- 发布到maven-central后会自动发布，要不然需要手动到中央仓库点发布                   -->
+                            <!--                    <autoPublish>true</autoPublish>-->
+                            <autoPublish>false</autoPublish>
+                        </configuration>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+    </profiles>
 
     <distributionManagement>
         <repository>

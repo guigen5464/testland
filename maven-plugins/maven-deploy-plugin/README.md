@@ -5,10 +5,10 @@
   + https://maven.apache.org/plugins/maven-deploy-plugin/usage.html#
 + pom配置
   + https://maven.apache.org/plugins/maven-deploy-plugin/plugin-info.html
-+ 发布sources和java docs
-  + https://maven.apache.org/plugins/maven-deploy-plugin/examples/deploying-sources-javadoc.html
 + maven中央仓库发布需求条件
   + https://central.sonatype.org/publish/requirements/#project-name-description-and-url
++ 跳过某个模块
+  + https://maven.apache.org/plugins/maven-deploy-plugin/faq.html
 
 ### 本地的settings.xml需要添加配置
 
