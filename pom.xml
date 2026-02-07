@@ -53,6 +53,8 @@
         <module>maven-plugins/maven-source-plugin</module>
         <module>maven-plugins/maven-javadoc-plugin</module>
         <module>maven-plugins/maven-gpg-plugin</module>
+        <module>mybatis/mybatis-plus</module>
+        <module>h2</module>
     </modules>
 
     <properties>

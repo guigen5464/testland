@@ -23,3 +23,6 @@ gen
 
 # 测试用例
 OutFile.log
+
+# 本地h2测试数据
+h2data/*
