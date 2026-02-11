@@ -43,9 +43,10 @@
     </properties>
 
     <build>
-        <!-- To use the plugin goals in your POM or parent POM -->
-        <!-- https://mvnrepository.com/artifact/org.apache.maven.plugins/maven-deploy-plugin -->
+
         <plugins>
+            <!-- To use the plugin goals in your POM or parent POM -->
+            <!-- https://mvnrepository.com/artifact/org.apache.maven.plugins/maven-deploy-plugin -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-deploy-plugin</artifactId>
