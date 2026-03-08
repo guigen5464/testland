@@ -55,6 +55,10 @@
         <module>maven-plugins/maven-gpg-plugin</module>
         <module>mybatis/mybatis-plus</module>
         <module>h2</module>
+        <module>logback</module>
+        <module>slf4j</module>
+        <module>slf4j/basic</module>
+        <module>slf4j/slf4j-logback</module>
     </modules>
 
     <properties>
